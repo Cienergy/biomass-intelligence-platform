@@ -28,6 +28,35 @@ export type District = {
   lon: number;
   feedstocks: Record<string, number>;
   totalSurplusKtpa: number;
+  /** Set when this row is one taluka of a district (see `expandToTalukas`). */
+  taluka?: string;
+  /** Dataset district this taluka belongs to. */
+  parentId?: string;
+};
+
+export type Taluka = {
+  id: string;
+  state: string;
+  districtId: string;
+  district: string;
+  taluka: string;
+  lat: number;
+  lon: number;
+  /** Share (0–1) of the district total assigned to this taluka. */
+  weight: number;
+  workbookKtpa: number;
+  match: string;
+};
+
+export type TalukaData = {
+  version: number;
+  generatedAt: string;
+  source: string;
+  notes: string[];
+  totals: { talukas: number; districts: number; unplaced: number };
+  byState: Record<string, number>;
+  matches: Record<string, number>;
+  talukas: Taluka[];
 };
 
 export type Dataset = {
@@ -50,7 +79,7 @@ export type Dataset = {
 };
 
 export type LocationSel =
-  | { mode: "district"; districtId: string }
+  | { mode: "district"; districtId: string; talukaId?: string }
   | { mode: "custom"; lat: number; lon: number; label?: string };
 
 export type AccessFactors = {
@@ -69,9 +98,10 @@ export type SugarMill = {
   /** District text as printed in the source list (older spellings possible). */
   sourceDistrict: string;
   taluka: string;
-  /** District HQ point of the district the mill sits in. */
+  /** Taluka centre when the mill's taluka was found, otherwise the district HQ point. */
   lat: number;
   lon: number;
+  locatedAt: "taluka" | "district";
   ratedTcd: number;
   caneKtpa: number;
   bagasseSurplusKtpa: number;

@@ -5,6 +5,7 @@ import type { FeedstockId } from "../lib/types";
 export function LocationPicker() {
   const {
     dataset,
+    units,
     location,
     setLocation,
     radiusKm,
@@ -65,6 +66,13 @@ export function LocationPicker() {
       : pool;
     return [...list].sort((a, b) => a.district.localeCompare(b.district)).slice(0, 30);
   }, [dataset, stateName, districtQuery]);
+
+  const talukaOptions = useMemo(() => {
+    if (location.mode !== "district") return [];
+    return units
+      .filter((u) => u.taluka && u.parentId === location.districtId)
+      .sort((a, b) => (a.taluka || "").localeCompare(b.taluka || ""));
+  }, [units, location]);
 
   if (!dataset) return null;
 
@@ -167,6 +175,30 @@ export function LocationPicker() {
                 </ul>
               )}
             </div>
+
+            {talukaOptions.length > 0 && location.mode === "district" && (
+              <label className="field">
+                <span>Taluka</span>
+                <select
+                  aria-label="Taluka"
+                  value={location.talukaId || ""}
+                  onChange={(e) =>
+                    setLocation({
+                      mode: "district",
+                      districtId: location.districtId,
+                      talukaId: e.target.value || undefined,
+                    })
+                  }
+                >
+                  <option value="">District centre</option>
+                  {talukaOptions.map((t) => (
+                    <option key={t.id} value={t.id}>
+                      {t.taluka}
+                    </option>
+                  ))}
+                </select>
+              </label>
+            )}
           </>
         ) : (
           <>

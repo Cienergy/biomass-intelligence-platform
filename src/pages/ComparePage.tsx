@@ -8,6 +8,7 @@ import { rankSites, type SiteSnapshot } from "../lib/compare";
 export function ComparePage() {
   const {
     dataset,
+    units,
     savedSites,
     removeSite,
     location,
@@ -28,7 +29,8 @@ export function ComparePage() {
       .map((s) => {
         const catchment = buildCatchment({
           sel: s.location,
-          districts: dataset.districts,
+          districts: units,
+          originDistricts: dataset.districts,
           feedstocks: dataset.feedstocks,
           radiusKm: s.radiusKm,
           roadFactor,
@@ -38,7 +40,8 @@ export function ComparePage() {
         if (!catchment) return null;
         const opt = optimiseRadius({
           sel: s.location,
-          districts: dataset.districts,
+          districts: units,
+          originDistricts: dataset.districts,
           feedstocks: dataset.feedstocks,
           radiiKm: dataset.defaults.radiiKm,
           roadFactor,
@@ -53,7 +56,7 @@ export function ComparePage() {
         };
       })
       .filter(Boolean) as SiteSnapshot[];
-  }, [dataset, savedSites, roadFactor, filter, factors]);
+  }, [dataset, units, savedSites, roadFactor, filter, factors]);
 
   const ranked = useMemo(() => rankSites(snapshots, compareWeights), [snapshots, compareWeights]);
 

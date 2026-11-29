@@ -1,5 +1,5 @@
 import type { AccessFactors, District, FeedstockId, FeedstockMeta, LocationSel } from "./types";
-import { transportKm } from "./geo";
+import { haversineKm, transportKm } from "./geo";
 
 export type CatchmentDistrict = District & {
   distanceKm: number;
@@ -24,7 +24,10 @@ export type CatchmentResult = {
   districts: CatchmentDistrict[];
   ladder: BiomassLadder;
   feedstockTotals: { id: string; label: string; surplusKtpa: number; pct: number }[];
+  /** Distinct districts touched by the catchment (talukas of one district count once). */
   districtCount: number;
+  /** Rows in the catchment that are talukas. */
+  talukaCount: number;
   feedstockCount: number;
   avgDistanceKm: number;
   maxDistanceKm: number;
@@ -60,6 +63,30 @@ function surplusFor(d: District, filter: FeedstockId[] | null) {
   return { selected, total };
 }
 
+export type RegionPoint = { id: string; name: string; state: string; lat: number; lon: number; surplus: number };
+
+/**
+ * Surplus of every district within a straight-line window around the origin.
+ * Used only for map context (heat map), independent of the catchment radius.
+ */
+export function regionSurplus(
+  districts: District[],
+  origin: { lat: number; lon: number },
+  windowKm: number,
+  filter: FeedstockId[] | null,
+  earthRadiusKm?: number
+): RegionPoint[] {
+  const out: RegionPoint[] = [];
+  for (const d of districts) {
+    if (!Number.isFinite(d.lat) || !Number.isFinite(d.lon)) continue;
+    if (haversineKm(origin.lat, origin.lon, d.lat, d.lon, earthRadiusKm) > windowKm) continue;
+    const { total } = surplusFor(d, filter);
+    if (total <= 0) continue;
+    out.push({ id: d.id, name: d.district, state: d.state, lat: d.lat, lon: d.lon, surplus: total });
+  }
+  return out;
+}
+
 /** Herfindahl–Hirschman index on district share (0–1). */
 export function concentrationHhi(shares: number[]) {
   const sum = shares.reduce((a, b) => a + b, 0);
@@ -69,7 +96,10 @@ export function concentrationHhi(shares: number[]) {
 
 export function buildCatchment(opts: {
   sel: LocationSel;
+  /** Areas to sum: districts, or talukas where taluka data exists. */
   districts: District[];
+  /** Plain districts used to resolve a district-mode origin (defaults to `districts`). */
+  originDistricts?: District[];
   feedstocks: FeedstockMeta[];
   radiusKm: number;
   roadFactor: number;
@@ -77,8 +107,14 @@ export function buildCatchment(opts: {
   factors: AccessFactors;
   earthRadiusKm?: number;
 }): CatchmentResult | null {
-  const origin = resolveOrigin(opts.sel, opts.districts);
+  let origin = resolveOrigin(opts.sel, opts.originDistricts ?? opts.districts);
   if (!origin) return null;
+  // A taluka picked inside the district moves the facility from the district HQ to that taluka.
+  const talukaId = opts.sel.mode === "district" ? opts.sel.talukaId : undefined;
+  if (talukaId) {
+    const unit = opts.districts.find((x) => x.id === talukaId);
+    if (unit?.taluka) origin = { lat: unit.lat, lon: unit.lon, label: `${unit.taluka}, ${unit.district}` };
+  }
 
   const rows: CatchmentDistrict[] = [];
   for (const d of opts.districts) {
@@ -150,7 +186,8 @@ export function buildCatchment(opts: {
       factors: opts.factors,
     },
     feedstockTotals,
-    districtCount: rows.length,
+    districtCount: new Set(rows.map((r) => r.parentId ?? r.id)).size,
+    talukaCount: rows.filter((r) => r.taluka).length,
     feedstockCount: feedstockTotals.length,
     avgDistanceKm,
     maxDistanceKm: Math.round(maxDistanceKm * 10) / 10,

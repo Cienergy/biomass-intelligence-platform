@@ -4,6 +4,7 @@ import {
   NavigationControl,
   ScaleControl,
   Popup,
+  Marker,
   LngLatBounds,
   setWorkerUrl,
   type GeoJSONSource,
@@ -12,7 +13,7 @@ import {
   type StyleSpecification,
 } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
-import type { CatchmentDistrict } from "../lib/catchment";
+import type { CatchmentDistrict, RegionPoint } from "../lib/catchment";
 import type { Feature, FeatureCollection, Point, Polygon } from "geojson";
 
 // Worker + shared must be served as sibling files (see vite copy-maplibre-worker plugin).
@@ -23,6 +24,8 @@ type Props = {
   radiusKm: number;
   roadFactor: number;
   districts: CatchmentDistrict[];
+  /** Surrounding districts (beyond the catchment) used to draw the heat map context. */
+  regionPoints?: RegionPoint[];
   onSelectDistrict?: (id: string) => void;
   selectedDistrictId?: string | null;
   height?: number;
@@ -33,6 +36,7 @@ type OverlayState = {
   radiusKm: number;
   roadFactor: number;
   districts: CatchmentDistrict[];
+  regionPoints: RegionPoint[];
   selectedDistrictId?: string | null;
 };
 
@@ -88,6 +92,8 @@ function emptyFc(): FeatureCollection {
   return { type: "FeatureCollection", features: [] };
 }
 
+const facilityMarkers = new WeakMap<MapLibreMap, Marker>();
+
 function ensureOverlayLayers(map: MapLibreMap) {
   if (map.getSource("catchment-ring")) return;
 
@@ -96,7 +102,7 @@ function ensureOverlayLayers(map: MapLibreMap) {
     id: "catchment-fill",
     type: "fill",
     source: "catchment-ring",
-    paint: { "fill-color": "#15803d", "fill-opacity": 0.18 },
+    paint: { "fill-color": "#15803d", "fill-opacity": 0.06 },
   });
   map.addLayer({
     id: "catchment-line",
@@ -105,41 +111,24 @@ function ensureOverlayLayers(map: MapLibreMap) {
     paint: { "line-color": "#14532d", "line-width": 3, "line-opacity": 1 },
   });
 
-  map.addSource("facility", { type: "geojson", data: emptyFc() });
-  map.addLayer({
-    id: "facility-glow",
-    type: "circle",
-    source: "facility",
-    paint: {
-      "circle-radius": 16,
-      "circle-color": "#c4a35a",
-      "circle-opacity": 0.35,
-    },
-  });
-  map.addLayer({
-    id: "facility-point",
-    type: "circle",
-    source: "facility",
-    paint: {
-      "circle-radius": 10,
-      "circle-color": "#d4a017",
-      "circle-stroke-color": "#111827",
-      "circle-stroke-width": 2.5,
-    },
-  });
-
   map.addSource("districts", { type: "geojson", data: emptyFc() });
-  // Heat layer sits under the ring/facility so the catchment edge stays readable.
+  // Heat comes from all districts in the surrounding window, not just the catchment,
+  // so a small radius still shows where biomass is stronger nearby.
+  map.addSource("region", { type: "geojson", data: emptyFc() });
   map.addLayer(
     {
       id: "district-heat",
       type: "heatmap",
-      source: "districts",
+      source: "region",
       paint: {
-        // intensity = district surplus / catchment max (0..1); a small floor keeps low-surplus districts visible
-        "heatmap-weight": ["interpolate", ["linear"], ["get", "intensity"], 0, 0.08, 1, 1],
-        "heatmap-intensity": 2.4,
-        "heatmap-radius": ["interpolate", ["linear"], ["zoom"], 4, 35, 6, 70, 8, 130, 10, 200],
+        // intensity = district surplus / regional max (0..1); a small floor keeps low-surplus districts visible
+        // square-root scale so a mid-sized district is not washed out by one very large neighbour
+        "heatmap-weight": ["interpolate", ["linear"], ["sqrt", ["get", "intensity"]], 0, 0.1, 1, 1],
+        // MapLibre's heat kernel scales values down (~0.4x), so this needs to be well above 1
+        "heatmap-intensity": 1.3,
+        // pixel radius doubles per zoom level, so a blob stays ~35 km wide: wider than a taluka,
+        // so neighbouring talukas blend into a surface instead of separate dots
+        "heatmap-radius": ["interpolate", ["exponential", 2], ["zoom"], 4, 8, 9, 260, 11, 1000],
         "heatmap-opacity": 0.85,
         "heatmap-color": [
           "interpolate",
@@ -153,7 +142,7 @@ function ensureOverlayLayers(map: MapLibreMap) {
         ],
       },
     },
-    "catchment-fill"
+    "catchment-line"
   );
   map.addLayer({
     id: "district-points",
@@ -191,7 +180,7 @@ function applyView(map: MapLibreMap, view: MapView) {
 
 function paintOverlay(map: MapLibreMap, state: OverlayState) {
   ensureOverlayLayers(map);
-  const { origin, radiusKm, roadFactor, districts, selectedDistrictId } = state;
+  const { origin, radiusKm, roadFactor, districts, regionPoints, selectedDistrictId } = state;
   const geoRadiusKm = Math.max(1, radiusKm / Math.max(roadFactor, 0.01));
   const ring = circlePolygon(origin.lon, origin.lat, geoRadiusKm);
 
@@ -199,18 +188,31 @@ function paintOverlay(map: MapLibreMap, state: OverlayState) {
     type: "FeatureCollection",
     features: [ring],
   });
-  (map.getSource("facility") as GeoJSONSource).setData({
-    type: "FeatureCollection",
-    features: [
-      {
-        type: "Feature",
-        properties: { label: origin.label },
-        geometry: { type: "Point", coordinates: [origin.lon, origin.lat] },
-      },
-    ],
-  });
+  // Facility pin is a DOM marker: stacked circle layers above the heat layer made the heat disappear.
+  let marker = facilityMarkers.get(map);
+  if (!marker) {
+    const el = document.createElement("div");
+    el.className = "facility-pin";
+    marker = new Marker({ element: el }).setLngLat([origin.lon, origin.lat]).addTo(map);
+    facilityMarkers.set(map, marker);
+  }
+  marker.setLngLat([origin.lon, origin.lat]);
 
-  const max = Math.max(1, ...districts.map((d) => d.selectedSurplusKtpa));
+  // One shared scale so heat and dots agree (region window includes the catchment districts).
+  // The 95th percentile (not the single largest area) is the top of the scale, so a few huge
+  // whole-district rows outside the taluka states do not wash out everything else.
+  const values = [...districts.map((d) => d.selectedSurplusKtpa), ...regionPoints.map((p) => p.surplus)].sort(
+    (a, b) => a - b
+  );
+  const max = Math.max(1, values[Math.floor(0.95 * Math.max(values.length - 1, 0))] ?? 1);
+  (map.getSource("region") as GeoJSONSource).setData({
+    type: "FeatureCollection",
+    features: regionPoints.map((p) => ({
+      type: "Feature" as const,
+      properties: { intensity: p.surplus / max },
+      geometry: { type: "Point" as const, coordinates: [p.lon, p.lat] },
+    })),
+  });
   (map.getSource("districts") as GeoJSONSource).setData({
     type: "FeatureCollection",
     features: districts
@@ -219,7 +221,7 @@ function paintOverlay(map: MapLibreMap, state: OverlayState) {
         type: "Feature" as const,
         properties: {
           id: d.id,
-          name: d.district,
+          name: d.taluka ? `${d.taluka} (${d.district})` : d.district,
           state: d.state,
           surplus: d.selectedSurplusKtpa,
           distance: d.distanceKm,
@@ -233,17 +235,23 @@ function paintOverlay(map: MapLibreMap, state: OverlayState) {
 
   const b = new LngLatBounds();
   b.extend([origin.lon, origin.lat]);
-  // Fit to catchment ring extent, not only district points
+  // Fit to the ring, but never tighter than ~110 km so neighbouring heat stays in view.
   for (const c of ring.geometry.coordinates[0]) b.extend(c as [number, number]);
+  if (geoRadiusKm < 110) {
+    for (const c of circlePolygon(origin.lon, origin.lat, 110).geometry.coordinates[0]) b.extend(c as [number, number]);
+  }
   map.fitBounds(b, { padding: 48, maxZoom: 9, duration: 500 });
   map.resize();
 }
+
+const NO_REGION: RegionPoint[] = [];
 
 export function CatchmentMap({
   origin,
   radiusKm,
   roadFactor,
   districts,
+  regionPoints = NO_REGION,
   onSelectDistrict,
   selectedDistrictId,
   height = 520,
@@ -276,7 +284,6 @@ export function CatchmentMap({
       map.addControl(new ScaleControl({ unit: "metric" }), "bottom-left");
       popupRef.current = new Popup({ closeButton: true, maxWidth: "260px" });
       mapRef.current = map;
-
       map.on("error", (e) => {
         console.warn("map error", e.error);
       });
@@ -327,7 +334,7 @@ export function CatchmentMap({
   }, []);
 
   useEffect(() => {
-    const state: OverlayState = { origin, radiusKm, roadFactor, districts, selectedDistrictId };
+    const state: OverlayState = { origin, radiusKm, roadFactor, districts, regionPoints, selectedDistrictId };
     pendingRef.current = state;
     const map = mapRef.current;
     if (!map) return;
@@ -340,7 +347,7 @@ export function CatchmentMap({
         console.warn("overlay paint deferred", err);
       }
     }
-  }, [origin, radiusKm, roadFactor, districts, selectedDistrictId]);
+  }, [origin, radiusKm, roadFactor, districts, regionPoints, selectedDistrictId]);
 
   useEffect(() => {
     const map = mapRef.current;
@@ -372,7 +379,7 @@ export function CatchmentMap({
           <i className="dot facility" /> Facility
         </span>
         <span className="scale">
-          Low <i className="ramp" /> High surplus{view === "bubbles" ? " (size + colour)" : ""}
+          Low <i className="ramp" /> High surplus{view === "bubbles" ? " (size + colour)" : " · incl. nearby areas"}
         </span>
         <span>
           <i className="ring" /> Catchment (~{Math.round(radiusKm / Math.max(roadFactor, 0.01))} km geo)

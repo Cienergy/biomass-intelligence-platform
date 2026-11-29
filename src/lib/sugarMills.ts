@@ -24,7 +24,7 @@ export type SugarMillSupply = {
 
 const round1 = (n: number) => Math.round(n * 10) / 10;
 
-/** Sugar mills whose district HQ falls inside the catchment, with their by-product supply. */
+/** Sugar mills located inside the catchment (taluka centre where known, else district HQ), with their by-product supply. */
 export function analyseSugarMills(
   catchment: CatchmentResult,
   allMills: SugarMill[],
@@ -50,7 +50,7 @@ export function analyseSugarMills(
 
   const notes: string[] = [];
   if (!mills.length) {
-    notes.push("No sugar mills have their district HQ inside this radius — widen the radius to find supply.");
+    notes.push("No sugar mills sit inside this radius — widen the radius to find supply.");
   } else {
     if (estimatedCount) {
       notes.push(

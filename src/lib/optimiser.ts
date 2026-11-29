@@ -21,6 +21,7 @@ export type OptimiserResult = {
 export function optimiseRadius(opts: {
   sel: LocationSel;
   districts: District[];
+  originDistricts?: District[];
   feedstocks: FeedstockMeta[];
   radiiKm: number[];
   roadFactor: number;

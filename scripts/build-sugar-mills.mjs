@@ -1,4 +1,4 @@
-import { readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { createRequire } from "node:module";
@@ -9,6 +9,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const CSV = process.env.SUGAR_MILLS_CSV || join(ROOT, "data", "sugar_mills.csv");
 const DATASET = join(ROOT, "public", "data", "dataset.json");
 const OUT = join(ROOT, "public", "data", "sugar_mills.json");
+const TALUKAS = join(ROOT, "public", "data", "talukas.json");
 
 /** Pipeline state code -> state name used in dataset.json */
 const STATE_BY_CODE = {
@@ -258,9 +259,43 @@ function buildMatcher(districts) {
   return { lookup };
 }
 
+/** Taluka centres (from build-talukas.mjs), grouped by dataset district. Optional input. */
+function loadTalukaIndex() {
+  if (!existsSync(TALUKAS)) return new Map();
+  const data = JSON.parse(readFileSync(TALUKAS, "utf8"));
+  const byDistrict = new Map();
+  for (const t of data.talukas) {
+    const list = byDistrict.get(t.districtId) || [];
+    list.push({ ...t, key: norm(String(t.taluka).replace(/\(.*?\)/g, "")) });
+    byDistrict.set(t.districtId, list);
+  }
+  return byDistrict;
+}
+
+/** Find the mill's own taluka inside its district: exact name first, then a close, unambiguous spelling. */
+function findTaluka(index, districtId, texts) {
+  const list = index.get(districtId);
+  if (!list) return null;
+  for (const text of texts) {
+    if (!text) continue;
+    const exact = list.filter((t) => t.key === text);
+    if (exact.length === 1) return exact[0];
+  }
+  for (const text of texts) {
+    if (!text || text.length < 4) continue;
+    const scored = list
+      .map((t) => ({ t, s: similarity(text, t.key) }))
+      .sort((a, b) => b.s - a.s);
+    if (scored[0] && scored[0].s >= 0.85 && (!scored[1] || scored[0].s - scored[1].s >= 0.1)) return scored[0].t;
+  }
+  return null;
+}
+
 function main() {
   const dataset = JSON.parse(readFileSync(DATASET, "utf8"));
   const matcher = buildMatcher(dataset.districts);
+  const talukaIndex = loadTalukaIndex();
+  let atTaluka = 0;
 
   const wb = XLSX.read(readFileSync(CSV, "utf8"), { type: "string", raw: true });
   const rows = XLSX.utils.sheet_to_json(wb.Sheets[wb.SheetNames[0]], { defval: "", raw: true });
@@ -325,6 +360,8 @@ function main() {
     }
 
     const d = hit.district;
+    const talukaHit = findTaluka(talukaIndex, d.id, [talukaText, shortText].filter(Boolean));
+    if (talukaHit) atTaluka += 1;
     const k = (v) => Math.round((num(v) / 1000) * 1000) / 1000;
     mills.push({
       id: `${code}-${String(r.factory_code || i)}-${i}`,
@@ -335,8 +372,9 @@ function main() {
       district: d.district,
       sourceDistrict: String(r.district || "").trim(),
       taluka: String(r.taluka || "").trim(),
-      lat: d.lat,
-      lon: d.lon,
+      lat: talukaHit ? talukaHit.lat : d.lat,
+      lon: talukaHit ? talukaHit.lon : d.lon,
+      locatedAt: talukaHit ? "taluka" : "district",
       ratedTcd: Math.round(num(r.rated_tcd)),
       caneKtpa: k(r.cane_crushed_used_t),
       bagasseSurplusKtpa: k(r.bagasse_surplus_t),
@@ -354,7 +392,7 @@ function main() {
     generatedAt: new Date().toISOString(),
     source: "Profile of Sugar Mills (2012) + state workbooks (MH, GJ, MP)",
     notes: [
-      "Mill positions are the district HQ point of the district the mill sits in (taluka is shown as a label).",
+      "Mills sit at the centre of their taluka where the taluka is known, otherwise at their district HQ point.",
       "Where no reported crush exists, cane crushed = rated TCD × 150 days × 0.92.",
       "Bagasse surplus = 21.2% of bagasse (0.2855 t/t cane) after mill steam needs; press mud 0.035 t/t cane; cane trash 0.4 t/t cane, surplus share per state workbook.",
       "Press mud and cane trash are also counted inside the district feedstock totals; do not add the two together.",
@@ -372,6 +410,7 @@ function main() {
   writeFileSync(OUT, JSON.stringify(out));
   console.log(`Wrote ${mills.length} sugar mills → public/data/sugar_mills.json`);
   console.log(`  matched by district: exact ${how.exact}, alias ${how.alias}, fuzzy ${how.fuzzy}; by taluka/short name ${how.taluka}`);
+  console.log(`  at taluka centre ${atTaluka}, at district HQ ${mills.length - atTaluka}`);
   console.log(`  unplaced ${unplaced.length}, inactive (excluded) ${inactive.length}`);
   for (const code of ["MH", "TN", "UP", "GJ", "MP"]) {
     const state = STATE_BY_CODE[code];

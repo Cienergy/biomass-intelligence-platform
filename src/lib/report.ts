@@ -16,7 +16,7 @@ export function buildReportHtml(opts: {
     .slice(0, 25)
     .map(
       (d) =>
-        `<tr><td>${d.district}</td><td>${d.state}</td><td>${d.distanceKm}</td><td>${d.selectedSurplusKtpa}</td><td>${d.pctOfCatchment}%</td></tr>`
+        `<tr><td>${d.taluka ? `${d.taluka}, ${d.district}` : d.district}</td><td>${d.state}</td><td>${d.distanceKm}</td><td>${d.selectedSurplusKtpa}</td><td>${d.pctOfCatchment}%</td></tr>`
     )
     .join("");
   const millRows = (m?.mills || [])
@@ -32,7 +32,7 @@ export function buildReportHtml(opts: {
 Surplus by-products: bagasse <b>${m.bagasseSurplusKtpa}</b> KTPA, press mud <b>${m.pressMudKtpa}</b> KTPA, cane trash <b>${m.caneTrashSurplusKtpa}</b> KTPA (total <b>${m.residueKtpa}</b> KTPA).</p>
 <table><thead><tr><th>Mill</th><th>Taluka</th><th>District</th><th>Distance km</th><th>Rated TCD</th><th>Residue KTPA</th></tr></thead><tbody>${millRows}</tbody></table>
 <p class="muted">${m.notes.join(" ")}</p>`
-      : `<p>No sugar mills have their district HQ inside this radius.</p>`
+      : `<p>No sugar mills sit inside this radius.</p>`
     : `<p class="muted">Sugar mill data was not available when this report was generated.</p>`;
   const rationale = (o?.rationale || []).map((r) => `<li>${r}</li>`).join("");
 
@@ -53,7 +53,7 @@ Surplus by-products: bagasse <b>${m.bagasseSurplusKtpa}</b> KTPA, press mud <b>$
 
 <h2>1. Location summary</h2>
 <p>Facility screening location at <b>${c.origin.label}</b> (${c.origin.lat.toFixed(3)}, ${c.origin.lon.toFixed(3)}).
-Catchment includes <b>${c.districtCount}</b> districts and <b>${c.feedstockCount}</b> feedstocks.</p>
+Catchment includes <b>${c.districtCount}</b> districts${c.talukaCount ? ` (<b>${c.talukaCount}</b> talukas)` : ""} and <b>${c.feedstockCount}</b> feedstocks.</p>
 
 <div class="kpi">
   <div><span class="muted">Surplus</span><b>${c.ladder.surplusKtpa} KTPA</b></div>
@@ -62,7 +62,7 @@ Catchment includes <b>${c.districtCount}</b> districts and <b>${c.feedstockCount
 </div>
 
 <h2>2. Catchment map</h2>
-<p class="muted">See interactive map in the platform. District HQ points within ${c.radiusKm} km (transport-adjusted) are included; full district surplus is attributed when HQ falls inside.</p>
+<p class="muted">See interactive map in the platform. Talukas (or district HQ points where no taluka data exists) within ${c.radiusKm} km (transport-adjusted) are included; each area's full surplus counts when its centre falls inside.</p>
 
 <h2>3. Biomass availability</h2>
 <p>Theoretical/surplus (source data): <b>${c.ladder.surplusKtpa} KTPA</b>. 
@@ -72,8 +72,8 @@ Realistically sourceable (× competing-use ${c.ladder.factors.competingUseFactor
 <h2>4. Feedstock breakdown</h2>
 <table><thead><tr><th>Feedstock</th><th>Surplus KTPA</th><th>%</th></tr></thead><tbody>${feedRows}</tbody></table>
 
-<h2>5. District contribution (top 25)</h2>
-<table><thead><tr><th>District</th><th>State</th><th>Distance km</th><th>Surplus KTPA</th><th>%</th></tr></thead><tbody>${distRows}</tbody></table>
+<h2>5. Taluka / district contribution (top 25)</h2>
+<table><thead><tr><th>Area</th><th>State</th><th>Distance km</th><th>Surplus KTPA</th><th>%</th></tr></thead><tbody>${distRows}</tbody></table>
 
 <h2>5b. Sugar mills in catchment</h2>
 ${millSection}
@@ -92,9 +92,9 @@ ${millSection}
 <ul>
 <li>Anchor offtake within the recommended ${o?.recommendedKm ?? c.radiusKm} km radius first.</li>
 <li>Prioritise top feedstocks while keeping single-feedstock share below ~50% where possible.</li>
-<li>Contract across multiple districts to reduce ${c.districts[0]?.district || "lead-district"} dependence.</li>
+<li>Contract across multiple districts to reduce ${c.districts[0]?.taluka || c.districts[0]?.district || "lead-area"} dependence.</li>
 ${m && m.count > 0 ? `<li>Engage the ${Math.min(m.count, 3)} largest sugar mills in the catchment first — together the catchment offers ${m.residueKtpa} KTPA of surplus bagasse, press mud and cane trash.</li>` : ""}
 </ul>
-<p class="muted">Screening model only — district HQ coordinates approximate; validate with field logistics and offtake surveys.</p>
+<p class="muted">Screening model only — taluka and district coordinates are polygon centres or HQ points; validate with field logistics and offtake surveys.</p>
 </body></html>`;
 }

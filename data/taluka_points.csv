@@ -1,0 +1,1450 @@
+state_code,state,district,taluka,lat,lon,match
+MH,Maharashtra,Thane,Ambarnath,19.14886,73.25095,exact
+MH,Maharashtra,Thane,Bhiwandi,19.37116,73.08954,exact
+MH,Maharashtra,Thane,Kalyan,19.26722,73.20507,exact
+MH,Maharashtra,Thane,Murbad,19.27947,73.53266,exact
+MH,Maharashtra,Thane,Shahapur,19.51127,73.42606,exact
+MH,Maharashtra,Thane,Thane,19.17496,72.96734,exact
+MH,Maharashtra,Palghar,Dahanu,19.98335,72.87794,exact
+MH,Maharashtra,Palghar,Jawhar,19.94836,73.2154,exact
+MH,Maharashtra,Palghar,Mokhada,19.86383,73.37553,exact
+MH,Maharashtra,Palghar,Palghar,19.6959,72.82199,exact
+MH,Maharashtra,Palghar,Talasari,20.14469,72.89031,exact
+MH,Maharashtra,Palghar,Vada,19.64232,73.13511,exact
+MH,Maharashtra,Palghar,Vasai,19.43181,72.87976,exact
+MH,Maharashtra,Palghar,Vikramgad,19.81331,73.06432,exact
+MH,Maharashtra,Raigad,Alibag,18.65795,72.95855,exact
+MH,Maharashtra,Raigad,Karjat,19.00303,73.39534,exact
+MH,Maharashtra,Raigad,Khalapur,18.83156,73.27114,exact
+MH,Maharashtra,Raigad,Mahad,18.11639,73.45158,exact
+MH,Maharashtra,Raigad,Mangaon,18.27198,73.30214,exact
+MH,Maharashtra,Raigad,Mhasla,18.12811,73.1336,exact
+MH,Maharashtra,Raigad,Murud,18.40044,72.96821,exact
+MH,Maharashtra,Raigad,Panvel,18.98429,73.13215,exact
+MH,Maharashtra,Raigad,Pen,18.71602,73.11191,exact
+MH,Maharashtra,Raigad,Poladpur,17.96982,73.52566,exact
+MH,Maharashtra,Raigad,Roha,18.44432,73.13396,exact
+MH,Maharashtra,Raigad,Shrivardhan,18.10892,73.02941,exact
+MH,Maharashtra,Raigad,Sudhagad,18.58397,73.27809,exact
+MH,Maharashtra,Raigad,Tala,18.27981,73.13594,exact
+MH,Maharashtra,Raigad,Uran,18.88688,73.00125,exact
+MH,Maharashtra,Ratnagiri,Chiplun,17.44845,73.52794,exact
+MH,Maharashtra,Ratnagiri,Dapoli,17.76101,73.21831,exact
+MH,Maharashtra,Ratnagiri,Guhagar,17.42485,73.27956,exact
+MH,Maharashtra,Ratnagiri,Khed,17.71365,73.48143,exact
+MH,Maharashtra,Ratnagiri,Lanja,16.85116,73.57058,exact
+MH,Maharashtra,Ratnagiri,Mandangad,17.97414,73.22331,exact
+MH,Maharashtra,Ratnagiri,Rajapur,16.65721,73.55131,exact
+MH,Maharashtra,Ratnagiri,Ratnagiri,17.03814,73.35938,exact
+MH,Maharashtra,Ratnagiri,Sangameshwar,17.12322,73.60845,exact
+MH,Maharashtra,Sindhudurg,Devgad,16.40031,73.49052,exact
+MH,Maharashtra,Sindhudurg,Dodamarg,15.74078,74.03877,exact
+MH,Maharashtra,Sindhudurg,Kankavli,16.33139,73.74435,exact
+MH,Maharashtra,Sindhudurg,Kudal,16.05836,73.77144,exact
+MH,Maharashtra,Sindhudurg,Malwan,16.14803,73.56185,exact
+MH,Maharashtra,Sindhudurg,Sawantwadi,15.88979,73.89737,exact
+MH,Maharashtra,Sindhudurg,Vaibhavvadi,16.52808,73.77321,exact
+MH,Maharashtra,Sindhudurg,Vengurla,15.88681,73.64197,exact
+MH,Maharashtra,Nashik,Baglan,20.70719,74.1585,exact
+MH,Maharashtra,Nashik,Chandvad,20.28595,74.2116,exact
+MH,Maharashtra,Nashik,Deola,20.44672,74.22765,exact
+MH,Maharashtra,Nashik,Dindori,20.26207,73.77835,exact
+MH,Maharashtra,Nashik,Igatpuri,19.743,73.65649,exact
+MH,Maharashtra,Nashik,Kalwan,20.51763,73.93253,exact
+MH,Maharashtra,Nashik,Malegaon,20.59121,74.54443,exact
+MH,Maharashtra,Nashik,Nandgaon,20.30599,74.67948,exact
+MH,Maharashtra,Nashik,Nashik,19.98249,73.75705,exact
+MH,Maharashtra,Nashik,Niphad,20.07867,74.10697,exact
+MH,Maharashtra,Nashik,Peint,20.24126,74.01279,district
+MH,Maharashtra,Nashik,Sinnar,19.8186,74.07978,exact
+MH,Maharashtra,Nashik,Surgana,20.52198,73.57263,exact
+MH,Maharashtra,Nashik,Trimbakeshwar,20.01754,73.45743,exact
+MH,Maharashtra,Nashik,Yevla,20.08267,74.51273,exact
+MH,Maharashtra,Dhule,Dhule,20.88574,74.73547,exact
+MH,Maharashtra,Dhule,Sakri,21.03089,74.22919,exact
+MH,Maharashtra,Dhule,Shirpur,21.41897,74.93815,exact
+MH,Maharashtra,Dhule,Sindkhede,21.23887,74.69008,exact
+MH,Maharashtra,Nandurbar,Akkalkuwa,21.6978,73.95509,exact
+MH,Maharashtra,Nandurbar,Akrani,21.83783,74.28552,exact
+MH,Maharashtra,Nandurbar,Nandurbar,21.36249,74.26168,exact
+MH,Maharashtra,Nandurbar,Nawapur,21.18544,73.92496,exact
+MH,Maharashtra,Nandurbar,Shahade,21.56427,74.53999,exact
+MH,Maharashtra,Nandurbar,Talode,21.62027,74.21368,exact
+MH,Maharashtra,Jalgaon,Amalner,21.07585,75.04585,exact
+MH,Maharashtra,Jalgaon,Bhadgaon,20.6688,75.17453,exact
+MH,Maharashtra,Jalgaon,Bhusawal,20.99836,75.83169,exact
+MH,Maharashtra,Jalgaon,Bodvad,20.88621,75.97778,exact
+MH,Maharashtra,Jalgaon,Chalisgaon,20.48134,74.96163,exact
+MH,Maharashtra,Jalgaon,Chopda,21.27522,75.32224,exact
+MH,Maharashtra,Jalgaon,Dharangaon,21.04768,75.33964,exact
+MH,Maharashtra,Jalgaon,Erandol,20.87898,75.36211,exact
+MH,Maharashtra,Jalgaon,Jalgaon,20.99361,75.56189,exact
+MH,Maharashtra,Jalgaon,Jamner,20.73399,75.77691,exact
+MH,Maharashtra,Jalgaon,Muktainagar,20.93743,75.51103,district
+MH,Maharashtra,Jalgaon,Pachora,20.64864,75.39575,exact
+MH,Maharashtra,Jalgaon,Parola,20.84933,75.10173,exact
+MH,Maharashtra,Jalgaon,Raver,21.24878,75.95813,exact
+MH,Maharashtra,Jalgaon,Yawal,21.2248,75.69435,exact
+MH,Maharashtra,Ahilyanagar,Akola,19.51372,73.90267,exact
+MH,Maharashtra,Ahilyanagar,Jamkhed,18.66034,75.34807,exact
+MH,Maharashtra,Ahilyanagar,Karjat,18.56575,74.9561,exact
+MH,Maharashtra,Ahilyanagar,Kopargaon,19.87549,74.45417,exact
+MH,Maharashtra,Ahilyanagar,Nagar,19.07566,74.74628,exact
+MH,Maharashtra,Ahilyanagar,Nevasa,19.47223,74.95909,exact
+MH,Maharashtra,Ahilyanagar,Parner,19.07827,74.40617,exact
+MH,Maharashtra,Ahilyanagar,Pathardi,19.1714,75.16118,exact
+MH,Maharashtra,Ahilyanagar,Rahta,19.67885,74.50798,exact
+MH,Maharashtra,Ahilyanagar,Rahuri,19.40022,74.61622,exact
+MH,Maharashtra,Ahilyanagar,Sangamner,19.49286,74.2439,exact
+MH,Maharashtra,Ahilyanagar,Shevgaon,19.36431,75.2868,exact
+MH,Maharashtra,Ahilyanagar,Shrigonda,18.70309,74.66077,exact
+MH,Maharashtra,Ahilyanagar,Shrirampur,19.62939,74.70536,exact
+MH,Maharashtra,Pune,Ambegaon,19.04198,73.85792,exact
+MH,Maharashtra,Pune,Baramati,18.20405,74.45987,exact
+MH,Maharashtra,Pune,Bhor,18.17374,73.79976,exact
+MH,Maharashtra,Pune,Daund,18.45205,74.45531,exact
+MH,Maharashtra,Pune,Haveli,18.65127,73.83135,exact
+MH,Maharashtra,Pune,Indapur,18.11559,74.89066,exact
+MH,Maharashtra,Pune,Junnar,19.20413,73.95199,exact
+MH,Maharashtra,Pune,Khed,18.86947,73.80103,exact
+MH,Maharashtra,Pune,Mawal,18.76627,73.54502,exact
+MH,Maharashtra,Pune,Mulshi,18.51874,73.54871,exact
+MH,Maharashtra,Pune,Purandhar,18.29456,74.11037,exact
+MH,Maharashtra,Pune,Shirur,18.74143,74.25658,exact
+MH,Maharashtra,Pune,Velhe,18.30104,73.61739,exact
+MH,Maharashtra,Satara,Jaoli,17.76291,73.76271,exact
+MH,Maharashtra,Satara,Karad,17.30064,74.13772,exact
+MH,Maharashtra,Satara,Khandala,18.07224,74.04007,exact
+MH,Maharashtra,Satara,Khatav,17.57399,74.42284,exact
+MH,Maharashtra,Satara,Koregaon,17.74094,74.16616,exact
+MH,Maharashtra,Satara,Mahabaleshwar,17.90104,73.6595,exact
+MH,Maharashtra,Satara,Man,17.68238,74.65253,exact
+MH,Maharashtra,Satara,Patan,17.36785,73.87244,exact
+MH,Maharashtra,Satara,Phaltan,17.96583,74.41503,exact
+MH,Maharashtra,Satara,Satara,17.64846,73.98948,exact
+MH,Maharashtra,Satara,Wai,17.95123,73.87503,exact
+MH,Maharashtra,Sangli,Atpadi,17.40553,74.86448,exact
+MH,Maharashtra,Sangli,Jat,17.08583,75.3342,exact
+MH,Maharashtra,Sangli,Kadegaon,17.32587,74.36618,exact
+MH,Maharashtra,Sangli,Kavathemahankal,17.04631,74.9086,exact
+MH,Maharashtra,Sangli,Khanapur (Vita),17.12961,74.61481,district
+MH,Maharashtra,Sangli,Miraj,16.85946,74.69243,exact
+MH,Maharashtra,Sangli,Palus,17.0997,74.43284,exact
+MH,Maharashtra,Sangli,Shirala,17.07393,73.98233,exact
+MH,Maharashtra,Sangli,Tasgaon,17.09929,74.67493,exact
+MH,Maharashtra,Sangli,Walwa,17.017,74.28921,exact
+MH,Maharashtra,Solapur,Akkalkot,17.5003,76.19136,exact
+MH,Maharashtra,Solapur,Barshi,18.17175,75.78231,exact
+MH,Maharashtra,Solapur,Karmala,18.31634,75.14842,exact
+MH,Maharashtra,Solapur,Madha,18.0396,75.38001,exact
+MH,Maharashtra,Solapur,Malshiras,17.82591,74.91985,exact
+MH,Maharashtra,Solapur,Mangalvedhe,17.4169,75.45875,exact
+MH,Maharashtra,Solapur,Mohol,17.77741,75.61585,exact
+MH,Maharashtra,Solapur,Pandharpur,17.71088,75.31364,exact
+MH,Maharashtra,Solapur,Sangole,17.39689,75.12645,exact
+MH,Maharashtra,Solapur,Solapur North,17.75011,75.84884,exact
+MH,Maharashtra,Solapur,Solapur South,17.56996,75.91633,exact
+MH,Maharashtra,Kolhapur,Ajra,16.1245,74.19295,exact
+MH,Maharashtra,Kolhapur,Bavda,16.595,73.91287,exact
+MH,Maharashtra,Kolhapur,Bhudargad,16.22581,74.07084,exact
+MH,Maharashtra,Kolhapur,Chandgad,15.91201,74.24708,exact
+MH,Maharashtra,Kolhapur,Gadhinglaj,16.15963,74.37867,exact
+MH,Maharashtra,Kolhapur,Hatkanangle,16.76215,74.36407,exact
+MH,Maharashtra,Kolhapur,Kagal,16.44199,74.25886,exact
+MH,Maharashtra,Kolhapur,Karvir,16.6492,74.18525,exact
+MH,Maharashtra,Kolhapur,Panhala,16.76734,74.05005,exact
+MH,Maharashtra,Kolhapur,Radhanagari,16.40852,73.99259,exact
+MH,Maharashtra,Kolhapur,Shahuwadi,16.93005,73.88682,exact
+MH,Maharashtra,Kolhapur,Shirol,16.70889,74.57105,exact
+MH,Maharashtra,Chhatrapati Sambhajinagar,Aurangabad,19.87942,75.44384,exact
+MH,Maharashtra,Chhatrapati Sambhajinagar,Gangapur,19.78502,75.06959,exact
+MH,Maharashtra,Chhatrapati Sambhajinagar,Kannad,20.26992,75.18246,exact
+MH,Maharashtra,Chhatrapati Sambhajinagar,Khuldabad,20.07989,75.23104,exact
+MH,Maharashtra,Chhatrapati Sambhajinagar,Paithan,19.58925,75.43587,exact
+MH,Maharashtra,Chhatrapati Sambhajinagar,Phulambri,20.13181,75.46502,exact
+MH,Maharashtra,Chhatrapati Sambhajinagar,Sillod,20.39702,75.61853,exact
+MH,Maharashtra,Chhatrapati Sambhajinagar,Soegaon,20.5482,75.56182,exact
+MH,Maharashtra,Chhatrapati Sambhajinagar,Vaijapur,19.95986,74.82122,exact
+MH,Maharashtra,Jalna,Ambad,19.55999,75.75353,exact
+MH,Maharashtra,Jalna,Badnapur,19.91923,75.74787,exact
+MH,Maharashtra,Jalna,Bhokardan,20.25384,75.80905,exact
+MH,Maharashtra,Jalna,Ghansawangi,19.49873,76.01944,exact
+MH,Maharashtra,Jalna,Jafferabad,20.19038,76.01795,exact
+MH,Maharashtra,Jalna,Jalna,19.81259,76.03514,exact
+MH,Maharashtra,Jalna,Mantha,19.74355,76.38686,exact
+MH,Maharashtra,Jalna,Partur,19.49627,76.23173,exact
+MH,Maharashtra,Beed,Ambejogai,18.7038,76.43782,exact
+MH,Maharashtra,Beed,Ashti,18.90776,75.09122,exact
+MH,Maharashtra,Beed,Bid,18.91968,75.75991,exact
+MH,Maharashtra,Beed,Dharur,18.86113,76.17044,exact
+MH,Maharashtra,Beed,Georai,19.24454,75.74077,exact
+MH,Maharashtra,Beed,Kaij,18.71664,76.05028,exact
+MH,Maharashtra,Beed,Manjlegaon,19.155,76.19649,exact
+MH,Maharashtra,Beed,Parli,18.89284,76.46972,exact
+MH,Maharashtra,Beed,Patoda,18.85882,75.45696,exact
+MH,Maharashtra,Beed,Shirur (Kasar),19.04953,75.46727,exact
+MH,Maharashtra,Beed,Wadwani,18.98288,76.07848,exact
+MH,Maharashtra,Dharashiv,Bhum,18.49891,75.59649,exact
+MH,Maharashtra,Dharashiv,Kalamb,18.48441,76.04532,exact
+MH,Maharashtra,Dharashiv,Lohara,17.95419,76.38764,exact
+MH,Maharashtra,Dharashiv,Osmanabad,18.22359,76.12647,exact
+MH,Maharashtra,Dharashiv,Paranda,18.35624,75.45943,exact
+MH,Maharashtra,Dharashiv,Tuljapur,17.88243,76.12747,exact
+MH,Maharashtra,Dharashiv,Umarga,17.837,76.57455,exact
+MH,Maharashtra,Dharashiv,Washi,18.55323,75.78409,exact
+MH,Maharashtra,Latur,Ahmadpur,18.70099,76.91439,exact
+MH,Maharashtra,Latur,Ausa,18.1857,76.49718,exact
+MH,Maharashtra,Latur,Chakur,18.50854,76.83638,exact
+MH,Maharashtra,Latur,Deoni,18.2438,77.0228,exact
+MH,Maharashtra,Latur,Jalkot,18.59264,77.16742,exact
+MH,Maharashtra,Latur,Latur,18.42245,76.46026,exact
+MH,Maharashtra,Latur,Nilanga,18.08064,76.78827,exact
+MH,Maharashtra,Latur,Renapur,18.57281,76.58487,exact
+MH,Maharashtra,Latur,Shirur-Anantpal,18.32985,76.83064,exact
+MH,Maharashtra,Latur,Udgir,18.41677,77.0934,exact
+MH,Maharashtra,Nanded,Ardhapur,19.27562,77.37622,exact
+MH,Maharashtra,Nanded,Bhokar,19.20387,77.71299,exact
+MH,Maharashtra,Nanded,Biloli,18.76389,77.68427,exact
+MH,Maharashtra,Nanded,Deglur,18.4881,77.54843,exact
+MH,Maharashtra,Nanded,Dharmabad,18.90861,77.79129,exact
+MH,Maharashtra,Nanded,Hadgaon,19.45312,77.57497,exact
+MH,Maharashtra,Nanded,Himayatnagar,19.39869,77.85137,exact
+MH,Maharashtra,Nanded,Kandhar,18.82634,77.24343,exact
+MH,Maharashtra,Nanded,Kinwat,19.57678,78.2436,exact
+MH,Maharashtra,Nanded,Loha,18.96716,77.18117,exact
+MH,Maharashtra,Nanded,Mahoor,19.81292,77.99779,exact
+MH,Maharashtra,Nanded,Mudkhed,19.14182,77.47788,exact
+MH,Maharashtra,Nanded,Mukhed,18.60442,77.37552,exact
+MH,Maharashtra,Nanded,Naigaon (Khairgaon),18.87324,77.50963,exact
+MH,Maharashtra,Nanded,Nanded,19.16049,77.2837,exact
+MH,Maharashtra,Nanded,Umri,19.03635,77.63981,exact
+MH,Maharashtra,Parbhani,Gangakhed,18.91419,76.74834,exact
+MH,Maharashtra,Parbhani,Jintur,19.61417,76.68959,exact
+MH,Maharashtra,Parbhani,Manwath,19.26377,76.54996,exact
+MH,Maharashtra,Parbhani,Palam,18.97832,76.94988,exact
+MH,Maharashtra,Parbhani,Parbhani,19.25189,76.76065,exact
+MH,Maharashtra,Parbhani,Pathri,19.23498,76.38303,exact
+MH,Maharashtra,Parbhani,Purna,19.16367,77.00533,exact
+MH,Maharashtra,Parbhani,Sailu,19.47639,76.47298,exact
+MH,Maharashtra,Parbhani,Sonpeth,19.00005,76.56708,exact
+MH,Maharashtra,Hingoli,Aundha (Nagnath),19.55367,77.0311,exact
+MH,Maharashtra,Hingoli,Basmath,19.37119,77.12195,exact
+MH,Maharashtra,Hingoli,Hingoli,19.78925,77.16129,exact
+MH,Maharashtra,Hingoli,Kalamnuri,19.56785,77.35504,exact
+MH,Maharashtra,Hingoli,Sengaon,19.83874,76.86924,exact
+MH,Maharashtra,Amravati,Achalpur,21.22973,77.4669,exact
+MH,Maharashtra,Amravati,Amravati,20.99541,77.81122,exact
+MH,Maharashtra,Amravati,Anjangaon Surji,21.12506,77.29917,exact
+MH,Maharashtra,Amravati,Bhatkuli,20.97361,77.60232,exact
+MH,Maharashtra,Amravati,Chandur Railway,20.77949,77.96725,exact
+MH,Maharashtra,Amravati,Chandurbazar,21.26559,77.69157,exact
+MH,Maharashtra,Amravati,Chikhaldara,21.4559,77.24084,exact
+MH,Maharashtra,Amravati,Daryapur,20.95537,77.32637,exact
+MH,Maharashtra,Amravati,Dhamangaon Railway,20.78728,78.16891,exact
+MH,Maharashtra,Amravati,Dharni,21.4481,76.87851,exact
+MH,Maharashtra,Amravati,Morshi,21.27747,77.95625,exact
+MH,Maharashtra,Amravati,Nandgaon-Khandeshwar,20.69171,77.76179,exact
+MH,Maharashtra,Amravati,Teosa,21.02052,78.04036,exact
+MH,Maharashtra,Amravati,Warud,21.46025,78.2806,exact
+MH,Maharashtra,Akola,Akola,20.7312,77.08967,exact
+MH,Maharashtra,Akola,Akot,21.05863,77.05807,exact
+MH,Maharashtra,Akola,Balapur,20.73255,76.83289,exact
+MH,Maharashtra,Akola,Barshitakli,20.52463,77.15287,exact
+MH,Maharashtra,Akola,Murtijapur,20.74295,77.41599,exact
+MH,Maharashtra,Akola,Patur,20.42957,76.85021,exact
+MH,Maharashtra,Akola,Telhara,21.04478,76.87095,exact
+MH,Maharashtra,Washim,Karanja,20.5405,77.51236,exact
+MH,Maharashtra,Washim,Malegaon,20.26117,77.01005,exact
+MH,Maharashtra,Washim,Mangrulpir,20.30344,77.32741,exact
+MH,Maharashtra,Washim,Manora,20.19826,77.53333,exact
+MH,Maharashtra,Washim,Risod,20.03745,76.79326,exact
+MH,Maharashtra,Washim,Washim,20.08253,77.18478,exact
+MH,Maharashtra,Buldhana,Buldana,20.4602,76.11053,exact
+MH,Maharashtra,Buldhana,Chikhli,20.3547,76.32912,exact
+MH,Maharashtra,Buldhana,Deolgaon Raja,20.06976,76.15375,exact
+MH,Maharashtra,Buldhana,Jalgaon (Jamod),21.04927,76.50986,exact
+MH,Maharashtra,Buldhana,Khamgaon,20.6041,76.54976,exact
+MH,Maharashtra,Buldhana,Lonar,19.98342,76.51009,exact
+MH,Maharashtra,Buldhana,Malkapur,20.89106,76.19816,exact
+MH,Maharashtra,Buldhana,Mehkar,20.25094,76.61294,exact
+MH,Maharashtra,Buldhana,Motala,20.67867,76.15002,exact
+MH,Maharashtra,Buldhana,Nandura,20.83203,76.37728,exact
+MH,Maharashtra,Buldhana,Sangrampur,21.0799,76.69734,exact
+MH,Maharashtra,Buldhana,Shegaon,20.80956,76.63431,exact
+MH,Maharashtra,Buldhana,Sindkhed Raja,20.0216,76.28354,exact
+MH,Maharashtra,Yavatmal,Arni,20.03687,78.01024,exact
+MH,Maharashtra,Yavatmal,Babulgaon,20.57292,78.14285,exact
+MH,Maharashtra,Yavatmal,Darwha,20.31982,77.7681,exact
+MH,Maharashtra,Yavatmal,Digras,20.09711,77.76576,exact
+MH,Maharashtra,Yavatmal,Ghatanji,20.03889,78.30711,exact
+MH,Maharashtra,Yavatmal,Kalamb,20.38798,78.36589,exact
+MH,Maharashtra,Yavatmal,Kelapur,20.02048,78.52856,exact
+MH,Maharashtra,Yavatmal,Mahagaon,19.83613,77.76418,exact
+MH,Maharashtra,Yavatmal,Maregaon,20.13491,78.78653,exact
+MH,Maharashtra,Yavatmal,Ner,20.48779,77.85213,exact
+MH,Maharashtra,Yavatmal,Pusad,19.89858,77.48707,exact
+MH,Maharashtra,Yavatmal,Ralegaon,20.31455,78.5971,exact
+MH,Maharashtra,Yavatmal,Umarkhed,19.59529,77.86868,exact
+MH,Maharashtra,Yavatmal,Wani,19.96894,78.96379,exact
+MH,Maharashtra,Yavatmal,Yavatmal,20.30038,78.1313,exact
+MH,Maharashtra,Yavatmal,Zari-Jamani,19.87801,78.74171,exact
+MH,Maharashtra,Nagpur,Bhiwapur,20.72943,79.37483,exact
+MH,Maharashtra,Nagpur,Hingna,21.00332,78.87085,exact
+MH,Maharashtra,Nagpur,Kalameshwar,21.27655,78.85879,exact
+MH,Maharashtra,Nagpur,Kamptee,21.15887,79.2314,exact
+MH,Maharashtra,Nagpur,Katol,21.23036,78.63514,exact
+MH,Maharashtra,Nagpur,Kuhi,20.98361,79.45002,exact
+MH,Maharashtra,Nagpur,Mauda,21.23145,79.43997,exact
+MH,Maharashtra,Nagpur,Nagpur (Rural),20.94049,79.06381,exact
+MH,Maharashtra,Nagpur,Narkhed,21.38373,78.48858,exact
+MH,Maharashtra,Nagpur,Parseoni,21.43194,79.15338,exact
+MH,Maharashtra,Nagpur,Ramtek,21.51723,79.35232,exact
+MH,Maharashtra,Nagpur,Savner,21.42666,78.94068,exact
+MH,Maharashtra,Nagpur,Umred,20.84959,79.19794,exact
+MH,Maharashtra,Wardha,Arvi,20.94131,78.3357,exact
+MH,Maharashtra,Wardha,Ashti,21.22333,78.18505,exact
+MH,Maharashtra,Wardha,Deoli,20.61469,78.42499,exact
+MH,Maharashtra,Wardha,Hinganghat,20.4801,78.76147,exact
+MH,Maharashtra,Wardha,Karanja,21.10666,78.43926,exact
+MH,Maharashtra,Wardha,Samudrapur,20.61705,79.0098,exact
+MH,Maharashtra,Wardha,Seloo,20.86071,78.71352,exact
+MH,Maharashtra,Wardha,Wardha,20.71894,78.58973,exact
+MH,Maharashtra,Bhandara,Bhandara,21.12373,79.6749,exact
+MH,Maharashtra,Bhandara,Lakhandur,20.79304,79.86653,exact
+MH,Maharashtra,Bhandara,Lakhani,21.0084,79.85459,exact
+MH,Maharashtra,Bhandara,Mohadi,21.31211,79.66652,exact
+MH,Maharashtra,Bhandara,Pauni,20.81907,79.66873,exact
+MH,Maharashtra,Bhandara,Sakoli,21.10478,79.97359,exact
+MH,Maharashtra,Bhandara,Tumsar,21.46948,79.70245,exact
+MH,Maharashtra,Gondia,Amgaon,21.36875,80.36199,exact
+MH,Maharashtra,Gondia,Arjuni Morgaon,20.82176,80.11987,exact
+MH,Maharashtra,Gondia,Deori,20.97393,80.36929,exact
+MH,Maharashtra,Gondia,Gondiya,21.50419,80.17967,exact
+MH,Maharashtra,Gondia,Goregaon,21.30737,80.20777,exact
+MH,Maharashtra,Gondia,Sadak-Arjuni,21.12734,80.16325,exact
+MH,Maharashtra,Gondia,Salekasa,21.28522,80.52193,exact
+MH,Maharashtra,Gondia,Tirora,21.37478,79.94919,exact
+MH,Maharashtra,Chandrapur,Ballarpur,19.84159,79.38105,exact
+MH,Maharashtra,Chandrapur,Bhadravati,20.19056,79.22625,exact
+MH,Maharashtra,Chandrapur,Brahmapuri,20.49323,79.85266,exact
+MH,Maharashtra,Chandrapur,Chandrapur,20.01189,79.38717,exact
+MH,Maharashtra,Chandrapur,Chimur,20.51311,79.40389,exact
+MH,Maharashtra,Chandrapur,Gondpipri,19.68637,79.62129,exact
+MH,Maharashtra,Chandrapur,Jiwati,19.59877,79.04524,exact
+MH,Maharashtra,Chandrapur,Korpana,19.75952,79.05928,exact
+MH,Maharashtra,Chandrapur,Mul,20.04706,79.6832,exact
+MH,Maharashtra,Chandrapur,Nagbhir,20.52526,79.66143,exact
+MH,Maharashtra,Chandrapur,Pombhurna,19.87323,79.66102,exact
+MH,Maharashtra,Chandrapur,Rajura,19.67532,79.30561,exact
+MH,Maharashtra,Chandrapur,Sawali,20.13615,79.86968,exact
+MH,Maharashtra,Chandrapur,Sindewahi,20.2769,79.62188,exact
+MH,Maharashtra,Chandrapur,Warora,20.35176,79.03453,exact
+MH,Maharashtra,Gadchiroli,Aheri,19.2608,80.14479,exact
+MH,Maharashtra,Gadchiroli,Armori,20.42328,80.08859,exact
+MH,Maharashtra,Gadchiroli,Bhamragad,19.44417,80.61177,exact
+MH,Maharashtra,Gadchiroli,Chamorshi,19.84634,79.94802,exact
+MH,Maharashtra,Gadchiroli,Desaiganj (Vadasa),20.62206,80.02146,exact
+MH,Maharashtra,Gadchiroli,Dhanora,20.23902,80.35584,exact
+MH,Maharashtra,Gadchiroli,Etapalli,19.72465,80.37959,exact
+MH,Maharashtra,Gadchiroli,Gadchiroli,20.12873,80.08396,exact
+MH,Maharashtra,Gadchiroli,Korchi,20.65122,80.4859,exact
+MH,Maharashtra,Gadchiroli,Kurkheda,20.57783,80.27414,exact
+MH,Maharashtra,Gadchiroli,Mulchera,19.64898,80.02581,exact
+MH,Maharashtra,Gadchiroli,Sironcha,18.87913,80.10436,exact
+TN,Tamil Nadu,Ariyalur,Ariyalur,11.0499,79.11291,exact
+TN,Tamil Nadu,Ariyalur,Sendurai,11.27644,79.20972,exact
+TN,Tamil Nadu,Ariyalur,Udayarpalayam,11.15026,79.35057,exact
+TN,Tamil Nadu,Chengalpattu,Chengalpattu,12.77772,80.03145,exact
+TN,Tamil Nadu,Chengalpattu,Cheyyur,12.37819,79.84713,exact
+TN,Tamil Nadu,Chengalpattu,Maduranthakam,12.47908,79.85213,exact
+TN,Tamil Nadu,Chengalpattu,Sholinganallur,12.92388,80.23077,state_unique
+TN,Tamil Nadu,Chengalpattu,Tambaram,12.9081,80.14979,exact
+TN,Tamil Nadu,Chengalpattu,Tirukalukundram,12.57709,80.07535,exact
+TN,Tamil Nadu,Chennai,(district total; no Census villages),13.08398,80.23356,district
+TN,Tamil Nadu,Coimbatore,Coimbatore North,11.10075,76.90925,exact
+TN,Tamil Nadu,Coimbatore,Coimbatore South,10.96856,76.82701,exact
+TN,Tamil Nadu,Coimbatore,Mettupalayam,11.26883,76.89849,exact
+TN,Tamil Nadu,Coimbatore,Pollachi,10.68095,77.02658,exact
+TN,Tamil Nadu,Coimbatore,Sulur,10.97215,77.1544,exact
+TN,Tamil Nadu,Cuddalore,Chidambaram,11.40369,79.68254,exact
+TN,Tamil Nadu,Cuddalore,Cuddalore,11.73267,79.72283,exact
+TN,Tamil Nadu,Cuddalore,Kattumannarkoil,11.28491,79.56654,exact
+TN,Tamil Nadu,Cuddalore,Kurinjipadi,11.58999,79.60198,exact
+TN,Tamil Nadu,Cuddalore,Panruti,11.7418,79.54235,exact
+TN,Tamil Nadu,Cuddalore,Tittakudi,11.44722,79.10667,exact
+TN,Tamil Nadu,Cuddalore,Virudhachalam,11.55243,79.36358,exact
+TN,Tamil Nadu,Dharmapuri,Dharmapuri,12.112,78.19378,exact
+TN,Tamil Nadu,Dharmapuri,Harur,12.06071,78.55619,exact
+TN,Tamil Nadu,Dharmapuri,Palakkodu,12.33832,78.02705,exact
+TN,Tamil Nadu,Dharmapuri,Pappireddipatti,11.96046,78.40623,exact
+TN,Tamil Nadu,Dharmapuri,Pennagaram,12.09833,77.88217,exact
+TN,Tamil Nadu,Dindigul,Attur,11.58375,78.64376,state_unique
+TN,Tamil Nadu,Dindigul,Dindigul,10.33562,77.84278,district
+TN,Tamil Nadu,Dindigul,Kodaikanal,10.27098,77.50338,exact
+TN,Tamil Nadu,Dindigul,Natham,10.26301,78.23806,exact
+TN,Tamil Nadu,Dindigul,Nilakkottai,10.14678,77.8198,exact
+TN,Tamil Nadu,Dindigul,Oddanchatram,10.55917,77.71984,exact
+TN,Tamil Nadu,Dindigul,Palani,10.48809,77.47606,exact
+TN,Tamil Nadu,Dindigul,Vedasandur,10.58209,78.06216,exact
+TN,Tamil Nadu,Erode,Bhavani,11.48806,77.63008,exact
+TN,Tamil Nadu,Erode,Erode,11.35469,77.67738,exact
+TN,Tamil Nadu,Erode,Gobichettipalayam,11.45865,77.42239,exact
+TN,Tamil Nadu,Erode,Perundurai,11.25373,77.56292,exact
+TN,Tamil Nadu,Erode,Sathyamangalam,11.54647,77.24216,exact
+TN,Tamil Nadu,Kallakurichi,Kallakkurichi,11.68505,79.03393,exact
+TN,Tamil Nadu,Kallakurichi,Sankarapuram,11.90692,78.926,exact
+TN,Tamil Nadu,Kallakurichi,Tirukkoyilur,11.9287,79.19445,exact
+TN,Tamil Nadu,Kallakurichi,Ulundurpettai,11.75821,79.29071,exact
+TN,Tamil Nadu,Kancheepuram,Kancheepuram,12.87836,79.69896,state_unique
+TN,Tamil Nadu,Kancheepuram,Sriperumbudur,12.92705,79.94253,state_unique
+TN,Tamil Nadu,Kancheepuram,Uthiramerur,12.65829,79.79611,state_unique
+TN,Tamil Nadu,Kanniyakumari,Agastheeswaram,8.14869,77.46197,exact
+TN,Tamil Nadu,Kanniyakumari,Kalkulam,8.34052,77.33552,exact
+TN,Tamil Nadu,Kanniyakumari,Thovala,8.30979,77.46768,exact
+TN,Tamil Nadu,Kanniyakumari,Vilavancode,8.36677,77.22282,exact
+TN,Tamil Nadu,Karur,Aravakurichi,10.85496,77.89985,exact
+TN,Tamil Nadu,Karur,Kadavur,10.70594,78.2293,exact
+TN,Tamil Nadu,Karur,Karur,10.8783,78.10611,exact
+TN,Tamil Nadu,Karur,Krishnarayapuram,10.88378,78.29937,exact
+TN,Tamil Nadu,Karur,Kulithalai,10.80703,78.45861,exact
+TN,Tamil Nadu,Krishnagiri,Denkanikottai,12.42728,77.75775,exact
+TN,Tamil Nadu,Krishnagiri,Hosur,12.74299,77.86016,exact
+TN,Tamil Nadu,Krishnagiri,Krishnagiri,12.56346,78.18271,exact
+TN,Tamil Nadu,Krishnagiri,Pochampalli,12.34266,78.35856,exact
+TN,Tamil Nadu,Krishnagiri,Uthangarai,12.26181,78.51869,exact
+TN,Tamil Nadu,Madurai,Madurai North,9.99744,78.11171,exact
+TN,Tamil Nadu,Madurai,Madurai South,9.84373,78.11084,exact
+TN,Tamil Nadu,Madurai,Melur,10.08113,78.34667,exact
+TN,Tamil Nadu,Madurai,Peraiyur,9.76418,77.73003,exact
+TN,Tamil Nadu,Madurai,Thirumangalam,9.84214,77.9465,exact
+TN,Tamil Nadu,Madurai,Usilampatti,9.96646,77.82342,exact
+TN,Tamil Nadu,Madurai,Vadipatti,10.08732,78.03647,exact
+TN,Tamil Nadu,Mayiladuthurai,Kuthalam,11.0332,79.58504,exact
+TN,Tamil Nadu,Mayiladuthurai,Mayiladuthurai,11.14846,79.62852,exact
+TN,Tamil Nadu,Mayiladuthurai,Sirkali,11.25,79.76174,exact
+TN,Tamil Nadu,Mayiladuthurai,Tharangambadi,11.06803,79.77307,exact
+TN,Tamil Nadu,Nagapattinam,Kilvelur,10.69008,79.71758,exact
+TN,Tamil Nadu,Nagapattinam,Nagapattinam,10.80548,79.82434,exact
+TN,Tamil Nadu,Nagapattinam,Thirukkuvalai,10.61169,79.71551,exact
+TN,Tamil Nadu,Nagapattinam,Vedaranyam,10.41098,79.76689,exact
+TN,Tamil Nadu,Namakkal,Namakkal,11.28383,78.13666,exact
+TN,Tamil Nadu,Namakkal,Paramathi-Velur,11.19196,77.9568,exact
+TN,Tamil Nadu,Namakkal,Rasipuram,11.49489,78.27022,exact
+TN,Tamil Nadu,Namakkal,Tiruchengode,11.37737,77.97021,exact
+TN,Tamil Nadu,Perambalur,Kunnam,11.3001,79.03687,exact
+TN,Tamil Nadu,Perambalur,Perambalur,11.23073,78.83006,exact
+TN,Tamil Nadu,Perambalur,Veppanthattai,11.38541,78.8238,exact
+TN,Tamil Nadu,Pudukkottai,Alangudi,10.33102,78.98669,exact
+TN,Tamil Nadu,Pudukkottai,Aranthangi,10.19202,79.04619,exact
+TN,Tamil Nadu,Pudukkottai,Avudayarkoil,9.99757,79.04963,exact
+TN,Tamil Nadu,Pudukkottai,Gandarvakkottai,10.59179,79.03795,exact
+TN,Tamil Nadu,Pudukkottai,Iluppur,10.48388,78.67498,exact
+TN,Tamil Nadu,Pudukkottai,Karambakudi,10.45723,79.08496,exact
+TN,Tamil Nadu,Pudukkottai,Kulathur,10.58053,78.82703,exact
+TN,Tamil Nadu,Pudukkottai,Manamelkudi,10.04889,79.15537,exact
+TN,Tamil Nadu,Pudukkottai,Ponnamaravathi,10.33262,78.57338,exact
+TN,Tamil Nadu,Pudukkottai,Pudukkottai,10.45105,78.90498,exact
+TN,Tamil Nadu,Pudukkottai,Thirumayam,10.2453,78.78344,exact
+TN,Tamil Nadu,Ramanathapuram,Kadaladi,9.19741,78.49214,exact
+TN,Tamil Nadu,Ramanathapuram,Kamuthi,9.36887,78.36656,exact
+TN,Tamil Nadu,Ramanathapuram,Mudukulathur,9.37845,78.55396,exact
+TN,Tamil Nadu,Ramanathapuram,Paramakudi,9.50504,78.65157,exact
+TN,Tamil Nadu,Ramanathapuram,Ramanathapuram,9.37236,78.91038,exact
+TN,Tamil Nadu,Ramanathapuram,Rameswaram,9.26647,79.3023,exact
+TN,Tamil Nadu,Ramanathapuram,Tiruvadanai,9.74808,78.91819,exact
+TN,Tamil Nadu,Ranipet,Arakonam,13.06914,79.64676,exact
+TN,Tamil Nadu,Ranipet,Arcot,12.79861,79.34944,exact
+TN,Tamil Nadu,Ranipet,Wallajah,12.97769,79.35494,exact
+TN,Tamil Nadu,Salem,Attur,11.58375,78.64376,exact
+TN,Tamil Nadu,Salem,Edappadi,11.62461,77.84909,exact
+TN,Tamil Nadu,Salem,Gangavalli,11.44588,78.62424,exact
+TN,Tamil Nadu,Salem,Mettur,11.79167,77.68686,exact
+TN,Tamil Nadu,Salem,Omalur,11.71794,78.01762,exact
+TN,Tamil Nadu,Salem,Salem,11.63904,78.21634,exact
+TN,Tamil Nadu,Salem,Sankari,11.51925,77.87035,exact
+TN,Tamil Nadu,Salem,Vazhapadi,11.7017,78.36121,exact
+TN,Tamil Nadu,Salem,Yercaud,11.82827,78.24505,exact
+TN,Tamil Nadu,Sivaganga,Devakottai,9.90683,78.83217,exact
+TN,Tamil Nadu,Sivaganga,Ilayangudi,9.63309,78.66815,exact
+TN,Tamil Nadu,Sivaganga,Karaikkudi,10.0485,78.767,exact
+TN,Tamil Nadu,Sivaganga,Manamadurai,9.68911,78.43884,exact
+TN,Tamil Nadu,Sivaganga,Sivaganga,9.89829,78.45964,exact
+TN,Tamil Nadu,Sivaganga,Tirupathur,12.45163,78.62388,state_unique
+TN,Tamil Nadu,Tenkasi,Alangulam,8.86271,77.49301,exact
+TN,Tamil Nadu,Tenkasi,Sankarankoil,9.12801,77.56184,exact
+TN,Tamil Nadu,Tenkasi,Shenkottai,9.01148,77.2297,exact
+TN,Tamil Nadu,Tenkasi,Sivagiri,9.28971,77.39201,exact
+TN,Tamil Nadu,Tenkasi,Tenkasi,8.92905,77.32184,exact
+TN,Tamil Nadu,Tenkasi,Veerakeralamputhur,8.98841,77.51004,exact
+TN,Tamil Nadu,Thanjavur,Kumbakonam,10.95665,79.40586,exact
+TN,Tamil Nadu,Thanjavur,Orathanadu,10.58556,79.24689,exact
+TN,Tamil Nadu,Thanjavur,Papanasam,10.85205,79.25448,exact
+TN,Tamil Nadu,Thanjavur,Pattukkottai,10.40834,79.33573,exact
+TN,Tamil Nadu,Thanjavur,Peravurani,10.25565,79.20436,exact
+TN,Tamil Nadu,Thanjavur,Thanjavur,10.75,79.05015,exact
+TN,Tamil Nadu,Thanjavur,Thiruvaiyaru,10.8579,79.01485,exact
+TN,Tamil Nadu,Thanjavur,Thiruvidaimarudur,11.07288,79.48097,exact
+TN,Tamil Nadu,The Nilgiris,Coonoor,11.32968,76.76779,exact
+TN,Tamil Nadu,The Nilgiris,Gudalur,11.54677,76.47601,exact
+TN,Tamil Nadu,The Nilgiris,Kotagiri,11.43564,76.89471,exact
+TN,Tamil Nadu,The Nilgiris,Kundah,11.26636,76.59466,exact
+TN,Tamil Nadu,The Nilgiris,Panthalur,11.53298,76.32453,exact
+TN,Tamil Nadu,The Nilgiris,Udhagamandalam,11.48488,76.6769,exact
+TN,Tamil Nadu,Theni,Andipatti,9.81477,77.52861,exact
+TN,Tamil Nadu,Theni,Bodinayakanur,10.04616,77.35272,exact
+TN,Tamil Nadu,Theni,Periyakulam,10.12117,77.59445,exact
+TN,Tamil Nadu,Theni,Theni,9.96032,77.45851,exact
+TN,Tamil Nadu,Theni,Uthamapalayam,9.76505,77.31249,exact
+TN,Tamil Nadu,Thiruvallur,Ambattur,13.10992,80.1713,state_unique
+TN,Tamil Nadu,Thiruvallur,Gummidipoondi,13.42131,80.06638,exact
+TN,Tamil Nadu,Thiruvallur,Mathavaram,13.15438,80.21998,state_unique
+TN,Tamil Nadu,Thiruvallur,Pallipattu,13.21013,79.43926,exact
+TN,Tamil Nadu,Thiruvallur,Ponneri,13.32978,80.22987,exact
+TN,Tamil Nadu,Thiruvallur,Poonamallee,13.06439,80.06823,exact
+TN,Tamil Nadu,Thiruvallur,Thiruvallur,13.13457,79.90531,exact
+TN,Tamil Nadu,Thiruvallur,Tiruttani,13.16095,79.55126,exact
+TN,Tamil Nadu,Thiruvallur,Uthukkottai,13.28157,79.95825,exact
+TN,Tamil Nadu,Thiruvarur,Kodavasal,10.89033,79.53015,fuzzy
+TN,Tamil Nadu,Thiruvarur,Mannargudi,10.59248,79.47733,exact
+TN,Tamil Nadu,Thiruvarur,Nannilam,10.91848,79.64633,exact
+TN,Tamil Nadu,Thiruvarur,Needamangalam,10.73753,79.40489,exact
+TN,Tamil Nadu,Thiruvarur,Thiruthuraipoondi,10.45431,79.59817,exact
+TN,Tamil Nadu,Thiruvarur,Thiruvarur,10.7652,79.63295,exact
+TN,Tamil Nadu,Thiruvarur,Valangaiman,10.85421,79.36617,exact
+TN,Tamil Nadu,Thoothukkudi,Ettayapuram,9.17558,78.01943,state_unique
+TN,Tamil Nadu,Thoothukkudi,Kovilpatti,9.16134,77.82474,state_unique
+TN,Tamil Nadu,Thoothukkudi,Ottapidaram,8.92172,78.02386,state_unique
+TN,Tamil Nadu,Thoothukkudi,Sathankulam,8.44114,77.90892,state_unique
+TN,Tamil Nadu,Thoothukkudi,Srivaikuntam,8.68896,77.92501,state_unique
+TN,Tamil Nadu,Thoothukkudi,Thoothukkudi,8.76996,78.06194,state_unique
+TN,Tamil Nadu,Thoothukkudi,Tiruchendur,8.52292,78.03039,state_unique
+TN,Tamil Nadu,Thoothukkudi,Vilathikulam,9.15275,78.19418,state_unique
+TN,Tamil Nadu,Tiruchirappalli,Lalgudi,10.96592,78.87964,exact
+TN,Tamil Nadu,Tiruchirappalli,Manachanallur,10.98049,78.71315,exact
+TN,Tamil Nadu,Tiruchirappalli,Manapparai,10.59089,78.35304,exact
+TN,Tamil Nadu,Tiruchirappalli,Musiri,11.03631,78.49731,exact
+TN,Tamil Nadu,Tiruchirappalli,Srirangam,10.78833,78.61383,exact
+TN,Tamil Nadu,Tiruchirappalli,Thiruverumbur,10.74963,78.79363,exact
+TN,Tamil Nadu,Tiruchirappalli,Thottiyam,11.01387,78.28996,exact
+TN,Tamil Nadu,Tiruchirappalli,Thuraiyur,11.21767,78.5778,exact
+TN,Tamil Nadu,Tiruchirappalli,Tiruchirappalli,10.77222,78.70075,fuzzy
+TN,Tamil Nadu,Tirunelveli,Ambasamudram,8.70703,77.34712,exact
+TN,Tamil Nadu,Tirunelveli,Nanguneri,8.49755,77.63811,exact
+TN,Tamil Nadu,Tirunelveli,Palayamkottai,8.69142,77.74924,exact
+TN,Tamil Nadu,Tirunelveli,Radhapuram,8.29027,77.69575,exact
+TN,Tamil Nadu,Tirunelveli,Tirunelveli,8.77493,77.67554,exact
+TN,Tamil Nadu,Tirupathur,Ambur,12.77156,78.7478,exact
+TN,Tamil Nadu,Tirupathur,Tirupathur,12.45163,78.62388,exact
+TN,Tamil Nadu,Tirupathur,VANIYAMBADI,12.61631,78.68219,exact
+TN,Tamil Nadu,Tiruppur,Avanashi,11.23286,77.25572,exact
+TN,Tamil Nadu,Tiruppur,Dharapuram,10.77086,77.5569,exact
+TN,Tamil Nadu,Tiruppur,Kangeyam,10.98842,77.61478,exact
+TN,Tamil Nadu,Tiruppur,Madathukulam,10.57248,77.34809,exact
+TN,Tamil Nadu,Tiruppur,Palladam,10.97457,77.28002,exact
+TN,Tamil Nadu,Tiruppur,Tiruppur,10.94033,77.38311,district
+TN,Tamil Nadu,Tiruppur,Udumalaipettai,10.51723,77.21201,exact
+TN,Tamil Nadu,Tiruvannamalai,Arani,12.69118,79.25833,exact
+TN,Tamil Nadu,Tiruvannamalai,Chengam,12.28223,78.83362,exact
+TN,Tamil Nadu,Tiruvannamalai,Cheyyar,12.64141,79.5379,exact
+TN,Tamil Nadu,Tiruvannamalai,Polur,12.57353,79.15261,exact
+TN,Tamil Nadu,Tiruvannamalai,Thandrampet,12.11275,78.86754,exact
+TN,Tamil Nadu,Tiruvannamalai,Tiruvannamalai,12.23839,79.09046,exact
+TN,Tamil Nadu,Tiruvannamalai,Vandavasi,12.47148,79.57158,exact
+TN,Tamil Nadu,Vellore,Gudiyatham,12.99415,78.90101,exact
+TN,Tamil Nadu,Vellore,Katpadi,13.01264,79.13894,exact
+TN,Tamil Nadu,Vellore,Vellore,12.84475,79.13494,exact
+TN,Tamil Nadu,Viluppuram,Gingee,12.22259,79.39882,state_unique
+TN,Tamil Nadu,Viluppuram,Tindivanam,12.22662,79.64645,state_unique
+TN,Tamil Nadu,Viluppuram,Vanur,12.0684,79.75334,state_unique
+TN,Tamil Nadu,Viluppuram,Viluppuram,11.91983,79.53787,state_unique
+TN,Tamil Nadu,Virudhunagar,Aruppukkottai,9.4361,78.14823,exact
+TN,Tamil Nadu,Virudhunagar,Kariapatti,9.65252,78.12479,exact
+TN,Tamil Nadu,Virudhunagar,Rajapalayam,9.42595,77.4967,exact
+TN,Tamil Nadu,Virudhunagar,Sattur,9.33266,77.94066,exact
+TN,Tamil Nadu,Virudhunagar,Sivakasi,9.48705,77.79467,exact
+TN,Tamil Nadu,Virudhunagar,Srivilliputhur,9.57031,77.62189,exact
+TN,Tamil Nadu,Virudhunagar,Tiruchuli,9.59371,78.27612,exact
+TN,Tamil Nadu,Virudhunagar,Virudhunagar,9.53353,77.93195,exact
+UP,Uttar Pradesh,Agra,Agra,27.1459,78.01379,exact
+UP,Uttar Pradesh,Agra,Bah,26.8661,78.53395,exact
+UP,Uttar Pradesh,Agra,Etmadpur,27.2946,78.13253,exact
+UP,Uttar Pradesh,Agra,Fatehabad,27.0189,78.22204,exact
+UP,Uttar Pradesh,Agra,Kheragarh,26.90532,77.61558,exact
+UP,Uttar Pradesh,Agra,Kiraoli,27.12949,77.73551,exact
+UP,Uttar Pradesh,Aligarh,Atrauli,27.98419,78.39841,exact
+UP,Uttar Pradesh,Aligarh,Gabhana,28.0566,77.93311,exact
+UP,Uttar Pradesh,Aligarh,Iglas,27.73708,77.90695,exact
+UP,Uttar Pradesh,Aligarh,Khair,27.99493,77.71015,exact
+UP,Uttar Pradesh,Aligarh,Koil,27.8692,78.15995,exact
+UP,Uttar Pradesh,Ambedkar Nagar,Akbarpur,26.41589,82.53594,exact
+UP,Uttar Pradesh,Ambedkar Nagar,Allapur,26.41153,82.95405,exact
+UP,Uttar Pradesh,Ambedkar Nagar,Bhiti,26.4518,82.36004,exact
+UP,Uttar Pradesh,Ambedkar Nagar,Jalalpur,26.30134,82.74784,exact
+UP,Uttar Pradesh,Ambedkar Nagar,Tanda,26.53067,82.66532,exact
+UP,Uttar Pradesh,Amethi,Amethi,26.14387,81.87411,exact
+UP,Uttar Pradesh,Amethi,Gauriganj,26.28076,81.68319,exact
+UP,Uttar Pradesh,Amethi,Musafirkhana,26.47876,81.67983,exact
+UP,Uttar Pradesh,Amethi,Tiloi,26.39118,81.46302,exact
+UP,Uttar Pradesh,Amroha,Amroha,28.9046,78.48607,exact
+UP,Uttar Pradesh,Amroha,Dhanaura,28.93647,78.2211,exact
+UP,Uttar Pradesh,Amroha,Hasanpur,28.64584,78.30437,exact
+UP,Uttar Pradesh,Auraiya,Auraiya,26.52858,79.4315,exact
+UP,Uttar Pradesh,Auraiya,Bidhuna,26.7635,79.51782,exact
+UP,Uttar Pradesh,Ayodhya,Bikapur,26.54016,82.17153,exact
+UP,Uttar Pradesh,Ayodhya,Faizabad,26.67972,82.27787,exact
+UP,Uttar Pradesh,Ayodhya,Milkipur,26.60662,81.89113,exact
+UP,Uttar Pradesh,Ayodhya,Rudauli,26.74214,81.69971,exact
+UP,Uttar Pradesh,Ayodhya,Sohawal,26.74411,82.00708,exact
+UP,Uttar Pradesh,Azamgarh,Azamgarh,26.00539,83.22295,exact
+UP,Uttar Pradesh,Azamgarh,Burhanpur,26.25945,82.96565,exact
+UP,Uttar Pradesh,Azamgarh,Lalganj,25.78547,83.0148,exact
+UP,Uttar Pradesh,Azamgarh,Mehnagar,25.85293,83.16394,exact
+UP,Uttar Pradesh,Azamgarh,Nizamabad,26.04797,82.99058,exact
+UP,Uttar Pradesh,Azamgarh,Phulpur,26.0464,82.7935,exact
+UP,Uttar Pradesh,Azamgarh,Sagri,26.23664,83.2574,exact
+UP,Uttar Pradesh,Baghpat,Baghpat,28.97331,77.32354,exact
+UP,Uttar Pradesh,Baghpat,Baraut,29.15476,77.30025,exact
+UP,Uttar Pradesh,Baghpat,Khekada,28.8533,77.30835,exact
+UP,Uttar Pradesh,Bahraich,Bahraich,27.48386,81.75628,exact
+UP,Uttar Pradesh,Bahraich,Kaiserganj,27.30934,81.56883,exact
+UP,Uttar Pradesh,Bahraich,Mahasi,27.58104,81.41799,exact
+UP,Uttar Pradesh,Bahraich,Nanpara,27.99828,81.39194,exact
+UP,Uttar Pradesh,Ballia,Bairia,25.77079,84.49971,exact
+UP,Uttar Pradesh,Ballia,Ballia,25.749,84.1218,exact
+UP,Uttar Pradesh,Ballia,Bansdih,25.88854,84.27556,exact
+UP,Uttar Pradesh,Ballia,Belthara Road,26.07102,83.82297,exact
+UP,Uttar Pradesh,Ballia,Rasra,25.88327,83.88426,exact
+UP,Uttar Pradesh,Ballia,Sikanderpur,26.01606,84.04012,exact
+UP,Uttar Pradesh,Balrampur,Balrampur,27.5649,82.20463,exact
+UP,Uttar Pradesh,Balrampur,Tulsipur,27.54455,82.49785,exact
+UP,Uttar Pradesh,Balrampur,Utraula,27.23833,82.36821,exact
+UP,Uttar Pradesh,Banda,Atarra,25.30937,80.61973,exact
+UP,Uttar Pradesh,Banda,Baberu,25.53992,80.77453,exact
+UP,Uttar Pradesh,Banda,Banda,25.62796,80.40193,exact
+UP,Uttar Pradesh,Banda,Naraini,25.1845,80.4553,exact
+UP,Uttar Pradesh,Bara Banki,Fatehpur,27.17472,81.15103,exact
+UP,Uttar Pradesh,Bara Banki,Haidergarh,26.6671,81.36563,exact
+UP,Uttar Pradesh,Bara Banki,Nawabganj,26.92972,81.2137,exact
+UP,Uttar Pradesh,Bara Banki,Ramnagar,27.14077,81.37696,exact
+UP,Uttar Pradesh,Bara Banki,Ramsanehighat,26.83166,81.56548,exact
+UP,Uttar Pradesh,Bara Banki,Sirauli Gauspur,26.97144,81.48368,exact
+UP,Uttar Pradesh,Bareilly,Aonla,28.3209,79.19692,exact
+UP,Uttar Pradesh,Bareilly,Baheri,28.74301,79.50306,exact
+UP,Uttar Pradesh,Bareilly,Bareilly,28.40462,79.44025,exact
+UP,Uttar Pradesh,Bareilly,Faridpur,28.21105,79.57739,exact
+UP,Uttar Pradesh,Bareilly,Meerganj,28.54404,79.27289,exact
+UP,Uttar Pradesh,Bareilly,Nawabganj,28.49866,79.62584,exact
+UP,Uttar Pradesh,Basti,Basti,26.71379,82.77779,exact
+UP,Uttar Pradesh,Basti,Bhanpur,26.99655,82.68528,exact
+UP,Uttar Pradesh,Basti,Harraiya,26.80445,82.46487,exact
+UP,Uttar Pradesh,Basti,Rudhauli,26.96468,82.81928,exact
+UP,Uttar Pradesh,Bhadohi,Aurai,25.2896,82.56237,exact
+UP,Uttar Pradesh,Bhadohi,Bhadohi,25.42624,82.50015,exact
+UP,Uttar Pradesh,Bhadohi,Gyanpur,25.31702,82.36867,exact
+UP,Uttar Pradesh,Bijnor,Bijnor,29.40803,78.14839,exact
+UP,Uttar Pradesh,Bijnor,Chandpur,29.13214,78.29832,exact
+UP,Uttar Pradesh,Bijnor,Dhampur,29.25805,78.51042,exact
+UP,Uttar Pradesh,Bijnor,Nagina,29.50561,78.49014,exact
+UP,Uttar Pradesh,Bijnor,Najibabad,29.61687,78.29949,exact
+UP,Uttar Pradesh,Budaun,Bilsi,28.14692,78.91801,exact
+UP,Uttar Pradesh,Budaun,Bisauli,28.30613,78.90579,exact
+UP,Uttar Pradesh,Budaun,Budaun,28.00469,79.10228,exact
+UP,Uttar Pradesh,Budaun,Dataganj,27.92512,79.3372,exact
+UP,Uttar Pradesh,Budaun,Gunnaur,28.28024,78.46847,state_unique
+UP,Uttar Pradesh,Budaun,Sahaswan,28.09514,78.73725,exact
+UP,Uttar Pradesh,Bulandshahr,Anupshahr,28.40377,78.17325,exact
+UP,Uttar Pradesh,Bulandshahr,Bulandshahr,28.46125,77.88103,exact
+UP,Uttar Pradesh,Bulandshahr,Debai,28.20993,78.27938,exact
+UP,Uttar Pradesh,Bulandshahr,Khurja,28.20468,77.86785,exact
+UP,Uttar Pradesh,Bulandshahr,Shikarpur,28.24039,78.06334,exact
+UP,Uttar Pradesh,Bulandshahr,Siana,28.57158,78.04737,exact
+UP,Uttar Pradesh,Bulandshahr,Sikandrabad,28.42134,77.73185,exact
+UP,Uttar Pradesh,Chandauli,Chakia,24.93885,83.2261,exact
+UP,Uttar Pradesh,Chandauli,Chandauli,25.26481,83.29038,exact
+UP,Uttar Pradesh,Chandauli,Sakaldiha,25.39563,83.28565,exact
+UP,Uttar Pradesh,Chitrakoot,Karwi,25.19527,80.99287,exact
+UP,Uttar Pradesh,Chitrakoot,Mau,25.23792,81.32208,exact
+UP,Uttar Pradesh,Deoria,Barhaj,26.30828,83.75456,exact
+UP,Uttar Pradesh,Deoria,Bhatpar Rani,26.32209,84.06411,exact
+UP,Uttar Pradesh,Deoria,Deoria,26.57922,83.8201,exact
+UP,Uttar Pradesh,Deoria,Rudrapur,26.45256,83.6177,exact
+UP,Uttar Pradesh,Deoria,Salempur,26.27568,83.93111,exact
+UP,Uttar Pradesh,Etah,Aliganj,27.48536,79.09578,exact
+UP,Uttar Pradesh,Etah,Etah,27.55236,78.67421,exact
+UP,Uttar Pradesh,Etah,Jalesar,27.46569,78.35204,exact
+UP,Uttar Pradesh,Etawah,Bharthana,26.78758,79.23562,exact
+UP,Uttar Pradesh,Etawah,Chakarnagar,26.55412,79.13055,exact
+UP,Uttar Pradesh,Etawah,Etawah,26.80355,79.02321,exact
+UP,Uttar Pradesh,Etawah,Jaswantnagar,26.89208,78.88198,exact
+UP,Uttar Pradesh,Etawah,Saifai,26.92961,79.0269,exact
+UP,Uttar Pradesh,Farrukhabad,Amritpur,27.46034,79.64127,exact
+UP,Uttar Pradesh,Farrukhabad,Farrukhabad,27.3043,79.49513,exact
+UP,Uttar Pradesh,Farrukhabad,Kaimganj,27.5397,79.35596,exact
+UP,Uttar Pradesh,Fatehpur,Bindki,26.02999,80.4963,exact
+UP,Uttar Pradesh,Fatehpur,Fatehpur,25.8622,80.81253,exact
+UP,Uttar Pradesh,Fatehpur,Khaga,25.72894,81.12817,exact
+UP,Uttar Pradesh,Firozabad,Firozabad,27.17581,78.41299,exact
+UP,Uttar Pradesh,Firozabad,Jasrana,27.29811,78.58817,exact
+UP,Uttar Pradesh,Firozabad,Shikohabad,27.04474,78.65052,exact
+UP,Uttar Pradesh,Firozabad,Tundla,27.24145,78.28665,exact
+UP,Uttar Pradesh,Gautam Buddha Nagar,Dadri,28.56215,77.50997,exact
+UP,Uttar Pradesh,Gautam Buddha Nagar,Gautam Buddha Nagar,28.39874,77.55101,exact
+UP,Uttar Pradesh,Gautam Buddha Nagar,Jewar,28.18853,77.61695,exact
+UP,Uttar Pradesh,Ghaziabad,Ghaziabad,28.71845,77.40315,exact
+UP,Uttar Pradesh,Ghaziabad,Modinagar,28.81761,77.5497,exact
+UP,Uttar Pradesh,Ghazipur,Ghazipur,25.65906,83.54321,exact
+UP,Uttar Pradesh,Ghazipur,Jakhania,25.71499,83.37885,exact
+UP,Uttar Pradesh,Ghazipur,Mohammadabad,25.69434,83.78418,exact
+UP,Uttar Pradesh,Ghazipur,Saidpur,25.57911,83.25054,exact
+UP,Uttar Pradesh,Ghazipur,Zamania,25.46973,83.66642,exact
+UP,Uttar Pradesh,Gonda,Colonelganj,27.11102,81.75346,exact
+UP,Uttar Pradesh,Gonda,Gonda,27.23305,82.04708,exact
+UP,Uttar Pradesh,Gonda,Mankapur,27.03641,82.3705,exact
+UP,Uttar Pradesh,Gonda,Tarabganj,26.92389,82.02957,exact
+UP,Uttar Pradesh,Gorakhpur,Bansgaon,26.50247,83.4089,exact
+UP,Uttar Pradesh,Gorakhpur,Campierganj,27.00368,83.26319,exact
+UP,Uttar Pradesh,Gorakhpur,Chauri Chaura,26.62107,83.54754,exact
+UP,Uttar Pradesh,Gorakhpur,Gola,26.35983,83.42738,exact
+UP,Uttar Pradesh,Gorakhpur,Gorakhpur,26.79013,83.41025,exact
+UP,Uttar Pradesh,Gorakhpur,Khajni,26.5526,83.2049,exact
+UP,Uttar Pradesh,Gorakhpur,Sahjanwa,26.76274,83.2012,exact
+UP,Uttar Pradesh,Hamirpur,Hamirpur,25.89475,80.08762,exact
+UP,Uttar Pradesh,Hamirpur,Maudaha,25.67689,80.0242,exact
+UP,Uttar Pradesh,Hamirpur,Rath,25.61023,79.52936,exact
+UP,Uttar Pradesh,Hamirpur,Sarila,25.79487,79.66145,exact
+UP,Uttar Pradesh,Hapur,Garhmukteshwar,28.7599,78.06373,exact
+UP,Uttar Pradesh,Hapur,Hapur,28.6954,77.77044,exact
+UP,Uttar Pradesh,Hardoi,Bilgram,27.13075,80.08097,exact
+UP,Uttar Pradesh,Hardoi,Hardoi,27.39248,80.1962,exact
+UP,Uttar Pradesh,Hardoi,Sandila,27.13621,80.49886,exact
+UP,Uttar Pradesh,Hardoi,Sawayajpur,27.40242,79.81243,exact
+UP,Uttar Pradesh,Hardoi,Shahabad,27.63414,80.05785,exact
+UP,Uttar Pradesh,Hathras,Hathras,27.56228,78.07067,exact
+UP,Uttar Pradesh,Hathras,Sadabad,27.41885,78.03638,exact
+UP,Uttar Pradesh,Hathras,Sasni,27.69774,78.10766,exact
+UP,Uttar Pradesh,Hathras,Sikandra Rao,27.67599,78.37579,exact
+UP,Uttar Pradesh,Jalaun,Jalaun,26.20666,79.37875,exact
+UP,Uttar Pradesh,Jalaun,Kalpi,26.08043,79.6802,exact
+UP,Uttar Pradesh,Jalaun,Konch,26.00076,79.12092,exact
+UP,Uttar Pradesh,Jalaun,Madhogarh,26.28906,79.19839,exact
+UP,Uttar Pradesh,Jalaun,Orai,25.92921,79.41102,exact
+UP,Uttar Pradesh,Jaunpur,Badlapur,25.88801,82.42445,exact
+UP,Uttar Pradesh,Jaunpur,Jaunpur,25.76103,82.64754,exact
+UP,Uttar Pradesh,Jaunpur,Kerakat,25.63567,82.90244,exact
+UP,Uttar Pradesh,Jaunpur,Machhlishahr,25.67943,82.31692,exact
+UP,Uttar Pradesh,Jaunpur,Mariahu,25.55424,82.57829,exact
+UP,Uttar Pradesh,Jaunpur,Shahganj,26.01472,82.61801,exact
+UP,Uttar Pradesh,Jhansi,Garautha,25.62873,79.24886,exact
+UP,Uttar Pradesh,Jhansi,Jhansi,25.39653,78.52645,exact
+UP,Uttar Pradesh,Jhansi,Mauranipur,25.28861,79.09003,exact
+UP,Uttar Pradesh,Jhansi,Moth,25.77827,78.93923,exact
+UP,Uttar Pradesh,Jhansi,Tahrauli,25.54726,79.00066,exact
+UP,Uttar Pradesh,Kannauj,Chhibramau,27.07908,79.55329,exact
+UP,Uttar Pradesh,Kannauj,Kannauj,27.05795,79.8611,exact
+UP,Uttar Pradesh,Kannauj,Tirwa,26.9059,79.73509,exact
+UP,Uttar Pradesh,Kanpur Dehat,Akbarpur,26.43069,80.01987,exact
+UP,Uttar Pradesh,Kanpur Dehat,Bhognipur,26.2259,79.84996,exact
+UP,Uttar Pradesh,Kanpur Dehat,Derapur,26.49916,79.77331,exact
+UP,Uttar Pradesh,Kanpur Dehat,Rasulabad,26.67332,79.86076,exact
+UP,Uttar Pradesh,Kanpur Dehat,Sikandra,26.37055,79.65117,exact
+UP,Uttar Pradesh,Kanpur Nagar,Bilhaur,26.73604,80.07853,exact
+UP,Uttar Pradesh,Kanpur Nagar,Ghatampur,26.14749,80.18668,exact
+UP,Uttar Pradesh,Kanpur Nagar,Kanpur,26.37603,80.33106,exact
+UP,Uttar Pradesh,Kasganj,Kasganj,27.87747,78.64927,exact
+UP,Uttar Pradesh,Kasganj,Patiyali,27.70429,79.00587,exact
+UP,Uttar Pradesh,Kasganj,Sahawar,27.76841,78.79738,exact
+UP,Uttar Pradesh,Kaushambi,Chail,25.4474,81.57368,exact
+UP,Uttar Pradesh,Kaushambi,Manjhanpur,25.41504,81.36331,exact
+UP,Uttar Pradesh,Kaushambi,Sirathu,25.63931,81.34176,exact
+UP,Uttar Pradesh,Kheri,Dhaurahara,27.96917,81.11748,exact
+UP,Uttar Pradesh,Kheri,Gola Gokaran Nath,28.13713,80.47755,exact
+UP,Uttar Pradesh,Kheri,Lakhimpur,27.97519,80.75761,exact
+UP,Uttar Pradesh,Kheri,Mohammdi,27.9238,80.16211,exact
+UP,Uttar Pradesh,Kheri,Nighasan,28.28469,80.90135,exact
+UP,Uttar Pradesh,Kheri,Palia,28.46197,80.60079,exact
+UP,Uttar Pradesh,Kushinagar,Hata,26.84043,83.71398,exact
+UP,Uttar Pradesh,Kushinagar,Kasya,26.73167,83.95277,exact
+UP,Uttar Pradesh,Kushinagar,Padrauna,26.83113,83.9461,district
+UP,Uttar Pradesh,Kushinagar,Tamkuhi Raj,26.723,84.19605,exact
+UP,Uttar Pradesh,Lalitpur,Lalitpur,24.62013,78.40284,exact
+UP,Uttar Pradesh,Lalitpur,Mahroni,24.49444,78.74583,exact
+UP,Uttar Pradesh,Lalitpur,Talbehat,24.97049,78.49762,exact
+UP,Uttar Pradesh,Lucknow,Bakshi Ka Talab,27.03066,80.93319,exact
+UP,Uttar Pradesh,Lucknow,Lucknow,26.87521,80.89557,district
+UP,Uttar Pradesh,Lucknow,Malihabad,26.98832,80.7124,exact
+UP,Uttar Pradesh,Lucknow,Mohanlalganj,26.67251,81.06158,exact
+UP,Uttar Pradesh,Mahoba,Charkhari,25.45063,79.75799,exact
+UP,Uttar Pradesh,Mahoba,Kulpahar,25.30265,79.49476,exact
+UP,Uttar Pradesh,Mahoba,Mahoba,25.36447,79.9341,exact
+UP,Uttar Pradesh,Mahrajganj,Maharajganj,27.07621,83.55318,exact
+UP,Uttar Pradesh,Mahrajganj,Nautanwa,27.34614,83.47543,exact
+UP,Uttar Pradesh,Mahrajganj,Nichlaul,27.27321,83.72629,exact
+UP,Uttar Pradesh,Mahrajganj,Pharenda,27.17766,83.28033,exact
+UP,Uttar Pradesh,Mainpuri,Bhogaon,27.17656,79.21868,exact
+UP,Uttar Pradesh,Mainpuri,Karhal,27.04175,78.95202,exact
+UP,Uttar Pradesh,Mainpuri,Mainpuri,27.26574,78.91079,exact
+UP,Uttar Pradesh,Mathura,Chhata,27.7322,77.49227,exact
+UP,Uttar Pradesh,Mathura,Mahavan,27.41817,77.83255,exact
+UP,Uttar Pradesh,Mathura,Mat,27.74808,77.72501,exact
+UP,Uttar Pradesh,Mathura,Mathura,27.44186,77.59879,exact
+UP,Uttar Pradesh,Mau,Ghosi,26.14545,83.50002,exact
+UP,Uttar Pradesh,Mau,Madhuban,26.1587,83.68175,exact
+UP,Uttar Pradesh,Mau,Maunath Bhanjan,25.94891,83.6173,exact
+UP,Uttar Pradesh,Mau,Muhammadabad Gohna,25.95633,83.40006,exact
+UP,Uttar Pradesh,Meerut,Mawana,29.05796,77.96144,exact
+UP,Uttar Pradesh,Meerut,Meerut,28.94539,77.67314,exact
+UP,Uttar Pradesh,Meerut,Sardhana,29.14216,77.63772,exact
+UP,Uttar Pradesh,Mirzapur,Chunar,25.07553,82.94456,exact
+UP,Uttar Pradesh,Mirzapur,Lalganj,24.84662,82.34903,exact
+UP,Uttar Pradesh,Mirzapur,Marihan,24.89635,82.66303,exact
+UP,Uttar Pradesh,Mirzapur,Mirzapur,25.13628,82.56338,exact
+UP,Uttar Pradesh,Moradabad,Bilari,28.6504,78.77328,exact
+UP,Uttar Pradesh,Moradabad,Kanth,29.0064,78.70347,exact
+UP,Uttar Pradesh,Moradabad,Moradabad,28.87284,78.84387,exact
+UP,Uttar Pradesh,Moradabad,Thakurdwara,29.11834,78.78814,exact
+UP,Uttar Pradesh,Muzaffarnagar,Budhana,29.31254,77.47029,exact
+UP,Uttar Pradesh,Muzaffarnagar,Jansath,29.39873,77.93401,exact
+UP,Uttar Pradesh,Muzaffarnagar,Khatauli,29.29181,77.74799,exact
+UP,Uttar Pradesh,Muzaffarnagar,Muzaffarnagar,29.53068,77.69527,exact
+UP,Uttar Pradesh,Pilibhit,Bisalpur,28.32663,79.86842,exact
+UP,Uttar Pradesh,Pilibhit,Pilibhit,28.67891,79.81286,exact
+UP,Uttar Pradesh,Pilibhit,Puranpur,28.55053,80.1739,exact
+UP,Uttar Pradesh,Pratapgarh,Kunda,25.75834,81.55625,exact
+UP,Uttar Pradesh,Pratapgarh,Lalganj,25.92462,81.62662,exact
+UP,Uttar Pradesh,Pratapgarh,Patti,25.96323,82.18187,exact
+UP,Uttar Pradesh,Pratapgarh,Pratapgarh,25.9401,81.81717,exact
+UP,Uttar Pradesh,Pratapgarh,Raniganj,25.7805,82.07849,exact
+UP,Uttar Pradesh,Prayagraj,Allahabad,25.43261,81.76274,exact
+UP,Uttar Pradesh,Prayagraj,Bara,25.2091,81.69076,exact
+UP,Uttar Pradesh,Prayagraj,Handia,25.43052,82.19529,exact
+UP,Uttar Pradesh,Prayagraj,Karchhana,25.27058,81.91761,exact
+UP,Uttar Pradesh,Prayagraj,Koraon,24.9678,82.05201,exact
+UP,Uttar Pradesh,Prayagraj,Meja,25.14085,82.08311,exact
+UP,Uttar Pradesh,Prayagraj,Phulpur,25.52587,82.00701,exact
+UP,Uttar Pradesh,Prayagraj,Soraon,25.6119,81.80271,exact
+UP,Uttar Pradesh,Rae Bareli,Dalmau,26.08811,81.10892,exact
+UP,Uttar Pradesh,Rae Bareli,Lalganj,26.17452,80.88226,exact
+UP,Uttar Pradesh,Rae Bareli,Maharajganj,26.47204,81.20864,exact
+UP,Uttar Pradesh,Rae Bareli,Rae Bareli,26.25893,81.20386,exact
+UP,Uttar Pradesh,Rae Bareli,Salon,26.09657,81.46562,exact
+UP,Uttar Pradesh,Rae Bareli,Unchahar,25.95628,81.30082,exact
+UP,Uttar Pradesh,Rampur,Bilaspur,28.86657,79.29353,exact
+UP,Uttar Pradesh,Rampur,Milak,28.67872,79.16985,exact
+UP,Uttar Pradesh,Rampur,Rampur,28.78999,79.06207,exact
+UP,Uttar Pradesh,Rampur,Shahabad,28.57633,78.99785,exact
+UP,Uttar Pradesh,Rampur,Suar,29.01267,79.11391,exact
+UP,Uttar Pradesh,Rampur,Tanda,28.96638,78.98569,exact
+UP,Uttar Pradesh,Saharanpur,Behat,30.20656,77.69901,exact
+UP,Uttar Pradesh,Saharanpur,Deoband,29.73642,77.67632,exact
+UP,Uttar Pradesh,Saharanpur,Nakur,29.85048,77.30514,exact
+UP,Uttar Pradesh,Saharanpur,Rampur Maniharan,29.7476,77.4811,exact
+UP,Uttar Pradesh,Saharanpur,Saharanpur,30.00137,77.5619,exact
+UP,Uttar Pradesh,Sambhal,Chandausi,28.4466,78.70637,exact
+UP,Uttar Pradesh,Sambhal,Sambhal,28.63011,78.54379,exact
+UP,Uttar Pradesh,Sant Kabir Nagar,Ghanghata,26.56596,83.01323,exact
+UP,Uttar Pradesh,Sant Kabir Nagar,Khalilabad,26.81655,83.01281,exact
+UP,Uttar Pradesh,Sant Kabir Nagar,Mehdawal,26.97976,83.06188,exact
+UP,Uttar Pradesh,Shahjahanpur,Jalalabad,27.70982,79.54309,exact
+UP,Uttar Pradesh,Shahjahanpur,Powayan,28.15813,80.10486,exact
+UP,Uttar Pradesh,Shahjahanpur,Shahjahanpur,27.82728,79.85265,exact
+UP,Uttar Pradesh,Shahjahanpur,Tilhar,28.0331,79.70108,exact
+UP,Uttar Pradesh,Shamli,Kairana,29.49041,77.20425,exact
+UP,Uttar Pradesh,Shamli,Shamli,29.51096,77.3662,exact
+UP,Uttar Pradesh,Shrawasti,Bhinga,27.78198,81.91722,exact
+UP,Uttar Pradesh,Shrawasti,Ikauna,27.57676,81.87271,exact
+UP,Uttar Pradesh,Siddharthnagar,Bansi,27.13788,82.92405,exact
+UP,Uttar Pradesh,Siddharthnagar,Domariyaganj,27.19348,82.62435,exact
+UP,Uttar Pradesh,Siddharthnagar,Itwa,27.32562,82.71405,exact
+UP,Uttar Pradesh,Siddharthnagar,Naugarh,27.30063,83.12501,exact
+UP,Uttar Pradesh,Siddharthnagar,Shohratgarh,27.40776,82.92005,exact
+UP,Uttar Pradesh,Sitapur,Biswan,27.54025,81.08824,exact
+UP,Uttar Pradesh,Sitapur,Laharpur,27.71577,80.96837,exact
+UP,Uttar Pradesh,Sitapur,Mahmudabad,27.36076,81.17578,exact
+UP,Uttar Pradesh,Sitapur,Misrikh,27.51077,80.52075,exact
+UP,Uttar Pradesh,Sitapur,Sidhauli,27.28793,80.84451,exact
+UP,Uttar Pradesh,Sitapur,Sitapur,27.62901,80.69443,exact
+UP,Uttar Pradesh,Sonbhadra,Dudhi,24.12869,83.04168,exact
+UP,Uttar Pradesh,Sonbhadra,Ghorawal,24.72989,82.77438,exact
+UP,Uttar Pradesh,Sonbhadra,Robertsganj,24.54938,83.13154,exact
+UP,Uttar Pradesh,Sultanpur,Jaisinghpur,26.30672,82.25957,exact
+UP,Uttar Pradesh,Sultanpur,Kadipur,26.17599,82.4754,exact
+UP,Uttar Pradesh,Sultanpur,Lambhua,26.12301,82.2088,exact
+UP,Uttar Pradesh,Sultanpur,Sultanpur,26.33937,82.01083,exact
+UP,Uttar Pradesh,Unnao,Bighapur,26.28079,80.72097,exact
+UP,Uttar Pradesh,Unnao,Hasanganj,26.77022,80.57967,exact
+UP,Uttar Pradesh,Unnao,Purwa,26.48228,80.85768,exact
+UP,Uttar Pradesh,Unnao,Safipur,26.83226,80.26767,exact
+UP,Uttar Pradesh,Unnao,Unnao,26.50504,80.505,exact
+UP,Uttar Pradesh,Varanasi,Pindra,25.47311,82.90328,exact
+UP,Uttar Pradesh,Varanasi,Varanasi,25.39559,82.91304,district
+GJ,Gujarat,Ahmadabad,Bavla,22.73515,72.22425,exact
+GJ,Gujarat,Ahmadabad,Daskroi,22.968,72.62818,exact
+GJ,Gujarat,Ahmadabad,Detroj-Rampura,23.34178,72.16195,exact
+GJ,Gujarat,Ahmadabad,Dhandhuka,22.37535,72.01073,exact
+GJ,Gujarat,Ahmadabad,Dholera,22.21022,72.21735,exact
+GJ,Gujarat,Ahmadabad,Dholka,22.61242,72.36888,exact
+GJ,Gujarat,Ahmadabad,Mandal,23.3472,71.99532,exact
+GJ,Gujarat,Ahmadabad,Sanand,22.95887,72.29331,exact
+GJ,Gujarat,Ahmadabad,Viramgam,23.05547,72.06408,exact
+GJ,Gujarat,Amreli,Amreli,21.59256,71.1719,exact
+GJ,Gujarat,Amreli,Babra,21.88072,71.25256,exact
+GJ,Gujarat,Amreli,Bagasara,21.4928,70.94284,exact
+GJ,Gujarat,Amreli,Dhari,21.29639,71.05089,exact
+GJ,Gujarat,Amreli,Jafrabad,20.90548,71.31547,exact
+GJ,Gujarat,Amreli,Khambha,21.10011,71.21914,exact
+GJ,Gujarat,Amreli,Kunkavav Vadia,21.68771,70.9554,exact
+GJ,Gujarat,Amreli,Lathi,21.71487,71.43241,exact
+GJ,Gujarat,Amreli,Lilia,21.54493,71.42334,exact
+GJ,Gujarat,Amreli,Rajula,21.04398,71.49502,exact
+GJ,Gujarat,Amreli,Savar Kundla,21.29918,71.38762,exact
+GJ,Gujarat,Anand,Anand,22.47272,72.82432,district
+GJ,Gujarat,Anand,Anklav,22.36089,73.01039,exact
+GJ,Gujarat,Anand,Borsad,22.36612,72.87481,exact
+GJ,Gujarat,Anand,Khambhat,22.30738,72.53823,exact
+GJ,Gujarat,Anand,Petlad,22.49292,72.79401,exact
+GJ,Gujarat,Anand,Sojitra,22.5552,72.7218,exact
+GJ,Gujarat,Anand,Tarapur,22.49263,72.54471,exact
+GJ,Gujarat,Anand,Umreth,22.65617,73.10233,exact
+GJ,Gujarat,Aravalli,Bayad,23.19674,73.20833,exact
+GJ,Gujarat,Aravalli,Bhiloda,23.7393,73.31614,exact
+GJ,Gujarat,Aravalli,Dhansura,23.34264,73.19757,exact
+GJ,Gujarat,Aravalli,Malpur,23.35884,73.44804,exact
+GJ,Gujarat,Aravalli,Meghraj,23.53471,73.5386,exact
+GJ,Gujarat,Aravalli,Modasa,23.50361,73.30593,exact
+GJ,Gujarat,Banas Kantha,Amirgadh,24.35141,72.59186,exact
+GJ,Gujarat,Banas Kantha,Bhabhar,24.08263,71.58928,exact
+GJ,Gujarat,Banas Kantha,Danta,24.20809,72.84355,exact
+GJ,Gujarat,Banas Kantha,Dantiwada,24.41098,72.34349,exact
+GJ,Gujarat,Banas Kantha,Deesa,24.28245,72.12097,exact
+GJ,Gujarat,Banas Kantha,Deodar,24.1741,71.77387,exact
+GJ,Gujarat,Banas Kantha,Dhanera,24.5691,72.07505,exact
+GJ,Gujarat,Banas Kantha,Kankrej,23.99604,71.85716,exact
+GJ,Gujarat,Banas Kantha,Lakhani,24.33517,71.89221,exact
+GJ,Gujarat,Banas Kantha,Palanpur,24.18903,72.40985,exact
+GJ,Gujarat,Banas Kantha,Suigam,24.13467,71.3824,exact
+GJ,Gujarat,Banas Kantha,Tharad,24.50173,71.69848,exact
+GJ,Gujarat,Banas Kantha,Vadgam,24.05165,72.51766,exact
+GJ,Gujarat,Banas Kantha,Vav,24.42799,71.45725,exact
+GJ,Gujarat,Bharuch,Amod,21.95608,72.89986,exact
+GJ,Gujarat,Bharuch,Anklesvar,21.5997,72.98086,exact
+GJ,Gujarat,Bharuch,Bharuch,21.77861,72.98031,exact
+GJ,Gujarat,Bharuch,Hansot,21.51312,72.79231,exact
+GJ,Gujarat,Bharuch,Jambusar,22.08033,72.70503,exact
+GJ,Gujarat,Bharuch,Jhagadia,21.74266,73.22375,exact
+GJ,Gujarat,Bharuch,Netrang,21.63339,73.39004,exact
+GJ,Gujarat,Bharuch,Vagra,21.76006,72.71721,exact
+GJ,Gujarat,Bharuch,Valia,21.55768,73.209,exact
+GJ,Gujarat,Bhavnagar,Bhavnagar,21.83603,72.11571,exact
+GJ,Gujarat,Bhavnagar,Gariadhar,21.54674,71.61318,exact
+GJ,Gujarat,Bhavnagar,Ghogha,21.57979,72.18818,exact
+GJ,Gujarat,Bhavnagar,Jesar,21.33457,71.64744,exact
+GJ,Gujarat,Bhavnagar,Mahuva,21.18403,71.76703,exact
+GJ,Gujarat,Bhavnagar,Palitana,21.52349,71.80857,exact
+GJ,Gujarat,Bhavnagar,Sihor,21.67179,71.89862,exact
+GJ,Gujarat,Bhavnagar,Talaja,21.35226,72.03,exact
+GJ,Gujarat,Bhavnagar,Umrala,21.82154,71.73706,exact
+GJ,Gujarat,Bhavnagar,Vallabhipur,21.95822,71.88989,exact
+GJ,Gujarat,Botad,Barwala,22.17791,71.91288,exact
+GJ,Gujarat,Botad,Botad,22.17031,71.63981,exact
+GJ,Gujarat,Botad,Gadhada,21.94033,71.57502,exact
+GJ,Gujarat,Botad,Ranpur,22.29057,71.7451,exact
+GJ,Gujarat,Chhota Udepur,Chhota Udaipur,22.39592,74.0276,exact
+GJ,Gujarat,Chhota Udepur,Jetpur Pavi,22.34849,73.85565,exact
+GJ,Gujarat,Chhota Udepur,Kavant,22.08757,74.03497,exact
+GJ,Gujarat,Chhota Udepur,Nasvadi,22.0027,73.84827,exact
+GJ,Gujarat,Chhota Udepur,Sankheda,22.15288,73.60166,exact
+GJ,Gujarat,Dang,The Dangs,21.03925,73.78574,exact
+GJ,Gujarat,Devbhumi Dwarka,Bhanvad,21.93644,69.77508,exact
+GJ,Gujarat,Devbhumi Dwarka,Kalyanpur,22.06342,69.35696,exact
+GJ,Gujarat,Devbhumi Dwarka,Khambhalia,22.21484,69.61142,exact
+GJ,Gujarat,Devbhumi Dwarka,Okhamandal,22.27014,69.07053,exact
+GJ,Gujarat,Dohad,Devgadbaria,22.6719,73.90809,exact
+GJ,Gujarat,Dohad,Dhanpur,22.64402,74.11075,exact
+GJ,Gujarat,Dohad,Dohad,22.84113,74.30571,exact
+GJ,Gujarat,Dohad,Fatepura,23.20321,74.04865,exact
+GJ,Gujarat,Dohad,Garbada,22.70636,74.27359,exact
+GJ,Gujarat,Dohad,Jhalod,23.0331,74.19482,exact
+GJ,Gujarat,Dohad,Limkheda,22.88037,74.01354,exact
+GJ,Gujarat,Gandhinagar,Dehgam,23.16715,72.87599,exact
+GJ,Gujarat,Gandhinagar,Gandhinagar,23.22954,72.67259,exact
+GJ,Gujarat,Gandhinagar,Kalol,22.64464,73.51551,state_unique
+GJ,Gujarat,Gandhinagar,Mansa,23.45723,72.67988,exact
+GJ,Gujarat,Gir Somnath,Kodinar,20.83215,70.76401,exact
+GJ,Gujarat,Gir Somnath,Patan-Veraval,20.96047,70.4162,exact
+GJ,Gujarat,Gir Somnath,Sutrapada,20.86624,70.57864,exact
+GJ,Gujarat,Gir Somnath,Talala,21.04413,70.58945,exact
+GJ,Gujarat,Gir Somnath,Una,20.81443,71.03909,exact
+GJ,Gujarat,Jamnagar,Dhrol,22.54107,70.4582,exact
+GJ,Gujarat,Jamnagar,Jamjodhpur,21.94696,70.04574,exact
+GJ,Gujarat,Jamnagar,Jamnagar,22.33473,70.22949,district
+GJ,Gujarat,Jamnagar,Jodiya,22.70091,70.41049,exact
+GJ,Gujarat,Jamnagar,Kalavad,22.17831,70.37256,exact
+GJ,Gujarat,Jamnagar,Lalpur,22.22437,69.93676,exact
+GJ,Gujarat,Junagadh,Bhesan,21.56971,70.72552,exact
+GJ,Gujarat,Junagadh,Junagadh,21.51295,70.51377,exact
+GJ,Gujarat,Junagadh,Keshod,21.30501,70.22894,exact
+GJ,Gujarat,Junagadh,Malia,21.37552,70.42706,district
+GJ,Gujarat,Junagadh,Manavadar,21.52231,70.12324,exact
+GJ,Gujarat,Junagadh,Mangrol,21.23751,70.08341,exact
+GJ,Gujarat,Junagadh,Mendarda,21.15136,70.7346,exact
+GJ,Gujarat,Junagadh,Vanthali,21.46598,70.32854,exact
+GJ,Gujarat,Junagadh,Visavadar,21.33988,70.7489,exact
+GJ,Gujarat,Kachchh,Abdasa,23.23799,68.91625,exact
+GJ,Gujarat,Kachchh,Anjar,23.14973,70.02156,exact
+GJ,Gujarat,Kachchh,Bhachau,23.8646,70.2044,exact
+GJ,Gujarat,Kachchh,Bhuj,23.4942,69.68351,exact
+GJ,Gujarat,Kachchh,Gandhidham,23.04065,70.1514,exact
+GJ,Gujarat,Kachchh,Lakhpat,23.63002,68.79812,exact
+GJ,Gujarat,Kachchh,Mandvi,22.97339,69.31679,exact
+GJ,Gujarat,Kachchh,Mundra,22.92215,69.70809,exact
+GJ,Gujarat,Kachchh,Nakhatrana,23.41802,69.2588,exact
+GJ,Gujarat,Kachchh,Rapar,23.60948,70.75374,exact
+GJ,Gujarat,Kheda,Kapadvanj,23.04989,73.10482,exact
+GJ,Gujarat,Kheda,Kathlal,22.94425,73.00535,exact
+GJ,Gujarat,Kheda,Kheda,22.77644,72.6184,exact
+GJ,Gujarat,Kheda,Mahudha,22.81237,72.99035,exact
+GJ,Gujarat,Kheda,Matar,22.6283,72.63188,exact
+GJ,Gujarat,Kheda,Mehmedabad,22.85363,72.80376,exact
+GJ,Gujarat,Kheda,Nadiad,22.69536,72.89835,exact
+GJ,Gujarat,Kheda,Thasra,22.78921,73.17397,exact
+GJ,Gujarat,Mahesana,Becharaji,23.54643,72.10677,exact
+GJ,Gujarat,Mahesana,Kadi,23.24715,72.32415,exact
+GJ,Gujarat,Mahesana,Kheralu,23.9106,72.6244,exact
+GJ,Gujarat,Mahesana,Mahesana,23.54386,72.39784,exact
+GJ,Gujarat,Mahesana,Satlasana,24.00965,72.75203,exact
+GJ,Gujarat,Mahesana,Unjha,23.8113,72.40066,exact
+GJ,Gujarat,Mahesana,Vadnagar,23.80575,72.67716,exact
+GJ,Gujarat,Mahesana,Vijapur,23.61992,72.71081,exact
+GJ,Gujarat,Mahesana,Visnagar,23.68569,72.51727,exact
+GJ,Gujarat,Mahisagar,Balasinor,23.01633,73.347,exact
+GJ,Gujarat,Mahisagar,Kadana,23.31569,73.79098,exact
+GJ,Gujarat,Mahisagar,Khanpur,23.3187,73.63137,exact
+GJ,Gujarat,Mahisagar,Lunawada,23.10772,73.57512,exact
+GJ,Gujarat,Mahisagar,Santrampur,23.18422,73.87319,exact
+GJ,Gujarat,Mahisagar,Virpur,23.21133,73.46039,exact
+GJ,Gujarat,Morbi,Halvad,22.9931,71.13872,exact
+GJ,Gujarat,Morbi,Maliya,23.04752,70.75933,exact
+GJ,Gujarat,Morbi,Morvi,22.86537,70.78321,exact
+GJ,Gujarat,Morbi,Tankara,22.62463,70.71662,exact
+GJ,Gujarat,Morbi,Wankaner,22.59156,70.97888,exact
+GJ,Gujarat,Narmada,Dediapada,21.64072,73.64592,exact
+GJ,Gujarat,Narmada,Nandod,21.84398,73.47765,exact
+GJ,Gujarat,Narmada,Sagbara,21.49697,73.80144,exact
+GJ,Gujarat,Narmada,Tilakwada,21.99471,73.6068,exact
+GJ,Gujarat,Navsari,Bansda,20.72948,73.33659,exact
+GJ,Gujarat,Navsari,Chikhli,20.75956,73.1418,exact
+GJ,Gujarat,Navsari,Gandevi,20.80391,72.97064,exact
+GJ,Gujarat,Navsari,Jalalpore,20.95435,72.85863,exact
+GJ,Gujarat,Navsari,Navsari,20.94393,73.00737,exact
+GJ,Gujarat,Panch Mahals,Ghoghamba,22.60141,73.71239,exact
+GJ,Gujarat,Panch Mahals,Godhra,22.79322,73.58912,exact
+GJ,Gujarat,Panch Mahals,Halol,22.45625,73.53635,exact
+GJ,Gujarat,Panch Mahals,Jambughoda,22.37342,73.69895,exact
+GJ,Gujarat,Panch Mahals,Kalol,22.64464,73.51551,exact
+GJ,Gujarat,Panch Mahals,Morwa (Hadaf),22.96327,73.83478,exact
+GJ,Gujarat,Panch Mahals,Shehera,22.94482,73.61887,exact
+GJ,Gujarat,Patan,Chanasma,23.67763,72.13577,exact
+GJ,Gujarat,Patan,Harij,23.75454,71.91675,exact
+GJ,Gujarat,Patan,Patan,23.81404,72.15477,exact
+GJ,Gujarat,Patan,Radhanpur,23.83173,71.57949,exact
+GJ,Gujarat,Patan,Sami,23.66826,71.65349,exact
+GJ,Gujarat,Patan,Santalpur,23.79938,71.29265,exact
+GJ,Gujarat,Patan,Sidhpur,23.95463,72.32523,exact
+GJ,Gujarat,Porbandar,Kutiyana,21.61947,69.97343,exact
+GJ,Gujarat,Porbandar,Porbandar,21.60349,69.67617,exact
+GJ,Gujarat,Porbandar,Ranavav,21.67535,69.78583,exact
+GJ,Gujarat,Rajkot,Dhoraji,21.70121,70.38275,exact
+GJ,Gujarat,Rajkot,Gondal,21.9234,70.80971,exact
+GJ,Gujarat,Rajkot,Jamkandorna,21.9276,70.44517,exact
+GJ,Gujarat,Rajkot,Jasdan,22.04856,71.13076,exact
+GJ,Gujarat,Rajkot,Jetpur,21.75903,70.64382,exact
+GJ,Gujarat,Rajkot,Kotda Sangani,22.05141,70.84043,exact
+GJ,Gujarat,Rajkot,Lodhika,22.19808,70.65828,exact
+GJ,Gujarat,Rajkot,Paddhari,22.40511,70.59654,exact
+GJ,Gujarat,Rajkot,Rajkot,22.28764,70.88875,exact
+GJ,Gujarat,Rajkot,Upleta,21.8036,70.21937,exact
+GJ,Gujarat,Sabar Kantha,Himatnagar,23.61896,73.02458,exact
+GJ,Gujarat,Sabar Kantha,Idar,23.80965,72.98674,exact
+GJ,Gujarat,Sabar Kantha,Khedbrahma,24.08956,73.04974,exact
+GJ,Gujarat,Sabar Kantha,Malpur,23.35884,73.44804,state_unique
+GJ,Gujarat,Sabar Kantha,Prantij,23.44483,72.89165,exact
+GJ,Gujarat,Sabar Kantha,Talod,23.36868,73.01594,exact
+GJ,Gujarat,Sabar Kantha,Vadali,23.94965,72.99319,exact
+GJ,Gujarat,Sabar Kantha,Vijaynagar,23.96863,73.28533,exact
+GJ,Gujarat,Surat,Bardoli,21.13553,73.16085,exact
+GJ,Gujarat,Surat,Chorasi,21.17055,72.70208,exact
+GJ,Gujarat,Surat,Kamrej,21.25879,73.0051,exact
+GJ,Gujarat,Surat,Mahuva,20.94656,73.19015,exact
+GJ,Gujarat,Surat,Mandvi,22.97339,69.31679,state_unique
+GJ,Gujarat,Surat,Mangrol,21.44364,73.11594,exact
+GJ,Gujarat,Surat,Olpad,21.34635,72.75454,exact
+GJ,Gujarat,Surat,Palsana,21.11467,73.00368,exact
+GJ,Gujarat,Surat,Umarpada,21.44317,73.51439,exact
+GJ,Gujarat,Surendranagar,Chotila,22.34026,71.17944,exact
+GJ,Gujarat,Surendranagar,Chuda,22.45198,71.73754,exact
+GJ,Gujarat,Surendranagar,Dasada,23.24841,71.78258,exact
+GJ,Gujarat,Surendranagar,Dhrangadhra,22.97795,71.47179,exact
+GJ,Gujarat,Surendranagar,Lakhtar,22.88377,71.83978,exact
+GJ,Gujarat,Surendranagar,Limbdi,22.62531,71.9458,exact
+GJ,Gujarat,Surendranagar,Muli,22.70607,71.35524,exact
+GJ,Gujarat,Surendranagar,Sayla,22.43194,71.42051,exact
+GJ,Gujarat,Surendranagar,Wadhwan,22.69629,71.63749,exact
+GJ,Gujarat,Tapi,Nizar,21.49509,74.1108,exact
+GJ,Gujarat,Tapi,Songadh,21.16982,73.50108,exact
+GJ,Gujarat,Tapi,Uchchhal,21.28065,73.78618,exact
+GJ,Gujarat,Tapi,Valod,21.05778,73.27324,exact
+GJ,Gujarat,Tapi,Vyara,21.00982,73.40135,exact
+GJ,Gujarat,Vadodara,Dabhoi,22.11974,73.38263,exact
+GJ,Gujarat,Vadodara,Karjan,21.98861,73.12753,exact
+GJ,Gujarat,Vadodara,Padra,22.18715,72.99326,exact
+GJ,Gujarat,Vadodara,Savli,22.53202,73.2604,exact
+GJ,Gujarat,Vadodara,Sinor,21.9761,73.3356,exact
+GJ,Gujarat,Vadodara,Vadodara,22.26881,73.25025,district
+GJ,Gujarat,Vadodara,Vaghodia,22.34442,73.39169,exact
+GJ,Gujarat,Valsad,Dharampur,20.50995,73.30221,exact
+GJ,Gujarat,Valsad,Kaprada,20.29796,73.22677,exact
+GJ,Gujarat,Valsad,Pardi,20.46236,72.9873,exact
+GJ,Gujarat,Valsad,Umbergaon,20.26171,72.83773,exact
+GJ,Gujarat,Valsad,Valsad,20.61232,72.9901,exact
+MP,Madhya Pradesh,Agar-Malwa,Agar,23.66852,76.05711,exact
+MP,Madhya Pradesh,Agar-Malwa,Badod,23.79153,75.88184,exact
+MP,Madhya Pradesh,Agar-Malwa,Nalkheda,23.81576,76.2466,exact
+MP,Madhya Pradesh,Agar-Malwa,Susner,24.04428,76.13309,exact
+MP,Madhya Pradesh,Alirajpur,Alirajpur,22.28928,74.41347,exact
+MP,Madhya Pradesh,Alirajpur,Bhavra,22.55689,74.33908,exact
+MP,Madhya Pradesh,Alirajpur,Jobat,22.45064,74.57121,exact
+MP,Madhya Pradesh,Anuppur,Anuppur,23.13823,81.74453,exact
+MP,Madhya Pradesh,Anuppur,Jaithari,22.99945,81.81477,exact
+MP,Madhya Pradesh,Anuppur,Kotma,23.24898,82.03183,exact
+MP,Madhya Pradesh,Anuppur,Pushparajgarh,22.95295,81.45742,exact
+MP,Madhya Pradesh,Ashoknagar,Ashoknagar,24.49422,77.6973,exact
+MP,Madhya Pradesh,Ashoknagar,Chanderi,24.7049,78.11577,exact
+MP,Madhya Pradesh,Ashoknagar,Isagarh,24.81979,77.85169,exact
+MP,Madhya Pradesh,Ashoknagar,Mungaoli,24.45185,78.12103,exact
+MP,Madhya Pradesh,Ashoknagar,Shadhora,24.6218,77.57743,exact
+MP,Madhya Pradesh,Balaghat,Baihar,22.10745,80.83715,exact
+MP,Madhya Pradesh,Balaghat,Balaghat,22.04172,80.19045,exact
+MP,Madhya Pradesh,Balaghat,Katangi,21.77847,79.80666,exact
+MP,Madhya Pradesh,Balaghat,Khairlanji,21.61245,79.96338,exact
+MP,Madhya Pradesh,Balaghat,Kirnapur,21.6809,80.37175,exact
+MP,Madhya Pradesh,Balaghat,Lalbarra,21.92698,80.01367,exact
+MP,Madhya Pradesh,Balaghat,Lanji,21.49676,80.58843,exact
+MP,Madhya Pradesh,Balaghat,Paraswada,22.11531,80.37786,exact
+MP,Madhya Pradesh,Balaghat,Tirodi,21.64295,79.6881,exact
+MP,Madhya Pradesh,Balaghat,Waraseoni,21.73951,80.03606,exact
+MP,Madhya Pradesh,Barwani,Anjad,22.03465,75.14549,exact
+MP,Madhya Pradesh,Barwani,Barwani,21.90406,74.99758,exact
+MP,Madhya Pradesh,Barwani,Niwali,21.67608,75.00439,exact
+MP,Madhya Pradesh,Barwani,Pansemal,21.71784,74.71122,exact
+MP,Madhya Pradesh,Barwani,Pati,21.93212,74.69387,exact
+MP,Madhya Pradesh,Barwani,Rajpur,21.87197,75.15348,exact
+MP,Madhya Pradesh,Barwani,Sendhwa,21.64954,75.25043,exact
+MP,Madhya Pradesh,Barwani,Thikri,22.05449,75.31934,exact
+MP,Madhya Pradesh,Barwani,Varla,21.47978,75.32578,exact
+MP,Madhya Pradesh,Betul,Amla,21.95434,78.26131,exact
+MP,Madhya Pradesh,Betul,Athner,21.55016,77.86534,exact
+MP,Madhya Pradesh,Betul,Betul,21.88964,77.89668,exact
+MP,Madhya Pradesh,Betul,Bhainsdehi,21.5681,77.63827,exact
+MP,Madhya Pradesh,Betul,Chicholi,22.13442,77.57868,exact
+MP,Madhya Pradesh,Betul,Ghoda Dongri,22.18236,78.08771,exact
+MP,Madhya Pradesh,Betul,Multai,21.8025,78.26186,exact
+MP,Madhya Pradesh,Betul,Shahpur,22.2038,77.78561,exact
+MP,Madhya Pradesh,Bhind,Ater,26.70552,78.71153,exact
+MP,Madhya Pradesh,Bhind,Bhind,26.54453,78.86257,exact
+MP,Madhya Pradesh,Bhind,Gohad,26.42452,78.3965,exact
+MP,Madhya Pradesh,Bhind,Gormi,26.58679,78.50446,exact
+MP,Madhya Pradesh,Bhind,Lahar,26.09019,78.89101,exact
+MP,Madhya Pradesh,Bhind,Mehgaon,26.41422,78.69181,exact
+MP,Madhya Pradesh,Bhind,Mihona,26.27972,78.96631,exact
+MP,Madhya Pradesh,Bhind,Ron,26.37037,78.95553,exact
+MP,Madhya Pradesh,Bhopal,Berasia,23.66611,77.38584,exact
+MP,Madhya Pradesh,Bhopal,Huzur,23.2875,77.39161,exact
+MP,Madhya Pradesh,Burhanpur,Burhanpur,21.18122,76.302,exact
+MP,Madhya Pradesh,Burhanpur,Khaknar,21.354,76.55976,exact
+MP,Madhya Pradesh,Burhanpur,Nepanagar,21.48545,76.31584,exact
+MP,Madhya Pradesh,Chhatarpur,Bada Malhera,24.57651,79.31363,exact
+MP,Madhya Pradesh,Chhatarpur,Bijawar,24.5631,79.62352,exact
+MP,Madhya Pradesh,Chhatarpur,Buxwaha,24.28798,79.26822,exact
+MP,Madhya Pradesh,Chhatarpur,Chandla,25.04396,80.13576,exact
+MP,Madhya Pradesh,Chhatarpur,Chhatarpur,24.86497,79.46209,exact
+MP,Madhya Pradesh,Chhatarpur,Gaurihar,25.24568,80.21686,exact
+MP,Madhya Pradesh,Chhatarpur,Ghuwara,24.49908,79.10331,exact
+MP,Madhya Pradesh,Chhatarpur,Laundi,25.15798,79.97379,exact
+MP,Madhya Pradesh,Chhatarpur,Maharajpur,25.04726,79.74738,exact
+MP,Madhya Pradesh,Chhatarpur,Nowgong,25.16205,79.35138,exact
+MP,Madhya Pradesh,Chhatarpur,Rajnagar,24.83428,79.87135,exact
+MP,Madhya Pradesh,Chhindwara,Amarwara,22.29759,79.15411,exact
+MP,Madhya Pradesh,Chhindwara,Bichhua,21.73503,79.07922,exact
+MP,Madhya Pradesh,Chhindwara,Chaurai,22.0904,79.25461,exact
+MP,Madhya Pradesh,Chhindwara,Chhindwara,22.05978,79.01337,exact
+MP,Madhya Pradesh,Chhindwara,Harrai,22.57542,79.08202,exact
+MP,Madhya Pradesh,Chhindwara,Jamai,22.19746,78.44778,exact
+MP,Madhya Pradesh,Chhindwara,Mohkhed,21.92839,78.77617,exact
+MP,Madhya Pradesh,Chhindwara,Parasia,22.24352,78.83277,exact
+MP,Madhya Pradesh,Chhindwara,Tamia,22.45876,78.69625,exact
+MP,Madhya Pradesh,Chhindwara,Umreth,22.09422,78.74662,exact
+MP,Madhya Pradesh,Damoh,Batiyagarh,24.14913,79.40101,exact
+MP,Madhya Pradesh,Damoh,Damoh,23.76108,79.46835,exact
+MP,Madhya Pradesh,Damoh,Hatta,24.26539,79.66577,exact
+MP,Madhya Pradesh,Damoh,Jabera,23.62178,79.72059,exact
+MP,Madhya Pradesh,Damoh,Patera,23.96126,79.70172,exact
+MP,Madhya Pradesh,Damoh,Patharia,23.91711,79.28037,exact
+MP,Madhya Pradesh,Damoh,Tendukheda,23.38756,79.4379,exact
+MP,Madhya Pradesh,Datia,Bhander,25.81094,78.74629,exact
+MP,Madhya Pradesh,Datia,Datia,25.57639,78.51546,exact
+MP,Madhya Pradesh,Datia,Indergarh,25.89016,78.55208,exact
+MP,Madhya Pradesh,Datia,Seondha,26.11167,78.72685,exact
+MP,Madhya Pradesh,Dewas,Bagli,22.70081,76.35135,exact
+MP,Madhya Pradesh,Dewas,Dewas,23.00563,75.95526,exact
+MP,Madhya Pradesh,Dewas,Hatpiplya,22.82595,76.35914,exact
+MP,Madhya Pradesh,Dewas,Kannod,22.70286,76.70371,exact
+MP,Madhya Pradesh,Dewas,Khategaon,22.65038,76.93284,exact
+MP,Madhya Pradesh,Dewas,Satwas,22.50587,76.61288,exact
+MP,Madhya Pradesh,Dewas,Sonkatch,23.01342,76.37043,exact
+MP,Madhya Pradesh,Dewas,Tonk Khurd,23.13923,76.23877,exact
+MP,Madhya Pradesh,Dhar,Badnawar,22.93596,75.21235,exact
+MP,Madhya Pradesh,Dhar,Dahi,22.12833,74.61041,exact
+MP,Madhya Pradesh,Dhar,Dhar,22.59531,75.30468,exact
+MP,Madhya Pradesh,Dhar,Dharampuri,22.2388,75.42681,exact
+MP,Madhya Pradesh,Dhar,Gandhwani,22.43247,75.01143,exact
+MP,Madhya Pradesh,Dhar,Kukshi,22.3033,74.7946,exact
+MP,Madhya Pradesh,Dhar,Manawar,22.22914,75.14536,exact
+MP,Madhya Pradesh,Dhar,Sardarpur,22.7197,75.00033,exact
+MP,Madhya Pradesh,Dindori,Dindori,22.90149,81.05593,exact
+MP,Madhya Pradesh,Dindori,Shahpura,23.07667,80.6964,exact
+MP,Madhya Pradesh,Guna,Aron,24.37385,77.45672,exact
+MP,Madhya Pradesh,Guna,Bamori,24.86631,77.06079,exact
+MP,Madhya Pradesh,Guna,Chachaura,24.18242,77.02561,exact
+MP,Madhya Pradesh,Guna,Guna,24.76514,77.34622,exact
+MP,Madhya Pradesh,Guna,Kumbhraj,24.40182,76.96763,exact
+MP,Madhya Pradesh,Guna,Maksoodangarh,24.10425,77.24242,exact
+MP,Madhya Pradesh,Guna,Raghogarh,24.42972,77.17864,exact
+MP,Madhya Pradesh,Gwalior,Bhitarwar,25.7963,78.05917,exact
+MP,Madhya Pradesh,Gwalior,Chinour,25.9755,78.12038,exact
+MP,Madhya Pradesh,Gwalior,Dabra (Pichhore),26.0717,78.2118,district
+MP,Madhya Pradesh,Gwalior,Gwalior (Gird),26.0717,78.2118,district
+MP,Madhya Pradesh,Harda,Handiya,22.40818,76.95189,exact
+MP,Madhya Pradesh,Harda,Harda,22.27695,77.10197,exact
+MP,Madhya Pradesh,Harda,Khirkiya,22.16679,76.90795,exact
+MP,Madhya Pradesh,Harda,Rehatgaon,22.14551,77.29694,exact
+MP,Madhya Pradesh,Harda,Sirali,22.08813,77.05202,exact
+MP,Madhya Pradesh,Harda,Timarni,22.46383,77.20809,exact
+MP,Madhya Pradesh,Indore,Depalpur,22.84819,75.56832,exact
+MP,Madhya Pradesh,Indore,Hatod,22.80869,75.70178,exact
+MP,Madhya Pradesh,Indore,Indore,22.7209,75.88657,exact
+MP,Madhya Pradesh,Indore,Mhow,22.48365,75.78187,exact
+MP,Madhya Pradesh,Indore,Sawer,22.92359,75.84185,exact
+MP,Madhya Pradesh,Jabalpur,Jabalpur,23.03432,79.92926,exact
+MP,Madhya Pradesh,Jabalpur,Kundam,23.23571,80.35961,exact
+MP,Madhya Pradesh,Jabalpur,Majholi,23.49473,79.99208,exact
+MP,Madhya Pradesh,Jabalpur,Panagar,23.26564,80.00435,exact
+MP,Madhya Pradesh,Jabalpur,Patan,23.30054,79.74492,exact
+MP,Madhya Pradesh,Jabalpur,Shahpura,23.11083,79.63028,exact
+MP,Madhya Pradesh,Jabalpur,Sihora,23.40762,80.15916,exact
+MP,Madhya Pradesh,Jhabua,Jhabua,22.80137,74.57775,exact
+MP,Madhya Pradesh,Jhabua,Meghnagar,22.96799,74.53961,exact
+MP,Madhya Pradesh,Jhabua,Petlawad,22.98353,74.87226,exact
+MP,Madhya Pradesh,Jhabua,Ranapur,22.64459,74.49478,exact
+MP,Madhya Pradesh,Jhabua,Thandla,23.09115,74.59078,exact
+MP,Madhya Pradesh,Katni,Badwara,23.74487,80.59131,exact
+MP,Madhya Pradesh,Katni,Bahoriband,23.70944,80.00286,exact
+MP,Madhya Pradesh,Katni,Barhi,23.80592,80.79982,exact
+MP,Madhya Pradesh,Katni,Dhimarkheda,23.49179,80.41176,exact
+MP,Madhya Pradesh,Katni,Murwara,23.76288,80.4108,district
+MP,Madhya Pradesh,Katni,Rithi,23.85944,80.15337,exact
+MP,Madhya Pradesh,Katni,Vijayraghavgarh,23.97632,80.66662,exact
+MP,Madhya Pradesh,Khandwa (East Nimar),Harsud,22.16351,76.67651,state_unique
+MP,Madhya Pradesh,Khandwa (East Nimar),Khalwa,21.80439,76.86792,state_unique
+MP,Madhya Pradesh,Khandwa (East Nimar),Khandwa,21.84127,76.2131,state_unique
+MP,Madhya Pradesh,Khandwa (East Nimar),Pandhana,21.67476,76.23579,state_unique
+MP,Madhya Pradesh,Khandwa (East Nimar),Punasa,22.17855,76.34942,state_unique
+MP,Madhya Pradesh,Khargone (West Nimar),Barwaha,22.34641,76.03404,state_unique
+MP,Madhya Pradesh,Khargone (West Nimar),Bhagwanpura,21.59188,75.61695,state_unique
+MP,Madhya Pradesh,Khargone (West Nimar),Bhikangaon,21.91484,75.95373,state_unique
+MP,Madhya Pradesh,Khargone (West Nimar),Gogaon,21.80658,75.70754,state_unique
+MP,Madhya Pradesh,Khargone (West Nimar),Jhiranya,21.60086,75.93938,state_unique
+MP,Madhya Pradesh,Khargone (West Nimar),Kasrawad,22.05297,75.60712,state_unique
+MP,Madhya Pradesh,Khargone (West Nimar),Khargone,21.85275,75.51159,state_unique
+MP,Madhya Pradesh,Khargone (West Nimar),Maheshwar,22.26085,75.70627,state_unique
+MP,Madhya Pradesh,Khargone (West Nimar),Segaon,21.80343,75.37236,state_unique
+MP,Madhya Pradesh,Maihar,Amarpatan,24.36261,81.11883,state_unique
+MP,Madhya Pradesh,Maihar,Maihar,24.16507,80.76431,state_unique
+MP,Madhya Pradesh,Maihar,Ramnagar,24.20228,81.15817,state_unique
+MP,Madhya Pradesh,Mandla,Bichhiya,22.43056,80.76663,exact
+MP,Madhya Pradesh,Mandla,Ghughari,22.71736,80.69843,exact
+MP,Madhya Pradesh,Mandla,Mandla,22.63212,80.36805,exact
+MP,Madhya Pradesh,Mandla,Nainpur,22.45288,80.20035,exact
+MP,Madhya Pradesh,Mandla,Narayanganj,22.88649,80.16533,exact
+MP,Madhya Pradesh,Mandla,Niwas,23.01042,80.38109,exact
+MP,Madhya Pradesh,Mandsaur,Bhanpura,24.5603,75.72467,exact
+MP,Madhya Pradesh,Mandsaur,Daloda,23.88704,75.01236,exact
+MP,Madhya Pradesh,Mandsaur,Garoth,24.32462,75.59217,exact
+MP,Madhya Pradesh,Mandsaur,Malhargarh,24.24257,75.11789,exact
+MP,Madhya Pradesh,Mandsaur,Mandsaur,23.99783,75.1573,exact
+MP,Madhya Pradesh,Mandsaur,Shamgarh,24.20024,75.57761,exact
+MP,Madhya Pradesh,Mandsaur,Sitamau,24.04567,75.36533,exact
+MP,Madhya Pradesh,Mandsaur,Suwasara,24.06715,75.6648,exact
+MP,Madhya Pradesh,Mauganj,Hanumana,24.70489,82.0534,state_unique
+MP,Madhya Pradesh,Mauganj,Mauganj,24.61292,81.78631,state_unique
+MP,Madhya Pradesh,Mauganj,Naigarhi,24.78843,81.74218,state_unique
+MP,Madhya Pradesh,Morena,Ambah,26.65911,78.22596,exact
+MP,Madhya Pradesh,Morena,Joura,26.30752,77.76409,exact
+MP,Madhya Pradesh,Morena,Kailaras,26.23975,77.60341,exact
+MP,Madhya Pradesh,Morena,Morena,26.56117,78.03198,exact
+MP,Madhya Pradesh,Morena,Porsa,26.74907,78.37442,exact
+MP,Madhya Pradesh,Morena,Sabalgarh,26.22893,77.36352,exact
+MP,Madhya Pradesh,Narmadapuram,Babai,22.74098,77.95125,exact
+MP,Madhya Pradesh,Narmadapuram,Bankhedi,22.79703,78.53547,exact
+MP,Madhya Pradesh,Narmadapuram,Dolariya,22.6314,77.61259,exact
+MP,Madhya Pradesh,Narmadapuram,Hoshangabad,22.70839,77.73077,exact
+MP,Madhya Pradesh,Narmadapuram,Itarsi,22.50725,77.81056,exact
+MP,Madhya Pradesh,Narmadapuram,Pipariya,22.6336,78.4005,exact
+MP,Madhya Pradesh,Narmadapuram,Seoni-Malwa,22.44661,77.47163,exact
+MP,Madhya Pradesh,Narmadapuram,Sohagpur,22.58016,78.14599,exact
+MP,Madhya Pradesh,Narsimhapur,Gadarwara,22.82796,78.86665,state_unique
+MP,Madhya Pradesh,Narsimhapur,Gotegaon,22.97143,79.47625,state_unique
+MP,Madhya Pradesh,Narsimhapur,Kareli,22.96978,79.09999,state_unique
+MP,Madhya Pradesh,Narsimhapur,Narsimhapur,22.93223,79.28803,state_unique
+MP,Madhya Pradesh,Narsimhapur,Tendukheda,23.13325,78.90555,state_district
+MP,Madhya Pradesh,Neemuch,Jawad,24.64291,74.98151,exact
+MP,Madhya Pradesh,Neemuch,Jiran,24.31821,74.88132,exact
+MP,Madhya Pradesh,Neemuch,Manasa,24.51665,75.21669,exact
+MP,Madhya Pradesh,Neemuch,Neemuch,24.4646,74.95165,exact
+MP,Madhya Pradesh,Neemuch,Singoli,24.87953,75.12264,exact
+MP,Madhya Pradesh,Niwari,Niwari,25.40359,78.84009,exact
+MP,Madhya Pradesh,Niwari,Orchha,25.33102,78.59022,exact
+MP,Madhya Pradesh,Niwari,Prithvipur,25.20648,78.74168,exact
+MP,Madhya Pradesh,Pandhurna,Pandhurna,21.68392,78.57788,state_unique
+MP,Madhya Pradesh,Pandhurna,Sausar,21.64354,78.80331,state_unique
+MP,Madhya Pradesh,Panna,Ajaigarh,24.93137,80.27048,exact
+MP,Madhya Pradesh,Panna,Amanganj,24.42511,79.99437,exact
+MP,Madhya Pradesh,Panna,Devendranagar,24.56628,80.31223,exact
+MP,Madhya Pradesh,Panna,Gunnor,24.43843,80.29894,exact
+MP,Madhya Pradesh,Panna,Panna,24.71138,80.21183,exact
+MP,Madhya Pradesh,Panna,Pawai,24.26315,80.25378,exact
+MP,Madhya Pradesh,Panna,Raipura,24.01362,79.91844,exact
+MP,Madhya Pradesh,Panna,Shahnagar,24.09429,80.33948,exact
+MP,Madhya Pradesh,Raisen,Badi,22.93262,78.08977,exact
+MP,Madhya Pradesh,Raisen,Baraily,22.99689,78.27087,exact
+MP,Madhya Pradesh,Raisen,Begamganj,23.54198,78.45847,exact
+MP,Madhya Pradesh,Raisen,Gairatganj,23.38927,78.19327,exact
+MP,Madhya Pradesh,Raisen,Goharganj,23.03119,77.6309,exact
+MP,Madhya Pradesh,Raisen,Raisen,23.3461,77.76315,exact
+MP,Madhya Pradesh,Raisen,Silwani,23.26394,78.46655,exact
+MP,Madhya Pradesh,Raisen,Udaipura,23.08823,78.46687,exact
+MP,Madhya Pradesh,Rajgarh,Biaora,23.89878,77.02779,exact
+MP,Madhya Pradesh,Rajgarh,Jirapur,24.11021,76.31577,exact
+MP,Madhya Pradesh,Rajgarh,Khilchipur,24.04933,76.56173,exact
+MP,Madhya Pradesh,Rajgarh,Narsinghgarh,23.64528,76.98453,exact
+MP,Madhya Pradesh,Rajgarh,Pachore,23.57355,76.77298,exact
+MP,Madhya Pradesh,Rajgarh,Rajgarh,24.01538,76.77972,exact
+MP,Madhya Pradesh,Rajgarh,Sarangpur,23.69038,76.54401,exact
+MP,Madhya Pradesh,Ratlam,Alot,23.77513,75.53161,exact
+MP,Madhya Pradesh,Ratlam,Bajna,23.35515,74.64307,exact
+MP,Madhya Pradesh,Ratlam,Jaora,23.68204,75.20344,exact
+MP,Madhya Pradesh,Ratlam,Piploda,23.6452,74.99322,exact
+MP,Madhya Pradesh,Ratlam,Ratlam,23.47814,75.0585,exact
+MP,Madhya Pradesh,Ratlam,Rawti,23.2307,74.8254,exact
+MP,Madhya Pradesh,Ratlam,Sailana,23.41475,74.82299,exact
+MP,Madhya Pradesh,Ratlam,Tal,23.69673,75.40255,exact
+MP,Madhya Pradesh,Rewa,Gurh,24.49232,81.53248,exact
+MP,Madhya Pradesh,Rewa,Huzur,24.5136,81.29329,exact
+MP,Madhya Pradesh,Rewa,Jawa,24.99472,81.41129,exact
+MP,Madhya Pradesh,Rewa,Mangawan,24.80894,81.2167,exact
+MP,Madhya Pradesh,Rewa,Raipur - Karchuliyan,24.5931,81.51669,exact
+MP,Madhya Pradesh,Rewa,Semaria,24.73449,81.55251,exact
+MP,Madhya Pradesh,Rewa,Sirmour,24.78705,81.42919,exact
+MP,Madhya Pradesh,Rewa,Teonthar,24.98719,81.70499,exact
+MP,Madhya Pradesh,Sagar,Banda,24.05089,78.88631,exact
+MP,Madhya Pradesh,Sagar,Bina,24.2586,78.20675,exact
+MP,Madhya Pradesh,Sagar,Deori,23.38478,79.05381,exact
+MP,Madhya Pradesh,Sagar,Garhakota,23.7504,79.18268,exact
+MP,Madhya Pradesh,Sagar,Kesli,23.39698,78.80304,exact
+MP,Madhya Pradesh,Sagar,Khurai,24.04102,78.4051,exact
+MP,Madhya Pradesh,Sagar,Malthon,24.16865,78.55373,exact
+MP,Madhya Pradesh,Sagar,Rahatgarh,23.81141,78.40743,exact
+MP,Madhya Pradesh,Sagar,Rehli,23.61368,79.10636,exact
+MP,Madhya Pradesh,Sagar,Sagar,23.77438,78.73197,exact
+MP,Madhya Pradesh,Sagar,Shahgarh,24.24608,79.04384,exact
+MP,Madhya Pradesh,Satna,Birsinghpur,24.80446,80.95689,exact
+MP,Madhya Pradesh,Satna,Kotar,24.68911,81.06395,exact
+MP,Madhya Pradesh,Satna,Majhgawan,24.95182,80.74555,exact
+MP,Madhya Pradesh,Satna,Nagod,24.6106,80.53535,exact
+MP,Madhya Pradesh,Satna,Raghurajnagar,24.54724,80.87494,district
+MP,Madhya Pradesh,Satna,Rampur Baghelan,24.49549,80.99915,exact
+MP,Madhya Pradesh,Satna,Unchahara,24.40167,80.69106,exact
+MP,Madhya Pradesh,Sehore,Ashta,22.99735,76.73556,exact
+MP,Madhya Pradesh,Sehore,Budni,22.84963,77.78967,exact
+MP,Madhya Pradesh,Sehore,Ichhawar,22.98021,77.09651,exact
+MP,Madhya Pradesh,Sehore,Jawar,22.95572,76.55489,exact
+MP,Madhya Pradesh,Sehore,Nasrullaganj,22.74967,77.22599,exact
+MP,Madhya Pradesh,Sehore,Rehti,22.76212,77.48419,exact
+MP,Madhya Pradesh,Sehore,Sehore,23.1784,77.10342,exact
+MP,Madhya Pradesh,Sehore,Shyampur,23.46492,77.15975,exact
+MP,Madhya Pradesh,Seoni,Barghat,22.0184,79.77564,exact
+MP,Madhya Pradesh,Seoni,Chhapara,22.41085,79.47303,exact
+MP,Madhya Pradesh,Seoni,Dhanora,22.48679,79.80918,exact
+MP,Madhya Pradesh,Seoni,Ghansaur,22.71273,79.99321,exact
+MP,Madhya Pradesh,Seoni,Keolari,22.30318,79.95234,exact
+MP,Madhya Pradesh,Seoni,Kurai,21.8186,79.49637,exact
+MP,Madhya Pradesh,Seoni,Lakhnadon,22.69717,79.59179,exact
+MP,Madhya Pradesh,Seoni,Seoni,22.17743,79.56975,exact
+MP,Madhya Pradesh,Shahdol,Beohari,24.07399,81.29282,exact
+MP,Madhya Pradesh,Shahdol,Jaisinghnagar,23.80511,81.42973,exact
+MP,Madhya Pradesh,Shahdol,Jaitpur,23.39472,81.75635,exact
+MP,Madhya Pradesh,Shahdol,Sohagpur,23.25785,81.39485,exact
+MP,Madhya Pradesh,Shajapur,Gulana,23.42718,76.51028,exact
+MP,Madhya Pradesh,Shajapur,Kalapipal,23.31353,76.86735,exact
+MP,Madhya Pradesh,Shajapur,Moman Badodiya,23.60636,76.32325,exact
+MP,Madhya Pradesh,Shajapur,Shajapur,23.36956,76.30808,exact
+MP,Madhya Pradesh,Shajapur,Shujalpur,23.39447,76.7034,exact
+MP,Madhya Pradesh,Sheopur,Badoda,25.48832,76.64922,exact
+MP,Madhya Pradesh,Sheopur,Beerpur,25.98696,77.03674,exact
+MP,Madhya Pradesh,Sheopur,Karahal,25.55899,76.96666,exact
+MP,Madhya Pradesh,Sheopur,Sheopur,25.75641,76.68242,exact
+MP,Madhya Pradesh,Sheopur,Vijaypur,25.91813,77.34927,exact
+MP,Madhya Pradesh,Shivpuri,Badarwas,24.96795,77.55463,exact
+MP,Madhya Pradesh,Shivpuri,Karera,25.47741,78.16356,exact
+MP,Madhya Pradesh,Shivpuri,Khaniyadhana,24.99657,78.1029,exact
+MP,Madhya Pradesh,Shivpuri,Kolaras,25.20422,77.54627,exact
+MP,Madhya Pradesh,Shivpuri,Narwar,25.63647,78.08271,exact
+MP,Madhya Pradesh,Shivpuri,Pichhore,25.23756,78.09163,exact
+MP,Madhya Pradesh,Shivpuri,Pohri,25.51674,77.32031,exact
+MP,Madhya Pradesh,Shivpuri,Shivpuri,25.55282,77.70926,exact
+MP,Madhya Pradesh,Sidhi,Churhat,24.47546,81.77853,exact
+MP,Madhya Pradesh,Sidhi,Gopadbanas,24.32703,81.86429,exact
+MP,Madhya Pradesh,Sidhi,Kusmi,23.94976,81.86925,exact
+MP,Madhya Pradesh,Sidhi,Majhauli,24.14878,81.68612,exact
+MP,Madhya Pradesh,Sidhi,Rampur Naikin,24.32714,81.53568,exact
+MP,Madhya Pradesh,Sidhi,Sihawal,24.55303,82.13823,exact
+MP,Madhya Pradesh,Singrauli,Chitrangi,24.45701,82.54383,exact
+MP,Madhya Pradesh,Singrauli,Deosar,24.23609,82.25047,exact
+MP,Madhya Pradesh,Singrauli,Singrauli,24.06458,82.63248,exact
+MP,Madhya Pradesh,Tikamgarh,Baldeogarh,24.73801,79.1365,exact
+MP,Madhya Pradesh,Tikamgarh,Jatara,24.95428,78.9629,exact
+MP,Madhya Pradesh,Tikamgarh,Khargapur,24.85832,79.20486,exact
+MP,Madhya Pradesh,Tikamgarh,Mohangarh,24.96944,78.73537,exact
+MP,Madhya Pradesh,Tikamgarh,Palera,25.03601,79.20039,exact
+MP,Madhya Pradesh,Tikamgarh,Tikamgarh,24.74248,78.87414,exact
+MP,Madhya Pradesh,Ujjain,Badnagar,23.11657,75.42952,exact
+MP,Madhya Pradesh,Ujjain,Ghatiya,23.31027,75.78385,exact
+MP,Madhya Pradesh,Ujjain,Khacharod,23.42369,75.29533,exact
+MP,Madhya Pradesh,Ujjain,Mahidpur,23.49247,75.67394,exact
+MP,Madhya Pradesh,Ujjain,Nagda,23.41924,75.4973,exact
+MP,Madhya Pradesh,Ujjain,Tarana,23.29934,76.09028,exact
+MP,Madhya Pradesh,Ujjain,Ujjain,23.12717,75.81043,exact
+MP,Madhya Pradesh,Umaria,Bandhogarh,23.46983,80.80183,exact
+MP,Madhya Pradesh,Umaria,Chandia,23.62615,80.78094,exact
+MP,Madhya Pradesh,Umaria,Manpur,23.73592,81.033,exact
+MP,Madhya Pradesh,Umaria,Nowrozabad,23.31253,80.95652,exact
+MP,Madhya Pradesh,Umaria,Pali,23.39127,81.19197,exact
+MP,Madhya Pradesh,Vidisha,Basoda,23.8719,77.9796,exact
+MP,Madhya Pradesh,Vidisha,Gulabganj,23.63034,77.95592,exact
+MP,Madhya Pradesh,Vidisha,Gyaraspur,23.61086,78.14634,exact
+MP,Madhya Pradesh,Vidisha,Kurwai,24.12311,78.01267,exact
+MP,Madhya Pradesh,Vidisha,Lateri,24.07118,77.4156,exact
+MP,Madhya Pradesh,Vidisha,Nateran,23.86262,77.76766,exact
+MP,Madhya Pradesh,Vidisha,Shamshabad,23.85357,77.57249,exact
+MP,Madhya Pradesh,Vidisha,Sironj,24.15465,77.71358,exact
+MP,Madhya Pradesh,Vidisha,Tyonda,23.80091,78.17582,exact
+MP,Madhya Pradesh,Vidisha,Vidisha,23.62723,77.72089,exact

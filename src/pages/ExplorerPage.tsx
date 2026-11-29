@@ -12,13 +12,15 @@ import { LocationPicker } from "../components/LocationPicker";
 import { CatchmentMap } from "../components/CatchmentMap";
 import { ErrorBoundary } from "../components/ErrorBoundary";
 import { useData } from "../lib/DataContext";
-import { buildCatchment } from "../lib/catchment";
+import { buildCatchment, regionSurplus } from "../lib/catchment";
 import { optimiseRadius } from "../lib/optimiser";
 import { analyseSugarMills } from "../lib/sugarMills";
+import { areaLabel } from "../lib/talukas";
 
 export function ExplorerPage() {
   const {
     dataset,
+    units,
     sugarMills,
     loading,
     error,
@@ -36,27 +38,37 @@ export function ExplorerPage() {
     if (!dataset) return null;
     return buildCatchment({
       sel: location,
-      districts: dataset.districts,
+      districts: units,
+      originDistricts: dataset.districts,
       feedstocks: dataset.feedstocks,
       radiusKm,
       roadFactor,
       feedstockFilter: filter,
       factors,
     });
-  }, [dataset, location, radiusKm, roadFactor, filter, factors]);
+  }, [dataset, units, location, radiusKm, roadFactor, filter, factors]);
 
   const optimiser = useMemo(() => {
     if (!dataset) return null;
     return optimiseRadius({
       sel: location,
-      districts: dataset.districts,
+      districts: units,
+      originDistricts: dataset.districts,
       feedstocks: dataset.feedstocks,
       radiiKm: dataset.defaults.radiiKm,
       roadFactor,
       feedstockFilter: filter,
       factors,
     });
-  }, [dataset, location, roadFactor, filter, factors]);
+  }, [dataset, units, location, roadFactor, filter, factors]);
+
+  // Heat map context: always show a wide window so a small catchment is not a single blob.
+  const regionPoints = useMemo(() => {
+    if (!dataset || !catchment) return [];
+    const geoRadius = catchment.radiusKm / Math.max(catchment.roadFactor, 0.01);
+    const windowKm = Math.max(geoRadius * 2, 250);
+    return regionSurplus(units, catchment.origin, windowKm, filter, dataset.defaults.earthRadiusKm);
+  }, [dataset, units, catchment, filter]);
 
   const millSupply = useMemo(() => {
     if (!catchment || !dataset || !sugarMills) return null;
@@ -64,6 +76,13 @@ export function ExplorerPage() {
   }, [catchment, dataset, sugarMills]);
 
   const focused = catchment?.districts.find((d) => d.id === focusDistrict) || null;
+
+  // A mill row focuses the matching taluka (or, failing that, any area of its district).
+  const focusUnitForMill = (districtId: string, taluka: string) => {
+    const inDistrict = (catchment?.districts || []).filter((d) => (d.parentId ?? d.id) === districtId);
+    const want = taluka.trim().toLowerCase();
+    return (inDistrict.find((d) => d.taluka?.toLowerCase() === want) ?? inDistrict[0])?.id ?? districtId;
+  };
 
   if (loading) return <div className="state">Loading district biomass dataset…</div>;
   if (error) return <div className="state error">{error}</div>;
@@ -80,8 +99,9 @@ export function ExplorerPage() {
           <div>
             <h1>{catchment.origin.label}</h1>
             <p>
-              {catchment.districtCount} districts in {catchment.radiusKm} km · {catchment.feedstockCount}{" "}
-              feedstocks · avg haul {catchment.avgDistanceKm} km
+              {catchment.districtCount} districts
+              {catchment.talukaCount > 0 ? ` · ${catchment.talukaCount} talukas` : ""} in {catchment.radiusKm} km ·{" "}
+              {catchment.feedstockCount} feedstocks · avg haul {catchment.avgDistanceKm} km
             </p>
           </div>
           <div className="kpi-inline">
@@ -112,6 +132,7 @@ export function ExplorerPage() {
             radiusKm={catchment.radiusKm}
             roadFactor={catchment.roadFactor}
             districts={catchment.districts}
+            regionPoints={regionPoints}
             selectedDistrictId={focusDistrict}
             onSelectDistrict={setFocusDistrict}
             height={540}
@@ -121,7 +142,7 @@ export function ExplorerPage() {
         {focused && (
           <div className="focus-bar">
             <strong>
-              {focused.district}, {focused.state}
+              {areaLabel(focused)}, {focused.state}
             </strong>
             <span>
               {focused.selectedSurplusKtpa} KTPA · {focused.distanceKm} km · {focused.pctOfCatchment}% of catchment
@@ -313,7 +334,11 @@ export function ExplorerPage() {
               </thead>
               <tbody>
                 {millSupply.mills.map((m) => (
-                  <tr key={m.id} className={m.districtId === focusDistrict ? "hi" : ""} onClick={() => setFocusDistrict(m.districtId)}>
+                  <tr
+                    key={m.id}
+                    className={m.districtId === (focused?.parentId ?? focused?.id) ? "hi" : ""}
+                    onClick={() => setFocusDistrict(focusUnitForMill(m.districtId, m.taluka))}
+                  >
                     <td>{m.factory}</td>
                     <td>{m.taluka || "—"}</td>
                     <td>{m.district}</td>
@@ -338,15 +363,15 @@ export function ExplorerPage() {
 
       <section className="panel">
         <header className="panel-head">
-          <h2>Districts in catchment</h2>
+          <h2>{catchment.talukaCount > 0 ? "Talukas & districts in catchment" : "Districts in catchment"}</h2>
           <p>Click a row or map point to inspect</p>
         </header>
         <div className="table-wrap tall">
           <table>
             <thead>
               <tr>
-                <th>District</th>
-                <th>State</th>
+                <th>{catchment.talukaCount > 0 ? "Area" : "District"}</th>
+                <th>{catchment.talukaCount > 0 ? "District" : "State"}</th>
                 <th>Distance</th>
                 <th>Surplus KTPA</th>
                 <th>% catchment</th>
@@ -359,8 +384,8 @@ export function ExplorerPage() {
                   className={d.id === focusDistrict ? "hi" : ""}
                   onClick={() => setFocusDistrict(d.id)}
                 >
-                  <td>{d.district}</td>
-                  <td>{d.state}</td>
+                  <td>{d.taluka || d.district}</td>
+                  <td>{catchment.talukaCount > 0 ? `${d.taluka ? d.district : "—"} · ${d.state}` : d.state}</td>
                   <td>{d.distanceKm} km</td>
                   <td>{d.selectedSurplusKtpa}</td>
                   <td>{d.pctOfCatchment}%</td>

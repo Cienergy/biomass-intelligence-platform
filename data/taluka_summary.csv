@@ -1,0 +1,1450 @@
+state_code,state,district,taluka,net_sown_area_ha,crop_surplus_t,sugar_mill_count
+MH,Maharashtra,Thane,Ambarnath,12892.6,7887.552689999999,0
+MH,Maharashtra,Thane,Bhiwandi,30152.8,18447.12343,0
+MH,Maharashtra,Thane,Kalyan,12492.2,7642.551259999998,0
+MH,Maharashtra,Thane,Murbad,52675.2,32226.03261999999,0
+MH,Maharashtra,Thane,Shahapur,65729.2,40212.34746,0
+MH,Maharashtra,Thane,Thane,1059.2,647.9945399999999,0
+MH,Maharashtra,Palghar,Dahanu,63373.7,43678.08653,0
+MH,Maharashtra,Palghar,Jawhar,32516.6,22410.920749999997,0
+MH,Maharashtra,Palghar,Mokhada,24196.5,16676.61389,0
+MH,Maharashtra,Palghar,Palghar,51148.9,35252.604309999995,0
+MH,Maharashtra,Palghar,Talasari,19434.7,13394.675379999999,0
+MH,Maharashtra,Palghar,Vada,32753.2,22574.011819999996,0
+MH,Maharashtra,Palghar,Vasai,7228.1,4981.69772,0
+MH,Maharashtra,Palghar,Vikramgad,20554.7,14166.569600000003,0
+MH,Maharashtra,Raigad,Alibag,22013.4,21628.933569999997,0
+MH,Maharashtra,Raigad,Karjat,18035.4,17720.433470000004,0
+MH,Maharashtra,Raigad,Khalapur,7398.4,7269.2372000000005,0
+MH,Maharashtra,Raigad,Mahad,27393.7,26915.206749999994,0
+MH,Maharashtra,Raigad,Mangaon,18271.1,17951.991229999996,0
+MH,Maharashtra,Raigad,Mhasla,8163.1,8020.4813699999995,0
+MH,Maharashtra,Raigad,Murud,9750.9,9580.575690000001,0
+MH,Maharashtra,Raigad,Panvel,13294.5,13062.33376,0
+MH,Maharashtra,Raigad,Pen,20307.5,19952.791070000003,0
+MH,Maharashtra,Raigad,Poladpur,8314.6,8169.379829999999,0
+MH,Maharashtra,Raigad,Roha,18819.6,18490.885609999994,0
+MH,Maharashtra,Raigad,Shrivardhan,8824.5,8670.33239,0
+MH,Maharashtra,Raigad,Sudhagad,8854.1,8699.442509999999,0
+MH,Maharashtra,Raigad,Tala,4129.5,4057.3493599999997,0
+MH,Maharashtra,Raigad,Uran,5952.6,5848.610189999999,0
+MH,Maharashtra,Ratnagiri,Chiplun,37859.6,21092.24397,0
+MH,Maharashtra,Ratnagiri,Dapoli,34377.3,19152.21234,0
+MH,Maharashtra,Ratnagiri,Guhagar,19455.8,10839.189159999998,0
+MH,Maharashtra,Ratnagiri,Khed,21209.8,11816.373379999999,0
+MH,Maharashtra,Ratnagiri,Lanja,18035.9,10048.125789999998,0
+MH,Maharashtra,Ratnagiri,Mandangad,15169.9,8451.395969999998,0
+MH,Maharashtra,Ratnagiri,Rajapur,33716.7,18784.196720000004,0
+MH,Maharashtra,Ratnagiri,Ratnagiri,36688.7,20439.97132,0
+MH,Maharashtra,Ratnagiri,Sangameshwar,28636.8,15954.07535,0
+MH,Maharashtra,Sindhudurg,Devgad,28262.9,26948.12965,0
+MH,Maharashtra,Sindhudurg,Dodamarg,10284.4,9805.9382,0
+MH,Maharashtra,Sindhudurg,Kankavli,32716.6,31194.7388,0
+MH,Maharashtra,Sindhudurg,Kudal,31936.3,30450.66565,0
+MH,Maharashtra,Sindhudurg,Malwan,19792.2,18871.48605,0
+MH,Maharashtra,Sindhudurg,Sawantwadi,30646.7,29221.01615,0
+MH,Maharashtra,Sindhudurg,Vaibhavvadi,18509.0,17647.95545,0
+MH,Maharashtra,Sindhudurg,Vengurla,11759.8,11212.720049999998,0
+MH,Maharashtra,Nashik,Baglan,78589.7,210111.18846200002,1
+MH,Maharashtra,Nashik,Chandvad,64476.1,172378.00933,0
+MH,Maharashtra,Nashik,Deola,36862.1,98551.45012,1
+MH,Maharashtra,Nashik,Dindori,84956.0,227131.404564,1
+MH,Maharashtra,Nashik,Igatpuri,49242.9,131651.86286,0
+MH,Maharashtra,Nashik,Kalwan,39802.4,106412.399808,0
+MH,Maharashtra,Nashik,Malegaon,112534.6,300863.37845400005,1
+MH,Maharashtra,Nashik,Nandgaon,62730.2,167710.39346,0
+MH,Maharashtra,Nashik,Nashik,32418.5,86671.588688,1
+MH,Maharashtra,Nashik,Niphad,80432.6,215037.9524,3
+MH,Maharashtra,Nashik,Peint,24349.0,65097.41319799999,0
+MH,Maharashtra,Nashik,Sinnar,88529.7,236685.839772,0
+MH,Maharashtra,Nashik,Surgana,34024.3,90964.74017999996,0
+MH,Maharashtra,Nashik,Trimbakeshwar,39538.7,105707.56630800001,0
+MH,Maharashtra,Nashik,Yevla,76675.7,204994.02679600002,0
+MH,Maharashtra,Dhule,Dhule,117714.1,347572.97032600007,1
+MH,Maharashtra,Dhule,Sakri,137215.1,405153.369836,1
+MH,Maharashtra,Dhule,Shirpur,61600.2,181886.09932000004,1
+MH,Maharashtra,Dhule,Sindkhede,95874.9,283088.587718,1
+MH,Maharashtra,Nandurbar,Akkalkuwa,35992.6,80853.79279,0
+MH,Maharashtra,Nandurbar,Akrani,25714.8,57765.63677000001,0
+MH,Maharashtra,Nandurbar,Nandurbar,75044.3,168579.57463600003,1
+MH,Maharashtra,Nandurbar,Nawapur,60343.0,135554.56454800002,1
+MH,Maharashtra,Nandurbar,Shahade,80893.1,181718.24259399998,1
+MH,Maharashtra,Nandurbar,Talode,25603.9,57516.67086199999,0
+MH,Maharashtra,Jalgaon,Amalner,67964.9,248170.491208,0
+MH,Maharashtra,Jalgaon,Bhadgaon,31895.8,116466.13723000002,0
+MH,Maharashtra,Jalgaon,Bhusawal,28493.6,104042.948592,0
+MH,Maharashtra,Jalgaon,Bodvad,29883.5,109118.09900399999,0
+MH,Maharashtra,Jalgaon,Chalisgaon,92566.0,338000.38594,1
+MH,Maharashtra,Jalgaon,Chopda,60550.4,221097.07230200004,1
+MH,Maharashtra,Jalgaon,Dharangaon,37836.5,138158.256818,0
+MH,Maharashtra,Jalgaon,Erandol,35909.1,131120.27324600003,1
+MH,Maharashtra,Jalgaon,Jalgaon,52260.9,190828.11838000003,0
+MH,Maharashtra,Jalgaon,Jamner,102334.6,373669.88842200005,0
+MH,Maharashtra,Jalgaon,Muktainagar,37445.4,136730.11394200003,1
+MH,Maharashtra,Jalgaon,Pachora,62516.8,228277.26151199997,1
+MH,Maharashtra,Jalgaon,Parola,54513.5,199053.37444,0
+MH,Maharashtra,Jalgaon,Raver,54521.3,199082.03098800004,1
+MH,Maharashtra,Jalgaon,Yawal,50571.1,184657.87617599996,1
+MH,Maharashtra,Ahilyanagar,Akola,90580.4,122454.43548200002,1
+MH,Maharashtra,Ahilyanagar,Jamkhed,69853.4,94433.83751000001,0
+MH,Maharashtra,Ahilyanagar,Karjat,105039.4,142001.29291400002,1
+MH,Maharashtra,Ahilyanagar,Kopargaon,56649.8,76584.16909200001,2
+MH,Maharashtra,Ahilyanagar,Nagar,108508.6,146691.359308,1
+MH,Maharashtra,Ahilyanagar,Nevasa,109346.5,147824.065084,2
+MH,Maharashtra,Ahilyanagar,Parner,138895.9,187771.42321200002,1
+MH,Maharashtra,Ahilyanagar,Pathardi,92983.4,125702.97161800001,1
+MH,Maharashtra,Ahilyanagar,Rahta,52190.4,70555.52540800002,2
+MH,Maharashtra,Ahilyanagar,Rahuri,63181.9,85414.80383,1
+MH,Maharashtra,Ahilyanagar,Sangamner,103831.4,140368.287148,1
+MH,Maharashtra,Ahilyanagar,Shevgaon,82974.1,112171.49766400002,2
+MH,Maharashtra,Ahilyanagar,Shrigonda,107461.5,145275.71907400002,3
+MH,Maharashtra,Ahilyanagar,Shrirampur,48885.1,66087.09205600001,1
+MH,Maharashtra,Pune,Ambegaon,71325.5,67881.221426,1
+MH,Maharashtra,Pune,Baramati,104454.3,99410.33581399999,2
+MH,Maharashtra,Pune,Bhor,43563.3,41459.72424,1
+MH,Maharashtra,Pune,Daund,93880.5,89347.117536,4
+MH,Maharashtra,Pune,Haveli,59486.3,56613.803166,1
+MH,Maharashtra,Pune,Indapur,122411.4,116500.26984,4
+MH,Maharashtra,Pune,Junnar,93900.4,89366.04392000001,1
+MH,Maharashtra,Pune,Khed,86679.7,82493.98818400002,0
+MH,Maharashtra,Pune,Mawal,52121.2,49604.342562,0
+MH,Maharashtra,Pune,Mulshi,53601.4,51013.07165,1
+MH,Maharashtra,Pune,Purandhar,78239.2,74461.141784,0
+MH,Maharashtra,Pune,Shirur,135371.8,128834.85369000002,1
+MH,Maharashtra,Pune,Velhe,28891.8,27496.655588,0
+MH,Maharashtra,Satara,Jaoli,33904.6,39371.1698,1
+MH,Maharashtra,Satara,Karad,80423.7,93390.81996600001,4
+MH,Maharashtra,Satara,Khandala,28715.0,33344.823556,0
+MH,Maharashtra,Satara,Khatav,107365.7,124676.67003600002,0
+MH,Maharashtra,Satara,Koregaon,62451.4,72520.76302200001,1
+MH,Maharashtra,Satara,Mahabaleshwar,16871.5,19591.725768000004,0
+MH,Maharashtra,Satara,Man,86889.4,100898.962648,0
+MH,Maharashtra,Satara,Patan,75560.5,87743.50204,1
+MH,Maharashtra,Satara,Phaltan,75273.6,87410.3828,2
+MH,Maharashtra,Satara,Satara,57921.4,67260.33093,1
+MH,Maharashtra,Satara,Wai,42333.6,49159.253434,1
+MH,Maharashtra,Sangli,Atpadi,51839.6,68475.428114,1
+MH,Maharashtra,Sangli,Jat,186336.4,246133.38177000004,1
+MH,Maharashtra,Sangli,Kadegaon,44064.7,58205.42852400001,0
+MH,Maharashtra,Sangli,Kavathemahankal,75611.7,99876.189928,1
+MH,Maharashtra,Sangli,Khanapur (Vita),48276.2,63768.46482400001,3
+MH,Maharashtra,Sangli,Miraj,72906.9,96303.37146400001,2
+MH,Maharashtra,Sangli,Palus,24373.5,32195.126164,1
+MH,Maharashtra,Sangli,Shirala,37218.1,49161.65065,2
+MH,Maharashtra,Sangli,Tasgaon,63160.7,83429.53318000001,1
+MH,Maharashtra,Sangli,Walwa,56428.8,74537.307582,4
+MH,Maharashtra,Solapur,Akkalkot,141403.4,178743.86043400003,1
+MH,Maharashtra,Solapur,Barshi,124975.0,157977.19343600003,1
+MH,Maharashtra,Solapur,Karmala,132761.8,167820.25225800002,3
+MH,Maharashtra,Solapur,Madha,123905.0,156624.630786,5
+MH,Maharashtra,Solapur,Malshiras,106626.1,134782.89155400003,4
+MH,Maharashtra,Solapur,Mangalvedhe,92647.4,117112.86509400001,0
+MH,Maharashtra,Solapur,Mohol,105715.7,133632.12435600001,2
+MH,Maharashtra,Solapur,Pandharpur,108175.7,136741.70862800002,2
+MH,Maharashtra,Solapur,Sangole,98571.4,124601.12844400003,1
+MH,Maharashtra,Solapur,Solapur North,40724.8,51479.06132200001,2
+MH,Maharashtra,Solapur,Solapur South,103465.8,130788.02588800002,2
+MH,Maharashtra,Kolhapur,Ajra,33331.5,63738.30329200001,1
+MH,Maharashtra,Kolhapur,Bavda,14388.3,27514.072366000004,1
+MH,Maharashtra,Kolhapur,Bhudargad,30199.7,57749.451268000004,1
+MH,Maharashtra,Kolhapur,Chandgad,53449.5,102208.967634,4
+MH,Maharashtra,Kolhapur,Gadhinglaj,40337.4,77135.465364,1
+MH,Maharashtra,Kolhapur,Hatkanangle,41097.4,78588.80549,3
+MH,Maharashtra,Kolhapur,Kagal,42813.7,81870.613912,3
+MH,Maharashtra,Kolhapur,Karvir,39735.9,75985.249074,3
+MH,Maharashtra,Kolhapur,Panhala,35681.1,68231.388774,2
+MH,Maharashtra,Kolhapur,Radhanagari,32680.9,62494.27711600001,0
+MH,Maharashtra,Kolhapur,Shahuwadi,53379.7,102075.631624,1
+MH,Maharashtra,Kolhapur,Shirol,37324.0,71372.95708600001,2
+MH,Maharashtra,Chhatrapati Sambhajinagar,Aurangabad,78718.1,228831.57392199992,1
+MH,Maharashtra,Chhatrapati Sambhajinagar,Gangapur,121773.0,353991.1284400001,2
+MH,Maharashtra,Chhatrapati Sambhajinagar,Kannad,123079.2,357788.31069199997,1
+MH,Maharashtra,Chhatrapati Sambhajinagar,Khuldabad,34116.0,99174.452976,0
+MH,Maharashtra,Chhatrapati Sambhajinagar,Paithan,111685.0,324665.47748600005,1
+MH,Maharashtra,Chhatrapati Sambhajinagar,Phulambri,52571.5,152823.95444000003,1
+MH,Maharashtra,Chhatrapati Sambhajinagar,Sillod,95931.6,278870.754868,1
+MH,Maharashtra,Chhatrapati Sambhajinagar,Soegaon,46378.7,134821.87461000003,0
+MH,Maharashtra,Chhatrapati Sambhajinagar,Vaijapur,141041.6,410004.617566,1
+MH,Maharashtra,Jalna,Ambad,95502.1,240236.23800200003,1
+MH,Maharashtra,Jalna,Badnapur,64453.8,162133.924556,0
+MH,Maharashtra,Jalna,Bhokardan,115779.1,291242.9941740001,1
+MH,Maharashtra,Jalna,Ghansawangi,99690.5,250772.15508000006,2
+MH,Maharashtra,Jalna,Jafferabad,62471.7,157148.09935600002,0
+MH,Maharashtra,Jalna,Jalna,95095.6,239213.621262,1
+MH,Maharashtra,Jalna,Mantha,71839.5,180712.82275200004,0
+MH,Maharashtra,Jalna,Partur,66906.1,168302.783218,1
+MH,Maharashtra,Beed,Ambejogai,76497.1,124436.18460000001,2
+MH,Maharashtra,Beed,Ashti,125006.3,203345.17810800002,1
+MH,Maharashtra,Beed,Bid,120114.9,195388.44394400003,1
+MH,Maharashtra,Beed,Dharur,48146.5,78318.91075,0
+MH,Maharashtra,Beed,Georai,137351.6,223427.02374000003,1
+MH,Maharashtra,Beed,Kaij,99941.9,162573.50087800002,1
+MH,Maharashtra,Beed,Manjlegaon,83694.6,136144.196554,2
+MH,Maharashtra,Beed,Parli,59157.4,96230.16518400001,0
+MH,Maharashtra,Beed,Patoda,68581.7,111560.422656,0
+MH,Maharashtra,Beed,Shirur (Kasar),59761.9,97213.45326200001,0
+MH,Maharashtra,Beed,Wadwani,34071.0,55422.612324,0
+MH,Maharashtra,Dharashiv,Bhum,76113.9,56756.07888400002,1
+MH,Maharashtra,Dharashiv,Kalamb,82436.4,61470.62240000001,2
+MH,Maharashtra,Dharashiv,Lohara,49258.7,36730.89444800001,0
+MH,Maharashtra,Dharashiv,Osmanabad,121176.3,90357.87447400001,2
+MH,Maharashtra,Dharashiv,Paranda,85833.8,64003.92792200001,1
+MH,Maharashtra,Dharashiv,Tuljapur,141828.0,105757.41817200002,1
+MH,Maharashtra,Dharashiv,Umarga,90950.2,67819.10539200001,1
+MH,Maharashtra,Dharashiv,Washi,53390.0,39811.503708000004,3
+MH,Maharashtra,Latur,Ahmadpur,66772.6,96630.22676800002,2
+MH,Maharashtra,Latur,Ausa,109323.7,158208.36087600002,3
+MH,Maharashtra,Latur,Chakur,61560.0,89086.89863600001,0
+MH,Maharashtra,Latur,Deoni,36542.7,52882.94851200001,0
+MH,Maharashtra,Latur,Jalkot,30328.1,43889.460168000005,0
+MH,Maharashtra,Latur,Latur,89401.4,129377.64268000002,2
+MH,Maharashtra,Latur,Nilanga,97400.6,140953.80992000003,1
+MH,Maharashtra,Latur,Renapur,53617.8,77593.29403200002,2
+MH,Maharashtra,Latur,Shirur-Anantpal,29132.9,42159.82643,0
+MH,Maharashtra,Latur,Udgir,65506.6,94798.13737800001,1
+MH,Maharashtra,Nanded,Ardhapur,24206.5,36618.000822,0
+MH,Maharashtra,Nanded,Bhokar,47574.5,71967.75015,1
+MH,Maharashtra,Nanded,Biloli,42645.8,64511.796850000006,2
+MH,Maharashtra,Nanded,Deglur,59035.9,89305.84969600002,0
+MH,Maharashtra,Nanded,Dharmabad,25614.1,38747.429322,0
+MH,Maharashtra,Nanded,Hadgaon,85410.2,129203.23803400001,1
+MH,Maharashtra,Nanded,Himayatnagar,43072.9,65157.99958200002,0
+MH,Maharashtra,Nanded,Kandhar,67643.2,102326.333224,0
+MH,Maharashtra,Nanded,Kinwat,78660.3,118992.39508600002,0
+MH,Maharashtra,Nanded,Loha,67304.2,101813.58006600004,1
+MH,Maharashtra,Nanded,Mahoor,35469.8,53656.519274000006,0
+MH,Maharashtra,Nanded,Mudkhed,25328.2,38314.952388000005,0
+MH,Maharashtra,Nanded,Mukhed,81615.8,123463.22740000002,1
+MH,Maharashtra,Nanded,Naigaon (Khairgaon),45989.0,69569.25536,0
+MH,Maharashtra,Nanded,Nanded,26858.6,40630.009096,1
+MH,Maharashtra,Nanded,Umri,32835.4,49671.36005,0
+MH,Maharashtra,Parbhani,Gangakhed,59614.9,101105.36354800002,1
+MH,Maharashtra,Parbhani,Jintur,105692.6,179252.12978400002,0
+MH,Maharashtra,Parbhani,Manwath,45871.4,77796.86210800003,0
+MH,Maharashtra,Parbhani,Palam,46066.7,78128.06513200002,0
+MH,Maharashtra,Parbhani,Parbhani,101740.7,172549.77182800006,1
+MH,Maharashtra,Parbhani,Pathri,48761.2,82697.73404400001,3
+MH,Maharashtra,Parbhani,Purna,55873.5,94760.11032200001,0
+MH,Maharashtra,Parbhani,Sailu,63741.3,108103.65334200003,0
+MH,Maharashtra,Parbhani,Sonpeth,34129.2,57882.39149200001,0
+MH,Maharashtra,Hingoli,Aundha (Nagnath),63080.6,67750.53063200001,0
+MH,Maharashtra,Hingoli,Basmath,81226.3,87239.70996200002,2
+MH,Maharashtra,Hingoli,Hingoli,80687.7,86661.13863800002,0
+MH,Maharashtra,Hingoli,Kalamnuri,77015.8,82717.37133200001,0
+MH,Maharashtra,Hingoli,Sengaon,92019.5,98831.94883600003,0
+MH,Maharashtra,Amravati,Achalpur,51114.0,83073.80298200001,0
+MH,Maharashtra,Amravati,Amravati,53747.3,87353.66384000002,0
+MH,Maharashtra,Amravati,Anjangaon Surji,44528.3,72370.395808,0
+MH,Maharashtra,Amravati,Bhatkuli,51298.4,83373.510604,0
+MH,Maharashtra,Amravati,Chandur Railway,39393.2,64024.450656000015,1
+MH,Maharashtra,Amravati,Chandurbazar,55794.1,90680.22464800002,0
+MH,Maharashtra,Amravati,Chikhaldara,26806.7,43568.03461000001,0
+MH,Maharashtra,Amravati,Daryapur,69821.7,113478.930566,0
+MH,Maharashtra,Amravati,Dhamangaon Railway,50888.6,82707.57517400001,0
+MH,Maharashtra,Amravati,Dharni,42607.6,69248.70300200001,0
+MH,Maharashtra,Amravati,Morshi,61101.0,99305.37807,0
+MH,Maharashtra,Amravati,Nandgaon-Khandeshwar,66636.4,108301.89042400001,0
+MH,Maharashtra,Amravati,Teosa,39735.2,64580.258530000014,1
+MH,Maharashtra,Amravati,Warud,49062.2,79739.16148600001,0
+MH,Maharashtra,Akola,Akola,87087.0,136086.269462,0
+MH,Maharashtra,Akola,Akot,67292.8,105154.85985,0
+MH,Maharashtra,Akola,Balapur,56148.3,87740.04941200002,0
+MH,Maharashtra,Akola,Barshitakli,53124.2,83014.345784,0
+MH,Maharashtra,Akola,Murtijapur,65165.2,101830.168814,0
+MH,Maharashtra,Akola,Patur,42287.9,66081.044622,0
+MH,Maharashtra,Akola,Telhara,50370.1,78710.71285600001,0
+MH,Maharashtra,Washim,Karanja,69716.3,67084.26121000001,0
+MH,Maharashtra,Washim,Malegaon,61761.6,59429.872156,0
+MH,Maharashtra,Washim,Mangrulpir,58411.3,56206.03624800002,0
+MH,Maharashtra,Washim,Manora,54117.5,52074.396444,0
+MH,Maharashtra,Washim,Risod,65853.3,63367.112394,1
+MH,Maharashtra,Washim,Washim,72390.5,69657.508548,0
+MH,Maharashtra,Buldhana,Buldana,56161.7,113446.114916,1
+MH,Maharashtra,Buldhana,Chikhli,87915.9,177589.16981400002,0
+MH,Maharashtra,Buldhana,Deolgaon Raja,35346.2,71398.89842400003,0
+MH,Maharashtra,Buldhana,Jalgaon (Jamod),42900.7,86659.046312,0
+MH,Maharashtra,Buldhana,Khamgaon,78645.0,158862.20352,1
+MH,Maharashtra,Buldhana,Lonar,50861.1,102738.930172,0
+MH,Maharashtra,Buldhana,Malkapur,41749.3,84333.18265200002,0
+MH,Maharashtra,Buldhana,Mehkar,83275.8,168216.24034600006,2
+MH,Maharashtra,Buldhana,Motala,55810.2,112735.99772200003,0
+MH,Maharashtra,Buldhana,Nandura,46726.7,94387.52759000001,0
+MH,Maharashtra,Buldhana,Sangrampur,41277.4,83379.864436,0
+MH,Maharashtra,Buldhana,Shegaon,46324.2,93574.52539800003,0
+MH,Maharashtra,Buldhana,Sindkhed Raja,57494.4,116138.058698,1
+MH,Maharashtra,Yavatmal,Arni,53461.9,103560.93292200002,0
+MH,Maharashtra,Yavatmal,Babulgaon,43618.1,84492.40589600001,0
+MH,Maharashtra,Yavatmal,Darwha,60796.1,117767.99665200002,1
+MH,Maharashtra,Yavatmal,Digras,36671.9,71037.060266,0
+MH,Maharashtra,Yavatmal,Ghatanji,58356.3,113041.77833600002,0
+MH,Maharashtra,Yavatmal,Kalamb,48578.8,94101.88114400003,0
+MH,Maharashtra,Yavatmal,Kelapur,49777.2,96423.339762,0
+MH,Maharashtra,Yavatmal,Mahagaon,58318.5,112968.63112000002,0
+MH,Maharashtra,Yavatmal,Maregaon,42757.9,82826.169204,0
+MH,Maharashtra,Yavatmal,Ner,49991.2,96837.87640800001,0
+MH,Maharashtra,Yavatmal,Pusad,69427.3,134487.43810200001,2
+MH,Maharashtra,Yavatmal,Ralegaon,56322.5,109102.152852,0
+MH,Maharashtra,Yavatmal,Umarkhed,59092.9,114468.74967200003,0
+MH,Maharashtra,Yavatmal,Wani,63567.0,123135.44428200001,0
+MH,Maharashtra,Yavatmal,Yavatmal,57989.6,112331.43477800002,0
+MH,Maharashtra,Yavatmal,Zari-Jamani,41861.9,81090.684204,0
+MH,Maharashtra,Nagpur,Bhiwapur,37014.3,78957.007178,0
+MH,Maharashtra,Nagpur,Hingna,35294.1,75287.50976400002,0
+MH,Maharashtra,Nagpur,Kalameshwar,33581.3,71633.82536200002,0
+MH,Maharashtra,Nagpur,Kamptee,26763.2,57089.82048800001,0
+MH,Maharashtra,Nagpur,Katol,48773.2,104040.39303000002,0
+MH,Maharashtra,Nagpur,Kuhi,50289.9,107275.81035000001,0
+MH,Maharashtra,Nagpur,Mauda,48326.0,103086.414772,1
+MH,Maharashtra,Nagpur,Nagpur (Rural),27692.6,59072.45213400001,0
+MH,Maharashtra,Nagpur,Narkhed,47536.6,101402.50225000003,0
+MH,Maharashtra,Nagpur,Parseoni,31720.6,67664.67544000002,0
+MH,Maharashtra,Nagpur,Ramtek,32387.2,69086.764306,0
+MH,Maharashtra,Nagpur,Savner,36455.4,77764.67269400001,1
+MH,Maharashtra,Nagpur,Umred,46314.7,98796.11423199999,1
+MH,Maharashtra,Wardha,Arvi,47729.3,94797.477318,0
+MH,Maharashtra,Wardha,Ashti,22801.2,45286.476067999996,0
+MH,Maharashtra,Wardha,Deoli,52035.9,103351.01751800002,0
+MH,Maharashtra,Wardha,Hinganghat,72358.4,143714.56591,1
+MH,Maharashtra,Wardha,Karanja,38060.7,75594.25000000001,0
+MH,Maharashtra,Wardha,Samudrapur,68133.2,135322.67511999997,0
+MH,Maharashtra,Wardha,Seloo,44828.2,89035.52269,0
+MH,Maharashtra,Wardha,Wardha,54323.7,107894.93417600001,1
+MH,Maharashtra,Bhandara,Bhandara,29507.9,119927.26543999999,1
+MH,Maharashtra,Bhandara,Lakhandur,28492.8,115801.81054399999,0
+MH,Maharashtra,Bhandara,Lakhani,24049.0,97740.967066,0
+MH,Maharashtra,Bhandara,Mohadi,36083.7,146652.799172,0
+MH,Maharashtra,Bhandara,Pauni,32287.4,131223.92791199998,0
+MH,Maharashtra,Bhandara,Sakoli,19396.0,78830.09792999999,0
+MH,Maharashtra,Bhandara,Tumsar,31601.5,128436.30233599998,0
+MH,Maharashtra,Gondia,Amgaon,20905.2,85635.45312600001,0
+MH,Maharashtra,Gondia,Arjuni Morgaon,23567.5,96541.143304,0
+MH,Maharashtra,Gondia,Deori,24693.9,101155.33645999998,0
+MH,Maharashtra,Gondia,Gondiya,39481.9,161732.801514,0
+MH,Maharashtra,Gondia,Goregaon,22072.5,90417.417132,0
+MH,Maharashtra,Gondia,Sadak-Arjuni,20614.5,84444.52290599998,0
+MH,Maharashtra,Gondia,Salekasa,17693.3,72478.315188,0
+MH,Maharashtra,Gondia,Tirora,29830.9,122198.41757,0
+MH,Maharashtra,Chandrapur,Ballarpur,8200.6,18710.89644,0
+MH,Maharashtra,Chandrapur,Bhadravati,38851.1,88644.67720800001,0
+MH,Maharashtra,Chandrapur,Brahmapuri,30183.5,68868.32344800001,0
+MH,Maharashtra,Chandrapur,Chandrapur,19422.0,44314.261656,0
+MH,Maharashtra,Chandrapur,Chimur,61064.2,139327.42889800004,0
+MH,Maharashtra,Chandrapur,Gondpipri,30821.2,70323.38769799999,0
+MH,Maharashtra,Chandrapur,Jiwati,12486.3,28489.477882000003,0
+MH,Maharashtra,Chandrapur,Korpana,35389.2,80745.79591399999,0
+MH,Maharashtra,Chandrapur,Mul,22671.3,51727.98711,0
+MH,Maharashtra,Chandrapur,Nagbhir,26702.6,60926.010732,0
+MH,Maharashtra,Chandrapur,Pombhurna,17245.7,39348.716327999995,0
+MH,Maharashtra,Chandrapur,Rajura,40479.0,92359.08696799999,0
+MH,Maharashtra,Chandrapur,Sawali,26727.1,60981.950902,0
+MH,Maharashtra,Chandrapur,Sindewahi,21143.5,48242.23735,0
+MH,Maharashtra,Chandrapur,Warora,66448.4,151612.128666,0
+MH,Maharashtra,Gadchiroli,Aheri,14286.4,41256.007161999994,0
+MH,Maharashtra,Gadchiroli,Armori,19310.7,55765.08343199999,0
+MH,Maharashtra,Gadchiroli,Bhamragad,8592.0,24811.7336,0
+MH,Maharashtra,Gadchiroli,Chamorshi,38093.1,110004.41020399997,0
+MH,Maharashtra,Gadchiroli,Desaiganj (Vadasa),9703.6,28021.928464000004,0
+MH,Maharashtra,Gadchiroli,Dhanora,20810.0,60094.494944,0
+MH,Maharashtra,Gadchiroli,Etapalli,15828.2,45708.30257,0
+MH,Maharashtra,Gadchiroli,Gadchiroli,19181.8,55392.728298,0
+MH,Maharashtra,Gadchiroli,Korchi,12273.4,35442.73304000001,0
+MH,Maharashtra,Gadchiroli,Kurkheda,16798.4,48510.06028799999,0
+MH,Maharashtra,Gadchiroli,Mulchera,6710.8,19379.12375,0
+MH,Maharashtra,Gadchiroli,Sironcha,17551.9,50685.844847999986,0
+TN,Tamil Nadu,Ariyalur,Ariyalur,33995.88,75621.40999999999,1
+TN,Tamil Nadu,Ariyalur,Sendurai,19951.6,44380.89999999999,0
+TN,Tamil Nadu,Ariyalur,Udayarpalayam,48627.91,108169.35,0
+TN,Tamil Nadu,Chengalpattu,Chengalpattu,11249.01,28637.41,0
+TN,Tamil Nadu,Chengalpattu,Cheyyur,24192.57,61588.74000000001,0
+TN,Tamil Nadu,Chengalpattu,Maduranthakam,24422.34,62173.71,0
+TN,Tamil Nadu,Chengalpattu,Sholinganallur,258.09,657.0200000000001,0
+TN,Tamil Nadu,Chengalpattu,Tambaram,382.29,973.2,0
+TN,Tamil Nadu,Chengalpattu,Tirukalukundram,12408.87,31590.16,0
+TN,Tamil Nadu,Chennai,(district total; no Census villages),,70.83,0
+TN,Tamil Nadu,Coimbatore,Coimbatore North,19554.79,7619.400000000001,0
+TN,Tamil Nadu,Coimbatore,Coimbatore South,10784.94,4202.26,0
+TN,Tamil Nadu,Coimbatore,Mettupalayam,13104.11,5105.910000000001,0
+TN,Tamil Nadu,Coimbatore,Pollachi,65194.74,25402.60000000001,0
+TN,Tamil Nadu,Coimbatore,Sulur,17680.75,6889.17,0
+TN,Tamil Nadu,Cuddalore,Chidambaram,33598.6,60339.99999999999,1
+TN,Tamil Nadu,Cuddalore,Cuddalore,17694.32,31777.38,0
+TN,Tamil Nadu,Cuddalore,Kattumannarkoil,26340.18,47304.54,0
+TN,Tamil Nadu,Cuddalore,Kurinjipadi,16267.26,29214.51,0
+TN,Tamil Nadu,Cuddalore,Panruti,31343.56,56290.15,0
+TN,Tamil Nadu,Cuddalore,Tittakudi,34302.71,61604.51999999999,0
+TN,Tamil Nadu,Cuddalore,Virudhachalam,43770.57,78607.9,0
+TN,Tamil Nadu,Dharmapuri,Dharmapuri,30510.4,34299.7,0
+TN,Tamil Nadu,Dharmapuri,Harur,32271.87,36279.93,1
+TN,Tamil Nadu,Dharmapuri,Palakkodu,34806.9,39129.84,0
+TN,Tamil Nadu,Dharmapuri,Pappireddipatti,24888.56,27979.66,0
+TN,Tamil Nadu,Dharmapuri,Pennagaram,21435.29,24097.51,0
+TN,Tamil Nadu,Dindigul,Attur,14081.69,30995.89,0
+TN,Tamil Nadu,Dindigul,Dindigul,36936.57,81302.84999999999,0
+TN,Tamil Nadu,Dindigul,Kodaikanal,15472.78,34057.88,0
+TN,Tamil Nadu,Dindigul,Natham,19490.15,42900.7,0
+TN,Tamil Nadu,Dindigul,Nilakkottai,16319.2,35920.99999999999,0
+TN,Tamil Nadu,Dindigul,Oddanchatram,39232.98,86357.58,0
+TN,Tamil Nadu,Dindigul,Palani,32833.79,72272.01,0
+TN,Tamil Nadu,Dindigul,Vedasandur,25893.03,56994.38,0
+TN,Tamil Nadu,Erode,Bhavani,38661.24,72955.82,0
+TN,Tamil Nadu,Erode,Erode,23051.49,43499.37,0
+TN,Tamil Nadu,Erode,Gobichettipalayam,34214.23,64564.04,0
+TN,Tamil Nadu,Erode,Perundurai,23362.0,44085.32000000001,0
+TN,Tamil Nadu,Erode,Sathyamangalam,36544.95,68962.23999999999,0
+TN,Tamil Nadu,Kallakurichi,Kallakkurichi,45367.96,119640.5,0
+TN,Tamil Nadu,Kallakurichi,Sankarapuram,48127.97,126918.99,0
+TN,Tamil Nadu,Kallakurichi,Tirukkoyilur,35976.77,94874.87,0
+TN,Tamil Nadu,Kallakurichi,Ulundurpettai,37675.32,99354.15000000001,0
+TN,Tamil Nadu,Kancheepuram,Kancheepuram,17619.22,65957.72,0
+TN,Tamil Nadu,Kancheepuram,Sriperumbudur,10161.62,38040.12,0
+TN,Tamil Nadu,Kancheepuram,Uthiramerur,12598.49,47162.56,0
+TN,Tamil Nadu,Kanniyakumari,Agastheeswaram,10431.61,13.25,0
+TN,Tamil Nadu,Kanniyakumari,Kalkulam,14053.39,17.84,0
+TN,Tamil Nadu,Kanniyakumari,Thovala,6431.7,8.18,0
+TN,Tamil Nadu,Kanniyakumari,Vilavancode,6015.3,7.649999999999999,0
+TN,Tamil Nadu,Karur,Aravakurichi,23508.73,8472.07,0
+TN,Tamil Nadu,Karur,Kadavur,13597.72,4900.33,0
+TN,Tamil Nadu,Karur,Karur,15985.1,5760.7,0
+TN,Tamil Nadu,Karur,Krishnarayapuram,13730.12,4948.059999999999,0
+TN,Tamil Nadu,Karur,Kulithalai,15775.85,5685.3,0
+TN,Tamil Nadu,Krishnagiri,Denkanikottai,54294.38,36996.9,0
+TN,Tamil Nadu,Krishnagiri,Hosur,35350.37,24088.21,0
+TN,Tamil Nadu,Krishnagiri,Krishnagiri,42934.93,29256.44,0
+TN,Tamil Nadu,Krishnagiri,Pochampalli,22314.26,15205.22,0
+TN,Tamil Nadu,Krishnagiri,Uthangarai,23236.09,15833.39,0
+TN,Tamil Nadu,Madurai,Madurai North,11529.8,23523.48,0
+TN,Tamil Nadu,Madurai,Madurai South,4275.02,8722.04,0
+TN,Tamil Nadu,Madurai,Melur,23766.27,48488.71999999999,0
+TN,Tamil Nadu,Madurai,Peraiyur,26652.39,54377.10000000001,0
+TN,Tamil Nadu,Madurai,Thirumangalam,17567.31,35841.41,0
+TN,Tamil Nadu,Madurai,Usilampatti,18390.24,37520.37,0
+TN,Tamil Nadu,Madurai,Vadipatti,16068.79,32784.07000000001,0
+TN,Tamil Nadu,Mayiladuthurai,Kuthalam,11728.12,3687.44,0
+TN,Tamil Nadu,Mayiladuthurai,Mayiladuthurai,16067.93,5051.919999999998,1
+TN,Tamil Nadu,Mayiladuthurai,Sirkali,26726.98,8403.190000000002,0
+TN,Tamil Nadu,Mayiladuthurai,Tharangambadi,17825.17,5604.400000000001,0
+TN,Tamil Nadu,Nagapattinam,Kilvelur,18858.21,3354.23,0
+TN,Tamil Nadu,Nagapattinam,Nagapattinam,19081.9,3394.03,0
+TN,Tamil Nadu,Nagapattinam,Thirukkuvalai,10938.06,1945.51,0
+TN,Tamil Nadu,Nagapattinam,Vedaranyam,25905.81,4607.740000000001,0
+TN,Tamil Nadu,Namakkal,Namakkal,49429.53,64560.33000000001,0
+TN,Tamil Nadu,Namakkal,Paramathi-Velur,28735.4,37531.55,0
+TN,Tamil Nadu,Namakkal,Rasipuram,21472.01,28044.77,0
+TN,Tamil Nadu,Namakkal,Tiruchengode,43679.13,57049.64,1
+TN,Tamil Nadu,Perambalur,Kunnam,48585.59,517106.4999999999,0
+TN,Tamil Nadu,Perambalur,Perambalur,13176.7,140242.35,1
+TN,Tamil Nadu,Perambalur,Veppanthattai,27363.97,291240.41,0
+TN,Tamil Nadu,Pudukkottai,Alangudi,14916.99,5940.47,0
+TN,Tamil Nadu,Pudukkottai,Aranthangi,20241.12,8060.71,1
+TN,Tamil Nadu,Pudukkottai,Avudayarkoil,17042.89,6787.079999999999,0
+TN,Tamil Nadu,Pudukkottai,Gandarvakkottai,14793.75,5891.42,0
+TN,Tamil Nadu,Pudukkottai,Iluppur,16995.69,6768.299999999999,0
+TN,Tamil Nadu,Pudukkottai,Karambakudi,12707.31,5060.51,0
+TN,Tamil Nadu,Pudukkottai,Kulathur,15778.18,6283.399999999999,0
+TN,Tamil Nadu,Pudukkottai,Manamelkudi,11306.11,4502.5,0
+TN,Tamil Nadu,Pudukkottai,Ponnamaravathi,7415.1,2952.98,0
+TN,Tamil Nadu,Pudukkottai,Pudukkottai,9813.02,3907.91,0
+TN,Tamil Nadu,Pudukkottai,Thirumayam,9913.24,3947.81,0
+TN,Tamil Nadu,Ramanathapuram,Kadaladi,28032.05,4846.050000000001,0
+TN,Tamil Nadu,Ramanathapuram,Kamuthi,26506.71,4582.349999999999,0
+TN,Tamil Nadu,Ramanathapuram,Mudukulathur,28196.36,4874.460000000001,0
+TN,Tamil Nadu,Ramanathapuram,Paramakudi,28940.69,5003.119999999999,0
+TN,Tamil Nadu,Ramanathapuram,Ramanathapuram,30308.21,5239.530000000002,0
+TN,Tamil Nadu,Ramanathapuram,Rameswaram,1808.03,312.53,0
+TN,Tamil Nadu,Ramanathapuram,Tiruvadanai,42646.8,7372.570000000001,0
+TN,Tamil Nadu,Ranipet,Arakonam,19667.24,47946.71000000001,0
+TN,Tamil Nadu,Ranipet,Arcot,14698.39,35833.15,0
+TN,Tamil Nadu,Ranipet,Wallajah,9374.28,22853.54,0
+TN,Tamil Nadu,Salem,Attur,39162.68,156479.91,0
+TN,Tamil Nadu,Salem,Edappadi,17133.03,68457.34999999999,0
+TN,Tamil Nadu,Salem,Gangavalli,16908.71,67561.02,0
+TN,Tamil Nadu,Salem,Mettur,25348.62,101283.84,0
+TN,Tamil Nadu,Salem,Omalur,25782.83,103018.8,0
+TN,Tamil Nadu,Salem,Salem,11329.62,45269.00999999999,1
+TN,Tamil Nadu,Salem,Sankari,17586.89,70270.81999999999,0
+TN,Tamil Nadu,Salem,Vazhapadi,15774.13,63027.68000000001,0
+TN,Tamil Nadu,Salem,Yercaud,8354.63,33382.03,0
+TN,Tamil Nadu,Sivaganga,Devakottai,20446.39,2820.92,0
+TN,Tamil Nadu,Sivaganga,Ilayangudi,17883.78,2467.37,0
+TN,Tamil Nadu,Sivaganga,Karaikkudi,12082.25,1666.94,0
+TN,Tamil Nadu,Sivaganga,Manamadurai,18677.37,2576.87,0
+TN,Tamil Nadu,Sivaganga,Sivaganga,25694.31,3544.97,0
+TN,Tamil Nadu,Sivaganga,Tirupathur,16717.01,2306.4,0
+TN,Tamil Nadu,Tenkasi,Alangulam,7181.67,18257.86,0
+TN,Tamil Nadu,Tenkasi,Sankarankoil,33355.96,84800.41,0
+TN,Tamil Nadu,Tenkasi,Shenkottai,4635.97,11785.95,0
+TN,Tamil Nadu,Tenkasi,Sivagiri,9472.88,24082.77,0
+TN,Tamil Nadu,Tenkasi,Tenkasi,10765.46,27368.86,0
+TN,Tamil Nadu,Tenkasi,Veerakeralamputhur,5645.69,14352.95,0
+TN,Tamil Nadu,Thanjavur,Kumbakonam,14037.35,8722.470000000001,0
+TN,Tamil Nadu,Thanjavur,Orathanadu,37079.09,23040.08,0
+TN,Tamil Nadu,Thanjavur,Papanasam,22354.1,13890.32,0
+TN,Tamil Nadu,Thanjavur,Pattukkottai,39276.6,24405.55,0
+TN,Tamil Nadu,Thanjavur,Peravurani,14209.99,8829.76,0
+TN,Tamil Nadu,Thanjavur,Thanjavur,25447.75,15812.63,1
+TN,Tamil Nadu,Thanjavur,Thiruvaiyaru,15353.12,9540.07,0
+TN,Tamil Nadu,Thanjavur,Thiruvidaimarudur,15376.19,9554.41,0
+TN,Tamil Nadu,The Nilgiris,Coonoor,4543.36,4.699999999999999,0
+TN,Tamil Nadu,The Nilgiris,Gudalur,1081.65,1.12,0
+TN,Tamil Nadu,The Nilgiris,Kotagiri,10586.34,10.92,0
+TN,Tamil Nadu,The Nilgiris,Kundah,6179.96,6.390000000000001,0
+TN,Tamil Nadu,The Nilgiris,Panthalur,10259.34,10.58,0
+TN,Tamil Nadu,The Nilgiris,Udhagamandalam,9485.05,9.79,0
+TN,Tamil Nadu,Theni,Andipatti,29857.11,32934.81,0
+TN,Tamil Nadu,Theni,Bodinayakanur,16322.44,18005.01,0
+TN,Tamil Nadu,Theni,Periyakulam,13421.26,14804.73,0
+TN,Tamil Nadu,Theni,Theni,7633.75,8420.63,0
+TN,Tamil Nadu,Theni,Uthamapalayam,23172.65,25561.31,0
+TN,Tamil Nadu,Thiruvallur,Ambattur,1452.94,2118.86,0
+TN,Tamil Nadu,Thiruvallur,Gummidipoondi,18524.97,27015.42,0
+TN,Tamil Nadu,Thiruvallur,Mathavaram,273.77,399.26,0
+TN,Tamil Nadu,Thiruvallur,Pallipattu,11328.18,16520.15,0
+TN,Tamil Nadu,Thiruvallur,Ponneri,21907.29,31947.83,0
+TN,Tamil Nadu,Thiruvallur,Poonamallee,2146.14,3129.78,0
+TN,Tamil Nadu,Thiruvallur,Thiruvallur,19612.97,28602.04,0
+TN,Tamil Nadu,Thiruvallur,Tiruttani,13192.54,19238.99,1
+TN,Tamil Nadu,Thiruvallur,Uthukkottai,13967.13,20368.58,0
+TN,Tamil Nadu,Thiruvarur,Kodavasal,22211.34,12118.78,0
+TN,Tamil Nadu,Thiruvarur,Mannargudi,40360.15,22021.04,0
+TN,Tamil Nadu,Thiruvarur,Nannilam,17183.03,9375.28,0
+TN,Tamil Nadu,Thiruvarur,Needamangalam,16422.33,8960.24,0
+TN,Tamil Nadu,Thiruvarur,Thiruthuraipoondi,30392.22,16582.38,0
+TN,Tamil Nadu,Thiruvarur,Thiruvarur,9593.89,5234.53,0
+TN,Tamil Nadu,Thiruvarur,Valangaiman,14701.19,8021.139999999999,0
+TN,Tamil Nadu,Thoothukkudi,Ettayapuram,20712.04,42451.45,0
+TN,Tamil Nadu,Thoothukkudi,Kovilpatti,27329.82,56015.27,0
+TN,Tamil Nadu,Thoothukkudi,Ottapidaram,32123.45,65840.29999999999,0
+TN,Tamil Nadu,Thoothukkudi,Sathankulam,8660.54,17750.67,0
+TN,Tamil Nadu,Thoothukkudi,Srivaikuntam,16533.8,33887.73,0
+TN,Tamil Nadu,Thoothukkudi,Thoothukkudi,4418.18,9055.5,0
+TN,Tamil Nadu,Thoothukkudi,Tiruchendur,10859.26,22257.17,0
+TN,Tamil Nadu,Thoothukkudi,Vilathikulam,48765.2,99949.27,0
+TN,Tamil Nadu,Tiruchirappalli,Lalgudi,28726.51,58423.56,1
+TN,Tamil Nadu,Tiruchirappalli,Manachanallur,12697.52,25824.05000000001,0
+TN,Tamil Nadu,Tiruchirappalli,Manapparai,32227.17,65543.09999999999,0
+TN,Tamil Nadu,Tiruchirappalli,Musiri,22878.4,46529.77,0
+TN,Tamil Nadu,Tiruchirappalli,Srirangam,10469.7,21293.11,0
+TN,Tamil Nadu,Tiruchirappalli,Thiruverumbur,5485.8,11156.94,0
+TN,Tamil Nadu,Tiruchirappalli,Thottiyam,13548.36,27554.46,0
+TN,Tamil Nadu,Tiruchirappalli,Thuraiyur,26303.36,53495.38999999999,0
+TN,Tamil Nadu,Tiruchirappalli,Tiruchirappalli,275.33,559.96,0
+TN,Tamil Nadu,Tirunelveli,Ambasamudram,12685.91,16622.35,0
+TN,Tamil Nadu,Tirunelveli,Nanguneri,12748.46,16704.26,0
+TN,Tamil Nadu,Tirunelveli,Palayamkottai,4930.92,6460.99,0
+TN,Tamil Nadu,Tirunelveli,Radhapuram,8376.53,10975.75,0
+TN,Tamil Nadu,Tirunelveli,Tirunelveli,10358.81,13573.13,0
+TN,Tamil Nadu,Tirupathur,Ambur,11904.82,10861.86,1
+TN,Tamil Nadu,Tirupathur,Tirupathur,35355.63,32258.15,0
+TN,Tamil Nadu,Tirupathur,VANIYAMBADI,19031.43,17364.11,0
+TN,Tamil Nadu,Tiruppur,Avanashi,29816.58,55875.60999999999,0
+TN,Tamil Nadu,Tiruppur,Dharapuram,34621.19,64879.34,0
+TN,Tamil Nadu,Tiruppur,Kangeyam,22343.0,41870.27999999999,0
+TN,Tamil Nadu,Tiruppur,Madathukulam,30532.74,57217.67,0
+TN,Tamil Nadu,Tiruppur,Palladam,16489.92,30901.72,0
+TN,Tamil Nadu,Tiruppur,Tiruppur,5528.94,10361.1,0
+TN,Tamil Nadu,Tiruppur,Udumalaipettai,23591.12,44209.19,0
+TN,Tamil Nadu,Tiruvannamalai,Arani,12637.51,29923.24,0
+TN,Tamil Nadu,Tiruvannamalai,Chengam,22634.07,53593.24000000001,0
+TN,Tamil Nadu,Tiruvannamalai,Cheyyar,23490.87,55621.94,1
+TN,Tamil Nadu,Tiruvannamalai,Polur,39209.11,92839.79,0
+TN,Tamil Nadu,Tiruvannamalai,Thandrampet,19172.64,45397.2,0
+TN,Tamil Nadu,Tiruvannamalai,Tiruvannamalai,41329.61,97860.79999999999,0
+TN,Tamil Nadu,Tiruvannamalai,Vandavasi,35380.36,83774.03,0
+TN,Tamil Nadu,Vellore,Gudiyatham,17609.83,18214.75,0
+TN,Tamil Nadu,Vellore,Katpadi,17765.98,18376.23,0
+TN,Tamil Nadu,Vellore,Vellore,16923.43,17504.76,1
+TN,Tamil Nadu,Viluppuram,Gingee,52593.22,51723.79,1
+TN,Tamil Nadu,Viluppuram,Tindivanam,45291.43,44542.71000000001,0
+TN,Tamil Nadu,Viluppuram,Vanur,23805.51,23411.96,0
+TN,Tamil Nadu,Viluppuram,Viluppuram,49447.29,48629.85000000001,0
+TN,Tamil Nadu,Virudhunagar,Aruppukkottai,29001.9,103380.51,0
+TN,Tamil Nadu,Virudhunagar,Kariapatti,11086.16,39517.84,0
+TN,Tamil Nadu,Virudhunagar,Rajapalayam,12942.33,46134.36,0
+TN,Tamil Nadu,Virudhunagar,Sattur,11210.31,39960.41,0
+TN,Tamil Nadu,Virudhunagar,Sivakasi,8504.38,30314.81,0
+TN,Tamil Nadu,Virudhunagar,Srivilliputhur,18234.12,64997.53999999999,0
+TN,Tamil Nadu,Virudhunagar,Tiruchuli,16449.62,58636.48,0
+TN,Tamil Nadu,Virudhunagar,Virudhunagar,7825.91,27896.35000000001,0
+UP,Uttar Pradesh,Agra,Agra,29605.86,27578.04,0
+UP,Uttar Pradesh,Agra,Bah,69347.47,64597.59,0
+UP,Uttar Pradesh,Agra,Etmadpur,36801.74,34281.05,0
+UP,Uttar Pradesh,Agra,Fatehabad,104941.98,97754.10999999999,0
+UP,Uttar Pradesh,Agra,Kheragarh,60011.99,55901.54,0
+UP,Uttar Pradesh,Agra,Kiraoli,101074.52,94151.54000000001,0
+UP,Uttar Pradesh,Aligarh,Atrauli,74220.61,207777.16,0
+UP,Uttar Pradesh,Aligarh,Gabhana,42243.12,118257.63,0
+UP,Uttar Pradesh,Aligarh,Iglas,71457.26,200041.25,0
+UP,Uttar Pradesh,Aligarh,Khair,57663.78,161427.07,0
+UP,Uttar Pradesh,Aligarh,Koil,116111.75,325049.5000000001,0
+UP,Uttar Pradesh,Ambedkar Nagar,Akbarpur,39056.72,176299.19,0
+UP,Uttar Pradesh,Ambedkar Nagar,Allapur,34525.03,155843.46,0
+UP,Uttar Pradesh,Ambedkar Nagar,Bhiti,23994.51,108309.45,0
+UP,Uttar Pradesh,Ambedkar Nagar,Jalalpur,39389.44,177801.05,0
+UP,Uttar Pradesh,Ambedkar Nagar,Tanda,35996.5,162485.59,0
+UP,Uttar Pradesh,Amethi,Amethi,40311.26,111775.69,0
+UP,Uttar Pradesh,Amethi,Gauriganj,38970.01,108056.63,0
+UP,Uttar Pradesh,Amethi,Musafirkhana,50456.06,139905.3,0
+UP,Uttar Pradesh,Amethi,Tiloi,40803.28,113139.93,0
+UP,Uttar Pradesh,Amroha,Amroha,101288.48,157318.63,1
+UP,Uttar Pradesh,Amroha,Dhanaura,50233.3,78021.02,1
+UP,Uttar Pradesh,Amroha,Hasanpur,89242.12,138608.51,1
+UP,Uttar Pradesh,Auraiya,Auraiya,64594.66,210690.96,0
+UP,Uttar Pradesh,Auraiya,Bidhuna,83361.35,271902.97,0
+UP,Uttar Pradesh,Ayodhya,Bikapur,37765.95,125297.66,1
+UP,Uttar Pradesh,Ayodhya,Faizabad,29578.87,98135.04999999999,0
+UP,Uttar Pradesh,Ayodhya,Milkipur,40641.94,134839.45,0
+UP,Uttar Pradesh,Ayodhya,Rudauli,39449.71,130883.95,0
+UP,Uttar Pradesh,Ayodhya,Sohawal,24011.92,79665.37999999999,0
+UP,Uttar Pradesh,Azamgarh,Azamgarh,45086.4,108880.05,0
+UP,Uttar Pradesh,Azamgarh,Burhanpur,39469.77,95316.37000000001,0
+UP,Uttar Pradesh,Azamgarh,Lalganj,58493.55,141257.27,0
+UP,Uttar Pradesh,Azamgarh,Mehnagar,30381.39,73368.62999999999,0
+UP,Uttar Pradesh,Azamgarh,Nizamabad,47137.29,113832.77,0
+UP,Uttar Pradesh,Azamgarh,Phulpur,50951.48,123043.77,0
+UP,Uttar Pradesh,Azamgarh,Sagri,66884.77,161521.48,0
+UP,Uttar Pradesh,Baghpat,Baghpat,35436.11,64429.99000000001,0
+UP,Uttar Pradesh,Baghpat,Baraut,92520.91,168221.64,1
+UP,Uttar Pradesh,Baghpat,Khekada,13873.24,25224.35,0
+UP,Uttar Pradesh,Bahraich,Bahraich,65479.05,218393.26,0
+UP,Uttar Pradesh,Bahraich,Kaiserganj,80900.48,269828.55,0
+UP,Uttar Pradesh,Bahraich,Mahasi,66556.92,221988.29,0
+UP,Uttar Pradesh,Bahraich,Nanpara,130468.6,435153.87,1
+UP,Uttar Pradesh,Ballia,Bairia,30864.72,70243.63,0
+UP,Uttar Pradesh,Ballia,Ballia,53380.48,121486.28,0
+UP,Uttar Pradesh,Ballia,Bansdih,32725.97,74479.59000000001,0
+UP,Uttar Pradesh,Ballia,Belthara Road,23471.35,53417.40000000001,0
+UP,Uttar Pradesh,Ballia,Rasra,38969.09,88688.0,1
+UP,Uttar Pradesh,Ballia,Sikanderpur,28720.87,65364.55000000001,0
+UP,Uttar Pradesh,Balrampur,Balrampur,70690.92,216940.88,1
+UP,Uttar Pradesh,Balrampur,Tulsipur,94423.16,289771.9000000001,1
+UP,Uttar Pradesh,Balrampur,Utraula,59299.79,181983.03,1
+UP,Uttar Pradesh,Banda,Atarra,57916.87,118343.02,0
+UP,Uttar Pradesh,Banda,Baberu,104808.63,214158.15,0
+UP,Uttar Pradesh,Banda,Banda,123115.79,251565.62,0
+UP,Uttar Pradesh,Banda,Naraini,57845.22,118196.6,0
+UP,Uttar Pradesh,Bara Banki,Fatehpur,52859.37,205615.91,0
+UP,Uttar Pradesh,Bara Banki,Haidergarh,52512.82,204267.86,1
+UP,Uttar Pradesh,Bara Banki,Nawabganj,57702.64,224455.63,0
+UP,Uttar Pradesh,Bara Banki,Ramnagar,32511.27,126464.49,0
+UP,Uttar Pradesh,Bara Banki,Ramsanehighat,38210.7,148634.52,0
+UP,Uttar Pradesh,Bara Banki,Sirauli Gauspur,28217.08,109760.69,0
+UP,Uttar Pradesh,Bareilly,Aonla,72264.94,205554.02,0
+UP,Uttar Pradesh,Bareilly,Baheri,93818.96,266863.34,1
+UP,Uttar Pradesh,Bareilly,Bareilly,44926.51,127791.22,0
+UP,Uttar Pradesh,Bareilly,Faridpur,51682.41,147008.03,0
+UP,Uttar Pradesh,Bareilly,Meerganj,40461.23,115089.93,0
+UP,Uttar Pradesh,Bareilly,Nawabganj,48223.07,137168.12,0
+UP,Uttar Pradesh,Basti,Basti,68307.98,208976.35,1
+UP,Uttar Pradesh,Basti,Bhanpur,39037.45,119428.27,0
+UP,Uttar Pradesh,Basti,Harraiya,107329.76,328356.72,0
+UP,Uttar Pradesh,Basti,Rudhauli,20262.45,61989.44,1
+UP,Uttar Pradesh,Bhadohi,Aurai,17290.54,73625.89,1
+UP,Uttar Pradesh,Bhadohi,Bhadohi,24918.02,106104.92,0
+UP,Uttar Pradesh,Bhadohi,Gyanpur,28392.42,120899.47,0
+UP,Uttar Pradesh,Bijnor,Bijnor,79356.19,95292.72,1
+UP,Uttar Pradesh,Bijnor,Chandpur,84370.3,101313.8,1
+UP,Uttar Pradesh,Bijnor,Dhampur,200687.17,240989.78,1
+UP,Uttar Pradesh,Bijnor,Nagina,76968.42,92425.44,0
+UP,Uttar Pradesh,Bijnor,Najibabad,114743.57,137786.72,2
+UP,Uttar Pradesh,Budaun,Bilsi,51923.21,111678.06,0
+UP,Uttar Pradesh,Budaun,Bisauli,59380.94,127718.44,0
+UP,Uttar Pradesh,Budaun,Budaun,98689.85,212265.22,0
+UP,Uttar Pradesh,Budaun,Dataganj,75184.11,161708.37,0
+UP,Uttar Pradesh,Budaun,Gunnaur,149466.89,321478.14,0
+UP,Uttar Pradesh,Budaun,Sahaswan,49833.9,107184.34,0
+UP,Uttar Pradesh,Bulandshahr,Anupshahr,30229.04,96273.43000000001,0
+UP,Uttar Pradesh,Bulandshahr,Bulandshahr,52520.02,167265.79,1
+UP,Uttar Pradesh,Bulandshahr,Debai,46896.5,149355.99,0
+UP,Uttar Pradesh,Bulandshahr,Khurja,47122.76,150076.54,1
+UP,Uttar Pradesh,Bulandshahr,Shikarpur,57972.03,184629.33,0
+UP,Uttar Pradesh,Bulandshahr,Siana,73121.89,232878.6,0
+UP,Uttar Pradesh,Bulandshahr,Sikandrabad,29590.37,94239.43000000001,0
+UP,Uttar Pradesh,Chandauli,Chakia,31932.41,141544.38,0
+UP,Uttar Pradesh,Chandauli,Chandauli,55233.54,244829.57,0
+UP,Uttar Pradesh,Chandauli,Sakaldiha,61381.15,272079.58,0
+UP,Uttar Pradesh,Chitrakoot,Karwi,124845.39,151906.52,0
+UP,Uttar Pradesh,Chitrakoot,Mau,47726.0,58070.96,0
+UP,Uttar Pradesh,Deoria,Barhaj,31282.27,103829.12,0
+UP,Uttar Pradesh,Deoria,Bhatpar Rani,28942.1,96061.85,0
+UP,Uttar Pradesh,Deoria,Deoria,71938.67,238772.02,1
+UP,Uttar Pradesh,Deoria,Rudrapur,34624.06,114920.89,0
+UP,Uttar Pradesh,Deoria,Salempur,36242.75,120293.48,0
+UP,Uttar Pradesh,Etah,Aliganj,53871.83,174996.0,0
+UP,Uttar Pradesh,Etah,Etah,94868.3,308167.9300000001,0
+UP,Uttar Pradesh,Etah,Jalesar,42161.33,136955.89,0
+UP,Uttar Pradesh,Etawah,Bharthana,55070.71,194924.4,0
+UP,Uttar Pradesh,Etawah,Chakarnagar,21616.17,76511.08,0
+UP,Uttar Pradesh,Etawah,Etawah,36449.21,129013.06,0
+UP,Uttar Pradesh,Etawah,Jaswantnagar,22165.03,78453.76000000001,0
+UP,Uttar Pradesh,Etawah,Saifai,13727.57,48589.14999999999,0
+UP,Uttar Pradesh,Farrukhabad,Amritpur,25635.69,125607.46,0
+UP,Uttar Pradesh,Farrukhabad,Farrukhabad,65562.46,321237.05,0
+UP,Uttar Pradesh,Farrukhabad,Kaimganj,71309.95,349398.04,1
+UP,Uttar Pradesh,Fatehpur,Bindki,91856.29,280006.9400000001,0
+UP,Uttar Pradesh,Fatehpur,Fatehpur,108524.87,330817.98,0
+UP,Uttar Pradesh,Fatehpur,Khaga,78083.15,238022.06,0
+UP,Uttar Pradesh,Firozabad,Firozabad,31194.85,67739.3,0
+UP,Uttar Pradesh,Firozabad,Jasrana,64523.26,140111.61,0
+UP,Uttar Pradesh,Firozabad,Shikohabad,56205.39,122049.44,0
+UP,Uttar Pradesh,Firozabad,Tundla,31025.82,67372.25,0
+UP,Uttar Pradesh,Gautam Buddha Nagar,Dadri,24555.53,56287.31000000001,0
+UP,Uttar Pradesh,Gautam Buddha Nagar,Gautam Buddha Nagar,20694.59,47437.08,0
+UP,Uttar Pradesh,Gautam Buddha Nagar,Jewar,27872.28,63890.07999999999,0
+UP,Uttar Pradesh,Ghaziabad,Ghaziabad,15882.95,30620.68,0
+UP,Uttar Pradesh,Ghaziabad,Modinagar,33038.4,63694.60000000001,1
+UP,Uttar Pradesh,Ghazipur,Ghazipur,50697.58,171403.91,0
+UP,Uttar Pradesh,Ghazipur,Jakhania,41403.51,139981.51,0
+UP,Uttar Pradesh,Ghazipur,Mohammadabad,73281.57,247758.33,0
+UP,Uttar Pradesh,Ghazipur,Saidpur,48458.32,163833.17,0
+UP,Uttar Pradesh,Ghazipur,Zamania,60260.53,203735.39,0
+UP,Uttar Pradesh,Gonda,Colonelganj,83365.13,228565.62,0
+UP,Uttar Pradesh,Gonda,Gonda,88548.92,242778.23,0
+UP,Uttar Pradesh,Gonda,Mankapur,53296.92,146126.37,0
+UP,Uttar Pradesh,Gonda,Tarabganj,79580.25,218188.43,0
+UP,Uttar Pradesh,Gorakhpur,Bansgaon,33526.07,97055.98000000003,0
+UP,Uttar Pradesh,Gorakhpur,Campierganj,25092.82,72642.24,0
+UP,Uttar Pradesh,Gorakhpur,Chauri Chaura,33959.32,98310.23999999998,0
+UP,Uttar Pradesh,Gorakhpur,Gola,55506.37,160687.64,1
+UP,Uttar Pradesh,Gorakhpur,Gorakhpur,53482.99,154830.13,0
+UP,Uttar Pradesh,Gorakhpur,Khajni,49589.59,143558.94,0
+UP,Uttar Pradesh,Gorakhpur,Sahjanwa,25849.29,74832.17,0
+UP,Uttar Pradesh,Hamirpur,Hamirpur,82479.93,91436.9,0
+UP,Uttar Pradesh,Hamirpur,Maudaha,92137.2,102142.95,0
+UP,Uttar Pradesh,Hamirpur,Rath,50189.98,55640.39,0
+UP,Uttar Pradesh,Hamirpur,Sarila,57591.39,63845.57000000001,0
+UP,Uttar Pradesh,Hapur,Garhmukteshwar,33593.45,64172.06,0
+UP,Uttar Pradesh,Hapur,Hapur,51532.3,98439.83,1
+UP,Uttar Pradesh,Hardoi,Bilgram,70061.9,190346.85,0
+UP,Uttar Pradesh,Hardoi,Hardoi,112373.26,305299.9299999999,1
+UP,Uttar Pradesh,Hardoi,Sandila,100560.06,273205.41,0
+UP,Uttar Pradesh,Hardoi,Sawayajpur,73764.0,200404.86,0
+UP,Uttar Pradesh,Hardoi,Shahabad,88178.65,239567.12,0
+UP,Uttar Pradesh,Hathras,Hathras,70995.36,147393.86,0
+UP,Uttar Pradesh,Hathras,Sadabad,45952.64,95402.49999999999,0
+UP,Uttar Pradesh,Hathras,Sasni,30247.6,62797.18,0
+UP,Uttar Pradesh,Hathras,Sikandra Rao,45507.23,94477.78000000001,0
+UP,Uttar Pradesh,Jalaun,Jalaun,56840.43,75974.65,0
+UP,Uttar Pradesh,Jalaun,Kalpi,88916.47,118848.44,0
+UP,Uttar Pradesh,Jalaun,Konch,71879.77,96076.69,0
+UP,Uttar Pradesh,Jalaun,Madhogarh,59516.04,79550.95000000001,0
+UP,Uttar Pradesh,Jalaun,Orai,64936.77,86796.44999999998,0
+UP,Uttar Pradesh,Jaunpur,Badlapur,31589.93,101759.76,0
+UP,Uttar Pradesh,Jaunpur,Jaunpur,53239.92,171500.26,0
+UP,Uttar Pradesh,Jaunpur,Kerakat,45433.4,146353.35,0
+UP,Uttar Pradesh,Jaunpur,Machhlishahr,57884.97,186463.26,0
+UP,Uttar Pradesh,Jaunpur,Mariahu,54427.34,175325.26,0
+UP,Uttar Pradesh,Jaunpur,Shahganj,51481.15,165834.78,0
+UP,Uttar Pradesh,Jhansi,Garautha,75424.0,149498.23,0
+UP,Uttar Pradesh,Jhansi,Jhansi,53041.57,105133.96,0
+UP,Uttar Pradesh,Jhansi,Mauranipur,69696.02,138144.81,0
+UP,Uttar Pradesh,Jhansi,Moth,75080.41,148817.23,0
+UP,Uttar Pradesh,Jhansi,Tahrauli,60494.39,119906.24,0
+UP,Uttar Pradesh,Kannauj,Chhibramau,61597.28,233666.17,0
+UP,Uttar Pradesh,Kannauj,Kannauj,39366.23,149333.82,0
+UP,Uttar Pradesh,Kannauj,Tirwa,47742.01,181106.95,0
+UP,Uttar Pradesh,Kanpur Dehat,Akbarpur,62968.58,152360.55,0
+UP,Uttar Pradesh,Kanpur Dehat,Bhognipur,47939.32,115995.31,0
+UP,Uttar Pradesh,Kanpur Dehat,Derapur,36303.88,87841.86,0
+UP,Uttar Pradesh,Kanpur Dehat,Rasulabad,48605.58,117607.39,0
+UP,Uttar Pradesh,Kanpur Dehat,Sikandra,42262.3,102259.01,0
+UP,Uttar Pradesh,Kanpur Nagar,Bilhaur,60792.56,138772.8,0
+UP,Uttar Pradesh,Kanpur Nagar,Ghatampur,83163.28,189839.04,1
+UP,Uttar Pradesh,Kanpur Nagar,Kanpur,55327.79,126298.22,0
+UP,Uttar Pradesh,Kasganj,Kasganj,46780.26,156985.13,0
+UP,Uttar Pradesh,Kasganj,Patiyali,56815.54,190661.51,0
+UP,Uttar Pradesh,Kasganj,Sahawar,32386.17,108681.43,0
+UP,Uttar Pradesh,Kaushambi,Chail,39296.86,136937.28,0
+UP,Uttar Pradesh,Kaushambi,Manjhanpur,53993.17,188149.33,0
+UP,Uttar Pradesh,Kaushambi,Sirathu,38956.67,135751.87,0
+UP,Uttar Pradesh,Kheri,Dhaurahara,78984.77,215384.58,0
+UP,Uttar Pradesh,Kheri,Gola Gokaran Nath,81609.01,222540.66,0
+UP,Uttar Pradesh,Kheri,Lakhimpur,114161.49,311308.3700000001,0
+UP,Uttar Pradesh,Kheri,Mohammdi,108937.69,297063.55,0
+UP,Uttar Pradesh,Kheri,Nighasan,59905.95,163358.29,0
+UP,Uttar Pradesh,Kheri,Palia,51465.38,140341.6,0
+UP,Uttar Pradesh,Kushinagar,Hata,63160.18,168837.9,0
+UP,Uttar Pradesh,Kushinagar,Kasya,37032.14,98993.21,0
+UP,Uttar Pradesh,Kushinagar,Padrauna,78895.47,210900.99,1
+UP,Uttar Pradesh,Kushinagar,Tamkuhi Raj,53324.66,142545.9,0
+UP,Uttar Pradesh,Lalitpur,Lalitpur,112579.8,91100.18000000001,0
+UP,Uttar Pradesh,Lalitpur,Mahroni,128221.41,103757.5,0
+UP,Uttar Pradesh,Lalitpur,Talbehat,62549.46,50615.37000000001,0
+UP,Uttar Pradesh,Lucknow,Bakshi Ka Talab,23494.06,38029.59,0
+UP,Uttar Pradesh,Lucknow,Lucknow,35304.97,57147.8,0
+UP,Uttar Pradesh,Lucknow,Malihabad,32308.36,52297.19,0
+UP,Uttar Pradesh,Lucknow,Mohanlalganj,41425.51,67055.02,0
+UP,Uttar Pradesh,Mahoba,Charkhari,56757.06,86039.53,0
+UP,Uttar Pradesh,Mahoba,Kulpahar,86807.87,131594.36,0
+UP,Uttar Pradesh,Mahoba,Mahoba,86131.65,130569.26,0
+UP,Uttar Pradesh,Mahrajganj,Maharajganj,83282.14,300106.0600000001,0
+UP,Uttar Pradesh,Mahrajganj,Nautanwa,51437.17,185353.11,0
+UP,Uttar Pradesh,Mahrajganj,Nichlaul,42342.88,152581.98,0
+UP,Uttar Pradesh,Mahrajganj,Pharenda,37115.24,133744.24,0
+UP,Uttar Pradesh,Mainpuri,Bhogaon,136305.51,278831.1699999999,0
+UP,Uttar Pradesh,Mainpuri,Karhal,44814.7,91674.44,0
+UP,Uttar Pradesh,Mainpuri,Mainpuri,125864.58,257472.81,0
+UP,Uttar Pradesh,Mathura,Chhata,89655.34,155154.06,0
+UP,Uttar Pradesh,Mathura,Mahavan,137785.99,238447.1,0
+UP,Uttar Pradesh,Mathura,Mat,70158.83,121414.16,0
+UP,Uttar Pradesh,Mathura,Mathura,79410.61,137424.92,0
+UP,Uttar Pradesh,Mau,Ghosi,27556.89,89908.67,1
+UP,Uttar Pradesh,Mau,Madhuban,24351.49,79450.54000000001,0
+UP,Uttar Pradesh,Mau,Maunath Bhanjan,39721.53,129597.72,0
+UP,Uttar Pradesh,Mau,Muhammadabad Gohna,38011.55,124018.63,0
+UP,Uttar Pradesh,Meerut,Mawana,84915.24,185506.34,0
+UP,Uttar Pradesh,Meerut,Meerut,61127.06,133538.54,0
+UP,Uttar Pradesh,Meerut,Sardhana,47317.98,103371.14,0
+UP,Uttar Pradesh,Mirzapur,Chunar,64698.58,147590.86,0
+UP,Uttar Pradesh,Mirzapur,Lalganj,84447.9,192643.14,0
+UP,Uttar Pradesh,Mirzapur,Marihan,46067.84,105090.28,0
+UP,Uttar Pradesh,Mirzapur,Mirzapur,69946.61,159562.69,0
+UP,Uttar Pradesh,Moradabad,Bilari,45812.03,152582.97,0
+UP,Uttar Pradesh,Moradabad,Kanth,31996.81,106569.59,0
+UP,Uttar Pradesh,Moradabad,Moradabad,54215.65,180572.34,0
+UP,Uttar Pradesh,Moradabad,Thakurdwara,47062.63,156748.26,1
+UP,Uttar Pradesh,Muzaffarnagar,Budhana,45811.64,87619.84,0
+UP,Uttar Pradesh,Muzaffarnagar,Jansath,56039.32,107181.42,2
+UP,Uttar Pradesh,Muzaffarnagar,Khatauli,36557.39,69920.05,1
+UP,Uttar Pradesh,Muzaffarnagar,Muzaffarnagar,84385.64,161396.91,0
+UP,Uttar Pradesh,Pilibhit,Bisalpur,70461.49,171004.59,1
+UP,Uttar Pradesh,Pilibhit,Pilibhit,125341.49,304194.06,1
+UP,Uttar Pradesh,Pilibhit,Puranpur,139298.28,338066.1200000001,1
+UP,Uttar Pradesh,Pratapgarh,Kunda,70205.24,174801.42,0
+UP,Uttar Pradesh,Pratapgarh,Lalganj,55030.25,137017.73,0
+UP,Uttar Pradesh,Pratapgarh,Patti,54206.83,134967.5,0
+UP,Uttar Pradesh,Pratapgarh,Pratapgarh,37274.25,92807.72,0
+UP,Uttar Pradesh,Pratapgarh,Raniganj,34733.11,86480.64,0
+UP,Uttar Pradesh,Prayagraj,Allahabad,14089.46,38088.49999999999,0
+UP,Uttar Pradesh,Prayagraj,Bara,47262.05,127765.1,0
+UP,Uttar Pradesh,Prayagraj,Handia,62562.88,169128.37,0
+UP,Uttar Pradesh,Prayagraj,Karchhana,42466.83,114802.04,0
+UP,Uttar Pradesh,Prayagraj,Koraon,60138.84,162575.36,0
+UP,Uttar Pradesh,Prayagraj,Meja,52957.85,143162.76,0
+UP,Uttar Pradesh,Prayagraj,Phulpur,49923.98,134961.21,0
+UP,Uttar Pradesh,Prayagraj,Soraon,43539.75,117702.51,0
+UP,Uttar Pradesh,Rae Bareli,Dalmau,26670.38,83061.84,0
+UP,Uttar Pradesh,Rae Bareli,Lalganj,47891.11,149151.43,0
+UP,Uttar Pradesh,Rae Bareli,Maharajganj,38080.22,118596.51,0
+UP,Uttar Pradesh,Rae Bareli,Rae Bareli,79536.78,247708.29,0
+UP,Uttar Pradesh,Rae Bareli,Salon,54747.13,170503.71,0
+UP,Uttar Pradesh,Rae Bareli,Unchahar,31164.88,97059.47,0
+UP,Uttar Pradesh,Rampur,Bilaspur,37505.44,126646.69,1
+UP,Uttar Pradesh,Rampur,Milak,52576.91,177539.42,0
+UP,Uttar Pradesh,Rampur,Rampur,25301.54,85437.11,1
+UP,Uttar Pradesh,Rampur,Shahabad,35825.26,120973.14,0
+UP,Uttar Pradesh,Rampur,Suar,31101.67,105022.72,0
+UP,Uttar Pradesh,Rampur,Tanda,27806.0,93894.06999999999,0
+UP,Uttar Pradesh,Saharanpur,Behat,47257.42,74663.15999999999,0
+UP,Uttar Pradesh,Saharanpur,Deoband,75518.13,119312.93,2
+UP,Uttar Pradesh,Saharanpur,Nakur,101805.14,160844.45,1
+UP,Uttar Pradesh,Saharanpur,Rampur Maniharan,37509.4,59261.99999999999,0
+UP,Uttar Pradesh,Saharanpur,Saharanpur,71776.43,113401.34,1
+UP,Uttar Pradesh,Sambhal,Chandausi,53563.18,289740.05,0
+UP,Uttar Pradesh,Sambhal,Sambhal,72562.93,392515.6,1
+UP,Uttar Pradesh,Sant Kabir Nagar,Ghanghata,44858.01,133141.75,0
+UP,Uttar Pradesh,Sant Kabir Nagar,Khalilabad,45499.0,135044.26,1
+UP,Uttar Pradesh,Sant Kabir Nagar,Mehdawal,55797.99,165612.41,0
+UP,Uttar Pradesh,Shahjahanpur,Jalalabad,99958.44,292035.0,0
+UP,Uttar Pradesh,Shahjahanpur,Powayan,120851.65,353075.88,1
+UP,Uttar Pradesh,Shahjahanpur,Shahjahanpur,87360.42,255229.08,0
+UP,Uttar Pradesh,Shahjahanpur,Tilhar,122025.6,356505.59,1
+UP,Uttar Pradesh,Shamli,Kairana,54089.21,158064.64,1
+UP,Uttar Pradesh,Shamli,Shamli,47597.85,139094.92,1
+UP,Uttar Pradesh,Shrawasti,Bhinga,79895.32,325308.6200000001,0
+UP,Uttar Pradesh,Shrawasti,Ikauna,45536.52,185410.38,0
+UP,Uttar Pradesh,Siddharthnagar,Bansi,55260.5,159885.24,0
+UP,Uttar Pradesh,Siddharthnagar,Domariyaganj,40599.77,117467.37,0
+UP,Uttar Pradesh,Siddharthnagar,Itwa,48119.38,139223.83,0
+UP,Uttar Pradesh,Siddharthnagar,Naugarh,51165.73,148037.83,0
+UP,Uttar Pradesh,Siddharthnagar,Shohratgarh,42648.24,123394.21,0
+UP,Uttar Pradesh,Sitapur,Biswan,78025.85,212045.3,1
+UP,Uttar Pradesh,Sitapur,Laharpur,76861.77,208881.77,0
+UP,Uttar Pradesh,Sitapur,Mahmudabad,94502.52,256822.78,1
+UP,Uttar Pradesh,Sitapur,Misrikh,139040.95,377861.71,1
+UP,Uttar Pradesh,Sitapur,Sidhauli,73624.46,200083.93,0
+UP,Uttar Pradesh,Sitapur,Sitapur,65211.75,177221.33,0
+UP,Uttar Pradesh,Sonbhadra,Dudhi,67835.4,126160.17,0
+UP,Uttar Pradesh,Sonbhadra,Ghorawal,47608.36,88541.95999999999,0
+UP,Uttar Pradesh,Sonbhadra,Robertsganj,153959.51,286333.71,0
+UP,Uttar Pradesh,Sultanpur,Jaisinghpur,34746.59,163714.41,0
+UP,Uttar Pradesh,Sultanpur,Kadipur,41369.14,194917.7,0
+UP,Uttar Pradesh,Sultanpur,Lambhua,37489.15,176636.43,0
+UP,Uttar Pradesh,Sultanpur,Sultanpur,48007.96,226197.63,1
+UP,Uttar Pradesh,Unnao,Bighapur,42428.21,98439.63,0
+UP,Uttar Pradesh,Unnao,Hasanganj,68632.27,159236.85,0
+UP,Uttar Pradesh,Unnao,Purwa,54983.0,127568.57,0
+UP,Uttar Pradesh,Unnao,Safipur,75560.66,175311.71,0
+UP,Uttar Pradesh,Unnao,Unnao,64310.18,149208.96,0
+UP,Uttar Pradesh,Varanasi,Pindra,33100.87,126861.36,0
+UP,Uttar Pradesh,Varanasi,Varanasi,67419.52,258389.95,0
+GJ,Gujarat,Ahmadabad,Bavla,50985.0,78161.15813850002,0
+GJ,Gujarat,Ahmadabad,Daskroi,35957.0,55122.881441499994,0
+GJ,Gujarat,Ahmadabad,Detroj-Rampura,20107.0,30824.5158855,0
+GJ,Gujarat,Ahmadabad,Dhandhuka,61646.0,94504.6878735,0
+GJ,Gujarat,Ahmadabad,Dholera,57122.0,87569.30485999999,0
+GJ,Gujarat,Ahmadabad,Dholka,75621.0,115928.76525299999,0
+GJ,Gujarat,Ahmadabad,Mandal,28014.0,42946.1256005,0
+GJ,Gujarat,Ahmadabad,Sanand,57420.0,88026.14180850002,0
+GJ,Gujarat,Ahmadabad,Viramgam,58353.0,89456.528217,0
+GJ,Gujarat,Amreli,Amreli,65873.0,182999.6125475,0
+GJ,Gujarat,Amreli,Babra,55285.0,153585.41968999998,0
+GJ,Gujarat,Amreli,Bagasara,26936.0,74830.0499235,0
+GJ,Gujarat,Amreli,Dhari,65835.0,182894.06257599997,0
+GJ,Gujarat,Amreli,Jafrabad,23247.0,64581.711355000014,0
+GJ,Gujarat,Amreli,Khambha,39933.0,110936.52259549999,0
+GJ,Gujarat,Amreli,Kunkavav Vadia,48053.0,133494.4288295,0
+GJ,Gujarat,Amreli,Lathi,48848.0,135703.03921900003,0
+GJ,Gujarat,Amreli,Lilia,32897.0,91390.08353250001,0
+GJ,Gujarat,Amreli,Rajula,42035.0,116776.07865249997,0
+GJ,Gujarat,Amreli,Savar Kundla,76971.0,213830.60776800005,0
+GJ,Gujarat,Anand,Anand,24912.0,99767.666164,0
+GJ,Gujarat,Anand,Anklav,13213.0,52915.4605725,0
+GJ,Gujarat,Anand,Borsad,29495.0,118121.6827485,0
+GJ,Gujarat,Anand,Khambhat,39539.0,158345.96087900002,0
+GJ,Gujarat,Anand,Petlad,23373.52,93606.36324800001,0
+GJ,Gujarat,Anand,Sojitra,11836.0,47400.8699385,0
+GJ,Gujarat,Anand,Tarapur,25877.0,103632.28229250002,0
+GJ,Gujarat,Anand,Umreth,16448.0,65870.9768415,0
+GJ,Gujarat,Aravalli,Bayad,46145.0,142553.29437100003,0
+GJ,Gujarat,Aravalli,Bhiloda,32643.0,100842.22481300001,0
+GJ,Gujarat,Aravalli,Dhansura,28931.0,89374.98414849999,0
+GJ,Gujarat,Aravalli,Malpur,19841.0,61293.694451999996,0
+GJ,Gujarat,Aravalli,Meghraj,38303.0,118327.393552,0
+GJ,Gujarat,Aravalli,Modasa,38497.0,118926.691232,0
+GJ,Gujarat,Banas Kantha,Amirgadh,20086.0,63200.722628,0
+GJ,Gujarat,Banas Kantha,Bhabhar,35025.0,110206.29950700002,0
+GJ,Gujarat,Banas Kantha,Danta,23093.0,72662.2202405,0
+GJ,Gujarat,Banas Kantha,Dantiwada,27224.0,85660.4462845,0
+GJ,Gujarat,Banas Kantha,Deesa,84670.0,266414.4814945,0
+GJ,Gujarat,Banas Kantha,Deodar,45058.0,141775.2143,0
+GJ,Gujarat,Banas Kantha,Dhanera,64915.0,204255.351066,0
+GJ,Gujarat,Banas Kantha,Kankrej,40531.0,127530.9671285,0
+GJ,Gujarat,Banas Kantha,Lakhani,47171.0,148423.76124700002,0
+GJ,Gujarat,Banas Kantha,Palanpur,58154.0,182981.82874949998,0
+GJ,Gujarat,Banas Kantha,Suigam,40451.0,127279.26183,0
+GJ,Gujarat,Banas Kantha,Tharad,107268.0,337519.227436,0
+GJ,Gujarat,Banas Kantha,Vadgam,48250.0,151818.7915255,0
+GJ,Gujarat,Banas Kantha,Vav,83092.0,261449.31320650002,0
+GJ,Gujarat,Bharuch,Amod,35244.0,103966.8732795,0
+GJ,Gujarat,Bharuch,Anklesvar,28044.0,82727.559922,0
+GJ,Gujarat,Bharuch,Bharuch,48762.0,143843.91080849996,0
+GJ,Gujarat,Bharuch,Hansot,23977.0,70730.19388150002,1
+GJ,Gujarat,Bharuch,Jambusar,64873.0,191370.02523050003,0
+GJ,Gujarat,Bharuch,Jhagadia,39221.0,115698.755936,0
+GJ,Gujarat,Bharuch,Netrang,19076.0,56272.6328395,0
+GJ,Gujarat,Bharuch,Vagra,42073.0,124111.9239255,0
+GJ,Gujarat,Bharuch,Valia,27211.0,80270.186103,1
+GJ,Gujarat,Bhavnagar,Bhavnagar,40966.0,102860.73248950002,0
+GJ,Gujarat,Bhavnagar,Gariadhar,45278.0,113687.68838200001,0
+GJ,Gujarat,Bhavnagar,Ghogha,31539.0,79190.68223749998,0
+GJ,Gujarat,Bhavnagar,Jesar,31020.0,77887.476826,0
+GJ,Gujarat,Bhavnagar,Mahuva,77998.0,195843.62664299997,0
+GJ,Gujarat,Bhavnagar,Palitana,36973.0,92834.74591049999,0
+GJ,Gujarat,Bhavnagar,Sihor,49749.0,124913.797956,0
+GJ,Gujarat,Bhavnagar,Talaja,67372.0,169163.03680150004,0
+GJ,Gujarat,Bhavnagar,Umrala,33027.0,82926.83336349999,0
+GJ,Gujarat,Bhavnagar,Vallabhipur,42235.0,106047.05099599999,0
+GJ,Gujarat,Botad,Barwala,24292.0,116450.03080699999,0
+GJ,Gujarat,Botad,Botad,52992.0,254031.02863349995,0
+GJ,Gujarat,Botad,Gadhada,61214.0,293445.35362150014,0
+GJ,Gujarat,Botad,Ranpur,41788.0,200321.74625800003,0
+GJ,Gujarat,Chhota Udepur,Chhota Udaipur,35680.17,151547.0170675,0
+GJ,Gujarat,Chhota Udepur,Jetpur Pavi,52004.01,220880.49859950002,0
+GJ,Gujarat,Chhota Udepur,Kavant,33790.09,143519.13752800005,0
+GJ,Gujarat,Chhota Udepur,Nasvadi,31425.82,133477.22799600003,0
+GJ,Gujarat,Chhota Udepur,Sankheda,53129.07,225659.053423,0
+GJ,Gujarat,Dang,The Dangs,60703.91,21524.365100000003,0
+GJ,Gujarat,Devbhumi Dwarka,Bhanvad,25377.0,18004.763481,0
+GJ,Gujarat,Devbhumi Dwarka,Kalyanpur,83839.48,59483.52763450001,0
+GJ,Gujarat,Devbhumi Dwarka,Khambhalia,74853.69,53108.1423125,0
+GJ,Gujarat,Devbhumi Dwarka,Okhamandal,32693.19,23195.5957185,0
+GJ,Gujarat,Dohad,Devgadbaria,32156.89,21029.601766000003,0
+GJ,Gujarat,Dohad,Dhanpur,18571.92,12145.449856500001,0
+GJ,Gujarat,Dohad,Dohad,34069.88,22280.6008725,0
+GJ,Gujarat,Dohad,Fatepura,21798.05,14255.232881000002,0
+GJ,Gujarat,Dohad,Garbada,15678.9,10253.474215000002,0
+GJ,Gujarat,Dohad,Jhalod,50540.15,33051.640271000004,0
+GJ,Gujarat,Dohad,Limkheda,33683.04,22027.606352499995,0
+GJ,Gujarat,Gandhinagar,Dehgam,43377.3,139297.1051235,0
+GJ,Gujarat,Gandhinagar,Gandhinagar,33832.54,108646.0811975,0
+GJ,Gujarat,Gandhinagar,Kalol,32452.14,104213.186231,0
+GJ,Gujarat,Gandhinagar,Mansa,27186.02,87302.21325350001,0
+GJ,Gujarat,Gir Somnath,Kodinar,38180.19,133847.211907,0
+GJ,Gujarat,Gir Somnath,Patan-Veraval,21030.11,73724.691006,0
+GJ,Gujarat,Gir Somnath,Sutrapada,17510.07,61384.536869499985,0
+GJ,Gujarat,Gir Somnath,Talala,26178.61,91773.55548199998,0
+GJ,Gujarat,Gir Somnath,Una,66466.11,233008.291904,0
+GJ,Gujarat,Jamnagar,Dhrol,38681.46,108401.3799795,0
+GJ,Gujarat,Jamnagar,Jamjodhpur,55324.87,155043.1030815,0
+GJ,Gujarat,Jamnagar,Jamnagar,79904.96,223926.63617150002,0
+GJ,Gujarat,Jamnagar,Jodiya,54216.0,151935.59996400002,0
+GJ,Gujarat,Jamnagar,Kalavad,78387.58,219674.3161335,0
+GJ,Gujarat,Jamnagar,Lalpur,59948.39,168000.119724,0
+GJ,Gujarat,Junagadh,Bhesan,36002.15,58753.57717749999,0
+GJ,Gujarat,Junagadh,Junagadh,34973.87,57075.494320000005,0
+GJ,Gujarat,Junagadh,Keshod,41457.7,67656.7674545,0
+GJ,Gujarat,Junagadh,Malia,34940.93,57021.795709000005,0
+GJ,Gujarat,Junagadh,Manavadar,43398.89,70824.7018275,0
+GJ,Gujarat,Junagadh,Mangrol,42094.14,68695.40141,0
+GJ,Gujarat,Junagadh,Mendarda,24521.44,40017.692238,0
+GJ,Gujarat,Junagadh,Vanthali,29289.81,47799.444013,0
+GJ,Gujarat,Junagadh,Visavadar,51680.71,84340.19556349999,0
+GJ,Gujarat,Kachchh,Abdasa,85090.6,183343.92589399999,0
+GJ,Gujarat,Kachchh,Anjar,55819.74,120274.27080200001,0
+GJ,Gujarat,Kachchh,Bhachau,107292.56,231182.27483950002,0
+GJ,Gujarat,Kachchh,Bhuj,104356.05,224854.95606,0
+GJ,Gujarat,Kachchh,Gandhidham,5521.13,11896.3407235,0
+GJ,Gujarat,Kachchh,Lakhpat,39190.15,84442.6117875,0
+GJ,Gujarat,Kachchh,Mandvi,76070.45,163908.27925000002,0
+GJ,Gujarat,Kachchh,Mundra,43813.29,94404.0648975,0
+GJ,Gujarat,Kachchh,Nakhatrana,61944.4,133470.98176549998,0
+GJ,Gujarat,Kachchh,Rapar,146284.43,315197.6555925,0
+GJ,Gujarat,Kheda,Kapadvanj,51445.91,101051.503999,0
+GJ,Gujarat,Kheda,Kathlal,26933.74,52903.99663899999,0
+GJ,Gujarat,Kheda,Kheda,20990.81,41230.708869500006,0
+GJ,Gujarat,Kheda,Mahudha,17881.91,35124.144591000004,0
+GJ,Gujarat,Kheda,Matar,31694.6,62255.40318550001,0
+GJ,Gujarat,Kheda,Mehmedabad,31331.2,61541.6468205,0
+GJ,Gujarat,Kheda,Nadiad,28311.74,55610.70048,0
+GJ,Gujarat,Kheda,Thasra,47532.0,93363.684827,0
+GJ,Gujarat,Mahesana,Becharaji,29091.15,107231.044389,0
+GJ,Gujarat,Mahesana,Kadi,66871.65,246491.2614595,0
+GJ,Gujarat,Mahesana,Kheralu,24158.25,89048.15438,0
+GJ,Gujarat,Mahesana,Mahesana,65197.89,240321.7174295,0
+GJ,Gujarat,Mahesana,Satlasana,14432.37,53198.24446200001,0
+GJ,Gujarat,Mahesana,Unjha,23768.11,87610.1190145,0
+GJ,Gujarat,Mahesana,Vadnagar,20391.49,75163.73802050001,0
+GJ,Gujarat,Mahesana,Vijapur,47815.35,176249.042611,0
+GJ,Gujarat,Mahesana,Visnagar,36047.14,132871.01237699998,0
+GJ,Gujarat,Mahisagar,Balasinor,19804.19,16145.819372999998,0
+GJ,Gujarat,Mahisagar,Kadana,20040.77,16338.6936515,0
+GJ,Gujarat,Mahisagar,Khanpur,17245.82,14060.1130865,0
+GJ,Gujarat,Mahisagar,Lunawada,40006.07,32615.908834999995,0
+GJ,Gujarat,Mahisagar,Santrampur,29509.94,24058.670310999998,0
+GJ,Gujarat,Mahisagar,Virpur,14764.66,12037.236195,0
+GJ,Gujarat,Morbi,Halvad,77919.12,185674.64476100003,0
+GJ,Gujarat,Morbi,Maliya,48877.36,116470.633213,0
+GJ,Gujarat,Morbi,Morvi,72634.49,173081.838901,0
+GJ,Gujarat,Morbi,Tankara,48328.21,115162.00626550001,0
+GJ,Gujarat,Morbi,Wankaner,57305.17,136553.395506,0
+GJ,Gujarat,Narmada,Dediapada,27063.8,173358.15844199999,0
+GJ,Gujarat,Narmada,Nandod,46392.14,297166.562974,1
+GJ,Gujarat,Narmada,Sagbara,17880.02,114531.14802749999,0
+GJ,Gujarat,Narmada,Tilakwada,18341.04,117484.22559350001,0
+GJ,Gujarat,Navsari,Bansda,31137.26,9412.237,0
+GJ,Gujarat,Navsari,Chikhli,47559.66,14376.43686,0
+GJ,Gujarat,Navsari,Gandevi,16404.56,4958.80616,1
+GJ,Gujarat,Navsari,Jalalpore,22637.12,6842.803240000001,0
+GJ,Gujarat,Navsari,Navsari,18900.92,5713.411110000001,0
+GJ,Gujarat,Panch Mahals,Ghoghamba,32419.43,27572.229096499996,0
+GJ,Gujarat,Panch Mahals,Godhra,47329.41,40252.9424595,0
+GJ,Gujarat,Panch Mahals,Halol,30788.34,26185.003479500003,0
+GJ,Gujarat,Panch Mahals,Jambughoda,6557.71,5577.2197795,0
+GJ,Gujarat,Panch Mahals,Kalol,27630.62,23499.433888999996,0
+GJ,Gujarat,Panch Mahals,Morwa (Hadaf),20565.87,17490.9373735,0
+GJ,Gujarat,Panch Mahals,Shehera,32553.47,27686.1903725,0
+GJ,Gujarat,Patan,Chanasma,35545.36,84678.62773049997,0
+GJ,Gujarat,Patan,Harij,31891.71,75974.65423700001,0
+GJ,Gujarat,Patan,Patan,73985.62,176253.7072015,0
+GJ,Gujarat,Patan,Radhanpur,38322.93,91295.5793045,0
+GJ,Gujarat,Patan,Sami,106844.53,254532.58981199996,0
+GJ,Gujarat,Patan,Santalpur,74697.36,177949.3234225,0
+GJ,Gujarat,Patan,Sidhpur,26710.5,63631.65996699999,0
+GJ,Gujarat,Porbandar,Kutiyana,35519.96,32160.858804500003,0
+GJ,Gujarat,Porbandar,Porbandar,63234.55,57254.5640205,0
+GJ,Gujarat,Porbandar,Ranavav,19613.95,17759.101233,0
+GJ,Gujarat,Rajkot,Dhoraji,34676.29,106613.01245099999,0
+GJ,Gujarat,Rajkot,Gondal,88959.09,273506.596995,0
+GJ,Gujarat,Rajkot,Jamkandorna,40860.8,125627.37121600001,0
+GJ,Gujarat,Rajkot,Jasdan,87659.13,269509.7780275001,0
+GJ,Gujarat,Rajkot,Jetpur,46335.88,142460.63018849998,0
+GJ,Gujarat,Rajkot,Kotda Sangani,27873.7,85698.24670149999,0
+GJ,Gujarat,Rajkot,Lodhika,25347.29,77930.75107750001,0
+GJ,Gujarat,Rajkot,Paddhari,40501.19,124521.7960245,0
+GJ,Gujarat,Rajkot,Rajkot,56787.9,174595.59100200003,0
+GJ,Gujarat,Rajkot,Upleta,48093.0,147862.89965599997,0
+GJ,Gujarat,Sabar Kantha,Himatnagar,50627.34,190953.2822775,0
+GJ,Gujarat,Sabar Kantha,Idar,54920.08,207144.3457875,0
+GJ,Gujarat,Sabar Kantha,Khedbrahma,33662.46,126966.09203400002,0
+GJ,Gujarat,Sabar Kantha,Malpur,40.42,152.43307700000003,0
+GJ,Gujarat,Sabar Kantha,Prantij,27568.73,103982.114317,0
+GJ,Gujarat,Sabar Kantha,Talod,33291.54,125567.08484099997,0
+GJ,Gujarat,Sabar Kantha,Vadali,22420.19,84563.15062550001,0
+GJ,Gujarat,Sabar Kantha,Vijaynagar,13760.94,51902.70372600001,0
+GJ,Gujarat,Surat,Bardoli,29945.74,34260.8288705,2
+GJ,Gujarat,Surat,Chorasi,12163.1,13915.777228,0
+GJ,Gujarat,Surat,Kamrej,30846.27,35291.088975,1
+GJ,Gujarat,Surat,Mahuva,26933.55,30814.555845000003,1
+GJ,Gujarat,Surat,Mandvi,41305.01,47256.88542400001,0
+GJ,Gujarat,Surat,Mangrol,30925.86,35382.156976,0
+GJ,Gujarat,Surat,Olpad,42846.33,49020.276511000004,1
+GJ,Gujarat,Surat,Palsana,15976.44,18278.591668,1
+GJ,Gujarat,Surat,Umarpada,12815.45,14662.1280055,0
+GJ,Gujarat,Surendranagar,Chotila,56808.27,189680.10836699998,0
+GJ,Gujarat,Surendranagar,Chuda,43646.08,145732.168305,0
+GJ,Gujarat,Surendranagar,Dasada,123499.38,412358.52702400007,0
+GJ,Gujarat,Surendranagar,Dhrangadhra,83754.69,279652.9233145,0
+GJ,Gujarat,Surendranagar,Lakhtar,61518.05,205405.80467300004,0
+GJ,Gujarat,Surendranagar,Limbdi,61372.57,204920.11281050005,0
+GJ,Gujarat,Surendranagar,Muli,54214.74,181020.43195149998,0
+GJ,Gujarat,Surendranagar,Sayla,58451.24,195165.87225999995,0
+GJ,Gujarat,Surendranagar,Wadhwan,55442.06,185118.34855149998,0
+GJ,Gujarat,Tapi,Nizar,21058.63,19628.8247485,0
+GJ,Gujarat,Tapi,Songadh,40750.83,37983.96135150001,0
+GJ,Gujarat,Tapi,Uchchhal,9632.94,8978.885928,0
+GJ,Gujarat,Tapi,Valod,17087.02,15926.852143000004,1
+GJ,Gujarat,Tapi,Vyara,46233.03,43093.9789505,1
+GJ,Gujarat,Vadodara,Dabhoi,50469.44,165479.43605699996,0
+GJ,Gujarat,Vadodara,Karjan,49107.69,161014.5518915,1
+GJ,Gujarat,Vadodara,Padra,40605.58,133137.74185750002,0
+GJ,Gujarat,Vadodara,Savli,59397.48,194752.6871455,0
+GJ,Gujarat,Vadodara,Sinor,23916.21,78416.61830400002,0
+GJ,Gujarat,Vadodara,Vadodara,30823.55,101064.42138650002,0
+GJ,Gujarat,Vadodara,Vaghodia,40984.85,134381.33021,0
+GJ,Gujarat,Valsad,Dharampur,27478.02,7022.965259999999,0
+GJ,Gujarat,Valsad,Kaprada,32968.99,8426.360879999998,0
+GJ,Gujarat,Valsad,Pardi,28145.64,7193.602959999999,0
+GJ,Gujarat,Valsad,Umbergaon,16715.71,4272.2733100000005,0
+GJ,Gujarat,Valsad,Valsad,34056.5,8704.331349999999,0
+MP,Madhya Pradesh,Agar-Malwa,Agar,,62874.23158000001,0
+MP,Madhya Pradesh,Agar-Malwa,Badod,,71986.17132000001,0
+MP,Madhya Pradesh,Agar-Malwa,Nalkheda,,57178.246020000006,0
+MP,Madhya Pradesh,Agar-Malwa,Susner,,59224.443080000005,0
+MP,Madhya Pradesh,Alirajpur,Alirajpur,,137047.3424825,0
+MP,Madhya Pradesh,Alirajpur,Bhavra,,30027.999545000002,0
+MP,Madhya Pradesh,Alirajpur,Jobat,,70825.75821999999,0
+MP,Madhya Pradesh,Anuppur,Anuppur,,12891.53443,0
+MP,Madhya Pradesh,Anuppur,Jaithari,,6199.77819,0
+MP,Madhya Pradesh,Anuppur,Kotma,,4616.6586800000005,0
+MP,Madhya Pradesh,Anuppur,Pushparajgarh,,24770.9037,0
+MP,Madhya Pradesh,Ashoknagar,Ashoknagar,,78142.72499000002,0
+MP,Madhya Pradesh,Ashoknagar,Chanderi,,47914.21011000001,0
+MP,Madhya Pradesh,Ashoknagar,Isagarh,,98662.52018,0
+MP,Madhya Pradesh,Ashoknagar,Mungaoli,,105971.62102,0
+MP,Madhya Pradesh,Ashoknagar,Shadhora,,48207.07632,0
+MP,Madhya Pradesh,Balaghat,Baihar,,24202.480970000004,0
+MP,Madhya Pradesh,Balaghat,Balaghat,,12643.6176625,0
+MP,Madhya Pradesh,Balaghat,Katangi,,8191.259792499999,0
+MP,Madhya Pradesh,Balaghat,Khairlanji,,13139.5726725,0
+MP,Madhya Pradesh,Balaghat,Kirnapur,,15598.042190000002,0
+MP,Madhya Pradesh,Balaghat,Lalbarra,,15353.078270000002,0
+MP,Madhya Pradesh,Balaghat,Lanji,,13269.828395,0
+MP,Madhya Pradesh,Balaghat,Paraswada,,11387.05086,0
+MP,Madhya Pradesh,Balaghat,Tirodi,,5754.522054999999,0
+MP,Madhya Pradesh,Balaghat,Waraseoni,,14126.220715000001,0
+MP,Madhya Pradesh,Barwani,Anjad,,57284.50972500001,0
+MP,Madhya Pradesh,Barwani,Barwani,,86114.08175750001,0
+MP,Madhya Pradesh,Barwani,Niwali,,69340.88295,0
+MP,Madhya Pradesh,Barwani,Pansemal,,83265.35815000001,1
+MP,Madhya Pradesh,Barwani,Pati,,85072.22584250002,0
+MP,Madhya Pradesh,Barwani,Rajpur,,135264.8681075,0
+MP,Madhya Pradesh,Barwani,Sendhwa,,107398.567795,0
+MP,Madhya Pradesh,Barwani,Thikri,,52284.239447500004,1
+MP,Madhya Pradesh,Barwani,Varla,,56832.34645750001,0
+MP,Madhya Pradesh,Betul,Amla,,59828.85184,0
+MP,Madhya Pradesh,Betul,Athner,,66080.708,0
+MP,Madhya Pradesh,Betul,Betul,,82281.737225,0
+MP,Madhya Pradesh,Betul,Bhainsdehi,,133648.4360025,0
+MP,Madhya Pradesh,Betul,Chicholi,,33433.87374750001,0
+MP,Madhya Pradesh,Betul,Ghoda Dongri,,43827.391305,0
+MP,Madhya Pradesh,Betul,Multai,,160280.61748750004,0
+MP,Madhya Pradesh,Betul,Shahpur,,35105.9267475,0
+MP,Madhya Pradesh,Bhind,Ater,,46222.96296000001,0
+MP,Madhya Pradesh,Bhind,Bhind,,102855.33639,0
+MP,Madhya Pradesh,Bhind,Gohad,,138047.27316,0
+MP,Madhya Pradesh,Bhind,Gormi,,45032.664970000005,0
+MP,Madhya Pradesh,Bhind,Lahar,,73603.14430999999,0
+MP,Madhya Pradesh,Bhind,Mehgaon,,89074.05609,0
+MP,Madhya Pradesh,Bhind,Mihona,,31536.184960000002,0
+MP,Madhya Pradesh,Bhind,Ron,,33970.815,0
+MP,Madhya Pradesh,Bhopal,Berasia,,148806.87470000004,0
+MP,Madhya Pradesh,Bhopal,Huzur,,102290.17930000002,0
+MP,Madhya Pradesh,Burhanpur,Burhanpur,,53902.17621,1
+MP,Madhya Pradesh,Burhanpur,Khaknar,,48450.01697,0
+MP,Madhya Pradesh,Burhanpur,Nepanagar,,42263.80149,0
+MP,Madhya Pradesh,Chhatarpur,Bada Malhera,,30611.939010000002,0
+MP,Madhya Pradesh,Chhatarpur,Bijawar,,42922.45935000001,0
+MP,Madhya Pradesh,Chhatarpur,Buxwaha,,31100.325210000006,0
+MP,Madhya Pradesh,Chhatarpur,Chandla,,36136.98506,0
+MP,Madhya Pradesh,Chhatarpur,Chhatarpur,,72918.34130000001,0
+MP,Madhya Pradesh,Chhatarpur,Gaurihar,,83509.79904000001,0
+MP,Madhya Pradesh,Chhatarpur,Ghuwara,,30972.316200000005,0
+MP,Madhya Pradesh,Chhatarpur,Laundi,,32061.04929,0
+MP,Madhya Pradesh,Chhatarpur,Maharajpur,,26246.80723,0
+MP,Madhya Pradesh,Chhatarpur,Nowgong,,37806.791040000004,0
+MP,Madhya Pradesh,Chhatarpur,Rajnagar,,94764.66191000001,0
+MP,Madhya Pradesh,Chhindwara,Amarwara,,94253.97602,0
+MP,Madhya Pradesh,Chhindwara,Bichhua,,47672.15979000001,0
+MP,Madhya Pradesh,Chhindwara,Chaurai,,115714.5839025,0
+MP,Madhya Pradesh,Chhindwara,Chhindwara,,72510.9905825,0
+MP,Madhya Pradesh,Chhindwara,Harrai,,72932.15049750001,0
+MP,Madhya Pradesh,Chhindwara,Jamai,,59368.786935000004,0
+MP,Madhya Pradesh,Chhindwara,Mohkhed,,89883.49887,0
+MP,Madhya Pradesh,Chhindwara,Parasia,,29732.574720000004,0
+MP,Madhya Pradesh,Chhindwara,Tamia,,46827.531535,0
+MP,Madhya Pradesh,Chhindwara,Umreth,,41735.04440500001,0
+MP,Madhya Pradesh,Damoh,Batiyagarh,,46797.20485,0
+MP,Madhya Pradesh,Damoh,Damoh,,65050.237850000005,0
+MP,Madhya Pradesh,Damoh,Hatta,,53855.34675,0
+MP,Madhya Pradesh,Damoh,Jabera,,41731.57828000001,0
+MP,Madhya Pradesh,Damoh,Patera,,52533.35711000001,0
+MP,Madhya Pradesh,Damoh,Patharia,,68363.83048,0
+MP,Madhya Pradesh,Damoh,Tendukheda,,34865.056280000004,0
+MP,Madhya Pradesh,Datia,Bhander,,81064.73071,0
+MP,Madhya Pradesh,Datia,Datia,,120246.21158000003,0
+MP,Madhya Pradesh,Datia,Indergarh,,52933.04926,0
+MP,Madhya Pradesh,Datia,Seondha,,40150.82295,0
+MP,Madhya Pradesh,Dewas,Bagli,,77601.43480750002,0
+MP,Madhya Pradesh,Dewas,Dewas,,123039.43768,0
+MP,Madhya Pradesh,Dewas,Hatpiplya,,49047.7605775,0
+MP,Madhya Pradesh,Dewas,Kannod,,51102.07191500001,0
+MP,Madhya Pradesh,Dewas,Khategaon,,109587.2956025,0
+MP,Madhya Pradesh,Dewas,Satwas,,58302.72971500001,0
+MP,Madhya Pradesh,Dewas,Sonkatch,,72218.47824,0
+MP,Madhya Pradesh,Dewas,Tonk Khurd,,80383.208545,0
+MP,Madhya Pradesh,Dhar,Badnawar,,198880.36449500002,0
+MP,Madhya Pradesh,Dhar,Dahi,,49114.012675000005,0
+MP,Madhya Pradesh,Dhar,Dhar,,280419.527535,0
+MP,Madhya Pradesh,Dhar,Dharampuri,,77779.6792125,0
+MP,Madhya Pradesh,Dhar,Gandhwani,,85853.742665,0
+MP,Madhya Pradesh,Dhar,Kukshi,,178609.84562750004,0
+MP,Madhya Pradesh,Dhar,Manawar,,221122.2555975,0
+MP,Madhya Pradesh,Dhar,Sardarpur,,188691.50443750003,0
+MP,Madhya Pradesh,Dindori,Dindori,,53123.752565,0
+MP,Madhya Pradesh,Dindori,Shahpura,,24192.569417500003,0
+MP,Madhya Pradesh,Guna,Aron,,88707.10444,0
+MP,Madhya Pradesh,Guna,Bamori,,106392.53622,0
+MP,Madhya Pradesh,Guna,Chachaura,,69616.20943,0
+MP,Madhya Pradesh,Guna,Guna,,131728.07003000003,0
+MP,Madhya Pradesh,Guna,Kumbhraj,,60297.60283,0
+MP,Madhya Pradesh,Guna,Maksoodangarh,,66071.63895000001,0
+MP,Madhya Pradesh,Guna,Raghogarh,,49632.44698000001,1
+MP,Madhya Pradesh,Gwalior,Bhitarwar,,50744.47382000001,0
+MP,Madhya Pradesh,Gwalior,Chinour,,58396.13221000001,0
+MP,Madhya Pradesh,Gwalior,Dabra (Pichhore),,108350.95358,1
+MP,Madhya Pradesh,Gwalior,Gwalior (Gird),,127869.21647000003,0
+MP,Madhya Pradesh,Harda,Handiya,,52222.73378,0
+MP,Madhya Pradesh,Harda,Harda,,64485.05817000001,0
+MP,Madhya Pradesh,Harda,Khirkiya,,49417.50288,0
+MP,Madhya Pradesh,Harda,Rehatgaon,,55884.88977,0
+MP,Madhya Pradesh,Harda,Sirali,,49600.68621000001,0
+MP,Madhya Pradesh,Harda,Timarni,,53992.67919,0
+MP,Madhya Pradesh,Indore,Depalpur,,137427.14643750002,0
+MP,Madhya Pradesh,Indore,Hatod,,54178.65326499999,0
+MP,Madhya Pradesh,Indore,Indore,,84242.83427250001,0
+MP,Madhya Pradesh,Indore,Mhow,,81846.80495250002,0
+MP,Madhya Pradesh,Indore,Sawer,,98694.1825325,0
+MP,Madhya Pradesh,Jabalpur,Jabalpur,,55458.189645,0
+MP,Madhya Pradesh,Jabalpur,Kundam,,61155.01691,0
+MP,Madhya Pradesh,Jabalpur,Majholi,,67566.70301750001,0
+MP,Madhya Pradesh,Jabalpur,Panagar,,45152.9631325,0
+MP,Madhya Pradesh,Jabalpur,Patan,,79862.7608425,0
+MP,Madhya Pradesh,Jabalpur,Shahpura,,90264.70142250002,0
+MP,Madhya Pradesh,Jabalpur,Sihora,,44948.3165425,0
+MP,Madhya Pradesh,Jhabua,Jhabua,,82058.361545,0
+MP,Madhya Pradesh,Jhabua,Meghnagar,,34453.1419075,0
+MP,Madhya Pradesh,Jhabua,Petlawad,,73631.89659,0
+MP,Madhya Pradesh,Jhabua,Ranapur,,41299.1608425,0
+MP,Madhya Pradesh,Jhabua,Thandla,,39313.6176225,0
+MP,Madhya Pradesh,Katni,Badwara,,36249.881772500004,0
+MP,Madhya Pradesh,Katni,Bahoriband,,75889.04084500001,0
+MP,Madhya Pradesh,Katni,Barhi,,28837.462265000002,0
+MP,Madhya Pradesh,Katni,Dhimarkheda,,62679.635942500005,0
+MP,Madhya Pradesh,Katni,Murwara,,37975.3816175,0
+MP,Madhya Pradesh,Katni,Rithi,,57698.516319999995,0
+MP,Madhya Pradesh,Katni,Vijayraghavgarh,,63860.39233500001,0
+MP,Madhya Pradesh,Khandwa (East Nimar),Harsud,,57469.14852,0
+MP,Madhya Pradesh,Khandwa (East Nimar),Khalwa,,114810.9347975,0
+MP,Madhya Pradesh,Khandwa (East Nimar),Khandwa,,221133.04607500002,0
+MP,Madhya Pradesh,Khandwa (East Nimar),Pandhana,,82156.75554000001,0
+MP,Madhya Pradesh,Khandwa (East Nimar),Punasa,,96435.960365,0
+MP,Madhya Pradesh,Khargone (West Nimar),Barwaha,,328718.97696750006,0
+MP,Madhya Pradesh,Khargone (West Nimar),Bhagwanpura,,161611.73724000002,0
+MP,Madhya Pradesh,Khargone (West Nimar),Bhikangaon,,260057.83942749997,0
+MP,Madhya Pradesh,Khargone (West Nimar),Gogaon,,144581.1921375,0
+MP,Madhya Pradesh,Khargone (West Nimar),Jhiranya,,194533.9825625,0
+MP,Madhya Pradesh,Khargone (West Nimar),Kasrawad,,266795.96536000003,1
+MP,Madhya Pradesh,Khargone (West Nimar),Khargone,,167280.58343250002,0
+MP,Madhya Pradesh,Khargone (West Nimar),Maheshwar,,203336.15828749997,0
+MP,Madhya Pradesh,Khargone (West Nimar),Segaon,,112407.19449499999,0
+MP,Madhya Pradesh,Maihar,Amarpatan,,52077.25214,0
+MP,Madhya Pradesh,Maihar,Maihar,,72578.00152,0
+MP,Madhya Pradesh,Maihar,Ramnagar,,31101.126340000003,0
+MP,Madhya Pradesh,Mandla,Bichhiya,,38165.414095,0
+MP,Madhya Pradesh,Mandla,Ghughari,,28198.12875,0
+MP,Madhya Pradesh,Mandla,Mandla,,15837.32239,0
+MP,Madhya Pradesh,Mandla,Nainpur,,20750.106502500003,0
+MP,Madhya Pradesh,Mandla,Narayanganj,,12152.792350000002,0
+MP,Madhya Pradesh,Mandla,Niwas,,20890.465912500003,0
+MP,Madhya Pradesh,Mandsaur,Bhanpura,,54470.85093000001,0
+MP,Madhya Pradesh,Mandsaur,Daloda,,47029.407470000006,1
+MP,Madhya Pradesh,Mandsaur,Garoth,,53855.80492,0
+MP,Madhya Pradesh,Mandsaur,Malhargarh,,81301.18378,0
+MP,Madhya Pradesh,Mandsaur,Mandsaur,,88029.10171000002,0
+MP,Madhya Pradesh,Mandsaur,Shamgarh,,46794.73689000001,0
+MP,Madhya Pradesh,Mandsaur,Sitamau,,88626.79293000001,0
+MP,Madhya Pradesh,Mandsaur,Suwasara,,40640.93889000001,0
+MP,Madhya Pradesh,Mauganj,Hanumana,,59573.45192000001,0
+MP,Madhya Pradesh,Mauganj,Mauganj,,37271.50269000001,0
+MP,Madhya Pradesh,Mauganj,Naigarhi,,37012.90439,0
+MP,Madhya Pradesh,Morena,Ambah,,63775.92108000001,0
+MP,Madhya Pradesh,Morena,Joura,,118110.04755,0
+MP,Madhya Pradesh,Morena,Kailaras,,44618.4472,1
+MP,Madhya Pradesh,Morena,Morena,,115116.89037000002,0
+MP,Madhya Pradesh,Morena,Porsa,,58436.44958000001,0
+MP,Madhya Pradesh,Morena,Sabalgarh,,47990.50974,0
+MP,Madhya Pradesh,Narmadapuram,Babai,,87917.21644,0
+MP,Madhya Pradesh,Narmadapuram,Bankhedi,,74125.54995000002,1
+MP,Madhya Pradesh,Narmadapuram,Dolariya,,45083.477880000006,0
+MP,Madhya Pradesh,Narmadapuram,Hoshangabad,,32709.944260000004,0
+MP,Madhya Pradesh,Narmadapuram,Itarsi,,58286.39721000001,0
+MP,Madhya Pradesh,Narmadapuram,Pipariya,,70831.87412000001,0
+MP,Madhya Pradesh,Narmadapuram,Seoni-Malwa,,137018.55365,0
+MP,Madhya Pradesh,Narmadapuram,Sohagpur,,81695.64903,0
+MP,Madhya Pradesh,Narsimhapur,Gadarwara,,201250.27493,1
+MP,Madhya Pradesh,Narsimhapur,Gotegaon,,102069.80827000001,0
+MP,Madhya Pradesh,Narsimhapur,Kareli,,66982.488,1
+MP,Madhya Pradesh,Narsimhapur,Narsimhapur,,86189.14308000001,1
+MP,Madhya Pradesh,Narsimhapur,Tendukheda,,54458.36372,0
+MP,Madhya Pradesh,Neemuch,Jawad,,35511.18522000001,0
+MP,Madhya Pradesh,Neemuch,Jiran,,23771.743680000003,0
+MP,Madhya Pradesh,Neemuch,Manasa,,73800.81232000001,0
+MP,Madhya Pradesh,Neemuch,Neemuch,,45965.5299,0
+MP,Madhya Pradesh,Neemuch,Singoli,,27318.530880000002,0
+MP,Madhya Pradesh,Niwari,Niwari,,37666.82327,0
+MP,Madhya Pradesh,Niwari,Orchha,,8551.874300000001,0
+MP,Madhya Pradesh,Niwari,Prithvipur,,43565.12343000001,0
+MP,Madhya Pradesh,Pandhurna,Pandhurna,,179904.8376,0
+MP,Madhya Pradesh,Pandhurna,Sausar,,131042.85829,0
+MP,Madhya Pradesh,Panna,Ajaigarh,,40512.51187,0
+MP,Madhya Pradesh,Panna,Amanganj,,46132.122970000004,0
+MP,Madhya Pradesh,Panna,Devendranagar,,23884.12694,0
+MP,Madhya Pradesh,Panna,Gunnor,,51819.32606,0
+MP,Madhya Pradesh,Panna,Panna,,20115.594160000004,0
+MP,Madhya Pradesh,Panna,Pawai,,57292.66143,0
+MP,Madhya Pradesh,Panna,Raipura,,26720.30913,0
+MP,Madhya Pradesh,Panna,Shahnagar,,27884.75278,0
+MP,Madhya Pradesh,Raisen,Badi,,55824.981270000004,0
+MP,Madhya Pradesh,Raisen,Baraily,,67557.88598000002,0
+MP,Madhya Pradesh,Raisen,Begamganj,,78181.70743000001,0
+MP,Madhya Pradesh,Raisen,Gairatganj,,67843.96268000001,0
+MP,Madhya Pradesh,Raisen,Goharganj,,72122.73857,0
+MP,Madhya Pradesh,Raisen,Raisen,,81532.53247,0
+MP,Madhya Pradesh,Raisen,Silwani,,75880.22906000001,0
+MP,Madhya Pradesh,Raisen,Udaipura,,83414.86466,0
+MP,Madhya Pradesh,Rajgarh,Biaora,,147927.05829000004,0
+MP,Madhya Pradesh,Rajgarh,Jirapur,,106866.31030000001,0
+MP,Madhya Pradesh,Rajgarh,Khilchipur,,93500.86406,0
+MP,Madhya Pradesh,Rajgarh,Narsinghgarh,,148077.37944000002,0
+MP,Madhya Pradesh,Rajgarh,Pachore,,91296.35621000003,0
+MP,Madhya Pradesh,Rajgarh,Rajgarh,,130628.04221000001,0
+MP,Madhya Pradesh,Rajgarh,Sarangpur,,99124.75549000003,0
+MP,Madhya Pradesh,Ratlam,Alot,,58094.7140625,0
+MP,Madhya Pradesh,Ratlam,Bajna,,26614.151280000005,0
+MP,Madhya Pradesh,Ratlam,Jaora,,97413.80668000002,1
+MP,Madhya Pradesh,Ratlam,Piploda,,83766.92477249999,0
+MP,Madhya Pradesh,Ratlam,Ratlam,,151314.98629499998,0
+MP,Madhya Pradesh,Ratlam,Rawti,,26365.711395000002,0
+MP,Madhya Pradesh,Ratlam,Sailana,,48219.96004750001,0
+MP,Madhya Pradesh,Ratlam,Tal,,61423.6527425,0
+MP,Madhya Pradesh,Rewa,Gurh,,29012.828230000006,0
+MP,Madhya Pradesh,Rewa,Huzur,,62789.84179000001,0
+MP,Madhya Pradesh,Rewa,Jawa,,51408.762050000005,0
+MP,Madhya Pradesh,Rewa,Mangawan,,62835.7879,0
+MP,Madhya Pradesh,Rewa,Raipur - Karchuliyan,,28286.84095,0
+MP,Madhya Pradesh,Rewa,Semaria,,40660.222120000006,0
+MP,Madhya Pradesh,Rewa,Sirmour,,50234.893500000006,0
+MP,Madhya Pradesh,Rewa,Teonthar,,75668.86422000002,0
+MP,Madhya Pradesh,Sagar,Banda,,55951.26484000001,0
+MP,Madhya Pradesh,Sagar,Bina,,59967.45097000001,0
+MP,Madhya Pradesh,Sagar,Deori,,56367.23846000001,0
+MP,Madhya Pradesh,Sagar,Garhakota,,31927.164190000003,0
+MP,Madhya Pradesh,Sagar,Kesli,,41950.13986,0
+MP,Madhya Pradesh,Sagar,Khurai,,70494.88357000002,0
+MP,Madhya Pradesh,Sagar,Malthon,,54177.75399,0
+MP,Madhya Pradesh,Sagar,Rahatgarh,,39037.79552,0
+MP,Madhya Pradesh,Sagar,Rehli,,36823.51937,0
+MP,Madhya Pradesh,Sagar,Sagar,,129840.37106000002,0
+MP,Madhya Pradesh,Sagar,Shahgarh,,31134.054010000003,0
+MP,Madhya Pradesh,Satna,Birsinghpur,,37224.53461000001,0
+MP,Madhya Pradesh,Satna,Kotar,,40870.262440000006,0
+MP,Madhya Pradesh,Satna,Majhgawan,,39429.53641,0
+MP,Madhya Pradesh,Satna,Nagod,,91254.73822000001,0
+MP,Madhya Pradesh,Satna,Raghurajnagar,,78129.38469,0
+MP,Madhya Pradesh,Satna,Rampur Baghelan,,56265.537489999995,0
+MP,Madhya Pradesh,Satna,Unchahara,,60578.97114000001,0
+MP,Madhya Pradesh,Sehore,Ashta,,121462.69309000002,0
+MP,Madhya Pradesh,Sehore,Budni,,49752.00505000001,1
+MP,Madhya Pradesh,Sehore,Ichhawar,,89423.21389000001,0
+MP,Madhya Pradesh,Sehore,Jawar,,54916.028560000006,0
+MP,Madhya Pradesh,Sehore,Nasrullaganj,,108118.59503000001,0
+MP,Madhya Pradesh,Sehore,Rehti,,61281.61858,0
+MP,Madhya Pradesh,Sehore,Sehore,,112077.01246000001,1
+MP,Madhya Pradesh,Sehore,Shyampur,,102793.91656000001,0
+MP,Madhya Pradesh,Seoni,Barghat,,55194.16062500001,0
+MP,Madhya Pradesh,Seoni,Chhapara,,51972.766467500005,0
+MP,Madhya Pradesh,Seoni,Dhanora,,48180.894302500004,0
+MP,Madhya Pradesh,Seoni,Ghansaur,,59452.84955,0
+MP,Madhya Pradesh,Seoni,Keolari,,70298.84936750002,0
+MP,Madhya Pradesh,Seoni,Kurai,,41906.3032,0
+MP,Madhya Pradesh,Seoni,Lakhnadon,,90874.07309250001,0
+MP,Madhya Pradesh,Seoni,Seoni,,128457.1379075,0
+MP,Madhya Pradesh,Shahdol,Beohari,,16576.535135000002,0
+MP,Madhya Pradesh,Shahdol,Jaisinghnagar,,24472.327502500004,0
+MP,Madhya Pradesh,Shahdol,Jaitpur,,29527.126075000004,0
+MP,Madhya Pradesh,Shahdol,Sohagpur,,39173.3211775,0
+MP,Madhya Pradesh,Shajapur,Gulana,,79326.73220000001,0
+MP,Madhya Pradesh,Shajapur,Kalapipal,,115694.15877000002,0
+MP,Madhya Pradesh,Shajapur,Moman Badodiya,,63485.87397000001,0
+MP,Madhya Pradesh,Shajapur,Shajapur,,84718.2578,0
+MP,Madhya Pradesh,Shajapur,Shujalpur,,104418.73826000001,0
+MP,Madhya Pradesh,Sheopur,Badoda,,64296.09352500001,0
+MP,Madhya Pradesh,Sheopur,Beerpur,,34406.92964000001,0
+MP,Madhya Pradesh,Sheopur,Karahal,,44792.72361,0
+MP,Madhya Pradesh,Sheopur,Sheopur,,129019.25150000001,0
+MP,Madhya Pradesh,Sheopur,Vijaypur,,45957.13593,0
+MP,Madhya Pradesh,Shivpuri,Badarwas,,103875.87629750001,0
+MP,Madhya Pradesh,Shivpuri,Karera,,63742.37252750001,0
+MP,Madhya Pradesh,Shivpuri,Khaniyadhana,,69582.95253750001,0
+MP,Madhya Pradesh,Shivpuri,Kolaras,,72827.25355750001,0
+MP,Madhya Pradesh,Shivpuri,Narwar,,76981.96066000001,0
+MP,Madhya Pradesh,Shivpuri,Pichhore,,88478.6990025,0
+MP,Madhya Pradesh,Shivpuri,Pohri,,99783.4842875,0
+MP,Madhya Pradesh,Shivpuri,Shivpuri,,76494.25107999999,0
+MP,Madhya Pradesh,Sidhi,Churhat,,17300.80641,0
+MP,Madhya Pradesh,Sidhi,Gopadbanas,,39083.29615,0
+MP,Madhya Pradesh,Sidhi,Kusmi,,17280.741140000002,0
+MP,Madhya Pradesh,Sidhi,Majhauli,,27644.577730000005,0
+MP,Madhya Pradesh,Sidhi,Rampur Naikin,,35748.514310000006,0
+MP,Madhya Pradesh,Sidhi,Sihawal,,41947.96826,0
+MP,Madhya Pradesh,Singrauli,Chitrangi,,66499.38440000001,0
+MP,Madhya Pradesh,Singrauli,Deosar,,55822.295470000005,0
+MP,Madhya Pradesh,Singrauli,Singrauli,,51262.76313,0
+MP,Madhya Pradesh,Tikamgarh,Baldeogarh,,38096.011770000005,0
+MP,Madhya Pradesh,Tikamgarh,Jatara,,49601.27356000001,0
+MP,Madhya Pradesh,Tikamgarh,Khargapur,,31611.12006,0
+MP,Madhya Pradesh,Tikamgarh,Mohangarh,,24966.32567,0
+MP,Madhya Pradesh,Tikamgarh,Palera,,72414.07696,0
+MP,Madhya Pradesh,Tikamgarh,Tikamgarh,,76182.35174000001,0
+MP,Madhya Pradesh,Ujjain,Badnagar,,195607.55956000002,0
+MP,Madhya Pradesh,Ujjain,Ghatiya,,94014.80414000002,0
+MP,Madhya Pradesh,Ujjain,Khacharod,,92591.49310000002,0
+MP,Madhya Pradesh,Ujjain,Mahidpur,,170864.56476,1
+MP,Madhya Pradesh,Ujjain,Nagda,,87886.77459000002,0
+MP,Madhya Pradesh,Ujjain,Tarana,,144537.51578000002,0
+MP,Madhya Pradesh,Ujjain,Ujjain,,100612.83777,0
+MP,Madhya Pradesh,Umaria,Bandhogarh,,23437.85284,0
+MP,Madhya Pradesh,Umaria,Chandia,,23948.4346,0
+MP,Madhya Pradesh,Umaria,Manpur,,42370.46344,0
+MP,Madhya Pradesh,Umaria,Nowrozabad,,13374.975030000001,0
+MP,Madhya Pradesh,Umaria,Pali,,18025.15209,0
+MP,Madhya Pradesh,Vidisha,Basoda,,84246.72768000001,0
+MP,Madhya Pradesh,Vidisha,Gulabganj,,42654.37144,0
+MP,Madhya Pradesh,Vidisha,Gyaraspur,,41133.62477,0
+MP,Madhya Pradesh,Vidisha,Kurwai,,92952.10332000001,0
+MP,Madhya Pradesh,Vidisha,Lateri,,61849.41747000001,0
+MP,Madhya Pradesh,Vidisha,Nateran,,53633.37159000001,0
+MP,Madhya Pradesh,Vidisha,Shamshabad,,45486.315850000006,0
+MP,Madhya Pradesh,Vidisha,Sironj,,115164.39232000001,0
+MP,Madhya Pradesh,Vidisha,Tyonda,,39581.84981000001,0
+MP,Madhya Pradesh,Vidisha,Vidisha,,113774.46745,0

@@ -4,12 +4,18 @@ import type {
   CompareWeights,
   Dataset,
   FeedstockId,
+  District,
   LocationSel,
   SugarMillData,
+  TalukaData,
 } from "./types";
+import { expandToTalukas } from "./talukas";
 
 type Ctx = {
   dataset: Dataset | null;
+  /** Areas the catchment sums over: talukas where taluka data exists, districts elsewhere. */
+  units: District[];
+  talukas: TalukaData | null;
   sugarMills: SugarMillData | null;
   loading: boolean;
   error: string | null;
@@ -35,6 +41,7 @@ const DataCtx = createContext<Ctx | null>(null);
 export function DataProvider({ children }: { children: ReactNode }) {
   const [dataset, setDataset] = useState<Dataset | null>(null);
   const [sugarMills, setSugarMills] = useState<SugarMillData | null>(null);
+  const [talukas, setTalukas] = useState<TalukaData | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [location, setLocation] = useState<LocationSel>({ mode: "district", districtId: "Haryana|Hisar" });
@@ -55,12 +62,23 @@ export function DataProvider({ children }: { children: ReactNode }) {
   const [savedSites, setSavedSites] = useState<Ctx["savedSites"]>([]);
 
   useEffect(() => {
+    // Taluka locations are optional (districts are used if the file is missing). Wait for
+    // them before the first render so the map does not jump from districts to talukas.
+    const talukasReady = fetch(`${import.meta.env.BASE_URL}data/talukas.json`)
+      .then((r) => {
+        if (!r.ok) throw new Error(`talukas.json ${r.status}`);
+        return r.json();
+      })
+      .then((d: TalukaData) => setTalukas(d))
+      .catch(() => setTalukas(null));
+
     fetch(`${import.meta.env.BASE_URL}data/dataset.json`)
       .then((r) => {
         if (!r.ok) throw new Error(`dataset.json ${r.status}`);
         return r.json();
       })
-      .then((d: Dataset) => {
+      .then(async (d: Dataset) => {
+        await talukasReady;
         setDataset(d);
         setRoadFactor(d.defaults.roadFactor);
         setRadiusKm(d.defaults.radiiKm.includes(100) ? 100 : d.defaults.radiiKm[2] || 100);
@@ -86,9 +104,16 @@ export function DataProvider({ children }: { children: ReactNode }) {
       .catch(() => setSugarMills(null));
   }, []);
 
+  const units = useMemo(
+    () => (dataset ? expandToTalukas(dataset.districts, talukas) : []),
+    [dataset, talukas]
+  );
+
   const value = useMemo<Ctx>(
     () => ({
       dataset,
+      units,
+      talukas,
       sugarMills,
       loading,
       error,
@@ -123,6 +148,8 @@ export function DataProvider({ children }: { children: ReactNode }) {
     }),
     [
       dataset,
+      units,
+      talukas,
       sugarMills,
       loading,
       error,
