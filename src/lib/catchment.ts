@@ -1,5 +1,5 @@
 import type { AccessFactors, District, FeedstockId, FeedstockMeta, LocationSel } from "./types";
-import { haversineKm, transportKm } from "./geo";
+import { transportKm } from "./geo";
 
 export type CatchmentDistrict = District & {
   distanceKm: number;
@@ -61,30 +61,6 @@ function surplusFor(d: District, filter: FeedstockId[] | null) {
     total += v;
   }
   return { selected, total };
-}
-
-export type RegionPoint = { id: string; name: string; state: string; lat: number; lon: number; surplus: number };
-
-/**
- * Surplus of every district within a straight-line window around the origin.
- * Used only for map context (heat map), independent of the catchment radius.
- */
-export function regionSurplus(
-  districts: District[],
-  origin: { lat: number; lon: number },
-  windowKm: number,
-  filter: FeedstockId[] | null,
-  earthRadiusKm?: number
-): RegionPoint[] {
-  const out: RegionPoint[] = [];
-  for (const d of districts) {
-    if (!Number.isFinite(d.lat) || !Number.isFinite(d.lon)) continue;
-    if (haversineKm(origin.lat, origin.lon, d.lat, d.lon, earthRadiusKm) > windowKm) continue;
-    const { total } = surplusFor(d, filter);
-    if (total <= 0) continue;
-    out.push({ id: d.id, name: d.district, state: d.state, lat: d.lat, lon: d.lon, surplus: total });
-  }
-  return out;
 }
 
 /** Herfindahl–Hirschman index on district share (0–1). */

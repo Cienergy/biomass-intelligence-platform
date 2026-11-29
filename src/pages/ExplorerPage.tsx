@@ -12,7 +12,7 @@ import { LocationPicker } from "../components/LocationPicker";
 import { CatchmentMap } from "../components/CatchmentMap";
 import { ErrorBoundary } from "../components/ErrorBoundary";
 import { useData } from "../lib/DataContext";
-import { buildCatchment, regionSurplus } from "../lib/catchment";
+import { buildCatchment } from "../lib/catchment";
 import { optimiseRadius } from "../lib/optimiser";
 import { analyseSugarMills } from "../lib/sugarMills";
 import { areaLabel } from "../lib/talukas";
@@ -61,14 +61,6 @@ export function ExplorerPage() {
       factors,
     });
   }, [dataset, units, location, roadFactor, filter, factors]);
-
-  // Heat map context: always show a wide window so a small catchment is not a single blob.
-  const regionPoints = useMemo(() => {
-    if (!dataset || !catchment) return [];
-    const geoRadius = catchment.radiusKm / Math.max(catchment.roadFactor, 0.01);
-    const windowKm = Math.max(geoRadius * 2, 250);
-    return regionSurplus(units, catchment.origin, windowKm, filter, dataset.defaults.earthRadiusKm);
-  }, [dataset, units, catchment, filter]);
 
   const millSupply = useMemo(() => {
     if (!catchment || !dataset || !sugarMills) return null;
@@ -132,7 +124,6 @@ export function ExplorerPage() {
             radiusKm={catchment.radiusKm}
             roadFactor={catchment.roadFactor}
             districts={catchment.districts}
-            regionPoints={regionPoints}
             selectedDistrictId={focusDistrict}
             onSelectDistrict={setFocusDistrict}
             height={540}
