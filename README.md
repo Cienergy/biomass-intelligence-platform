@@ -16,7 +16,7 @@ Technology-agnostic: pellets, briquettes, CBG, boilers, biochar, gasification, i
 6. **Supply security score** — 0–100 with risk callouts  
 7. **Site comparison** — weighted ranking  
 8. **Interactive map** — facility, radius, district intensity  
-9. **Blend & application** — quantity + quality gates  
+9. **Sugar mills** — mills in the catchment with bagasse, press mud and cane trash surplus  
 10. **Opportunity report** — printable HTML/PDF  
 
 ## Data
@@ -37,5 +37,5 @@ https://cienergy.github.io/biomass-intelligence-platform/
 
 ## Architecture notes
 
-- Modular TypeScript engines under `src/lib/` (catchment, optimiser, security, blend, compare, report)
+- Modular TypeScript engines under `src/lib/` (catchment, optimiser, security, sugar mills, compare, report)
 - Designed to later plug in GIS boundaries, village biomass, road-network distances, seasonal layers, and proprietary overlays without rewriting the UI flow

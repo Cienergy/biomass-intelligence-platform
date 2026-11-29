@@ -1,8 +1,16 @@
 import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
-import type { AccessFactors, ApplicationReq, CompareWeights, Dataset, FeedstockId, LocationSel } from "./types";
+import type {
+  AccessFactors,
+  CompareWeights,
+  Dataset,
+  FeedstockId,
+  LocationSel,
+  SugarMillData,
+} from "./types";
 
 type Ctx = {
   dataset: Dataset | null;
+  sugarMills: SugarMillData | null;
   loading: boolean;
   error: string | null;
   location: LocationSel;
@@ -15,8 +23,6 @@ type Ctx = {
   setFeedstockFilter: (ids: FeedstockId[]) => void;
   factors: AccessFactors;
   setFactors: (f: AccessFactors) => void;
-  application: ApplicationReq;
-  setApplication: (a: ApplicationReq) => void;
   compareWeights: CompareWeights;
   setCompareWeights: (w: CompareWeights) => void;
   savedSites: { id: string; label: string; location: LocationSel; radiusKm: number }[];
@@ -26,16 +32,9 @@ type Ctx = {
 
 const DataCtx = createContext<Ctx | null>(null);
 
-const defaultApp: ApplicationReq = {
-  requiredKtpa: 100,
-  maxMoisturePct: 20,
-  minGcvKcalPerKg: 3000,
-  maxAshPct: 15,
-  preferredFeedstocks: [],
-};
-
 export function DataProvider({ children }: { children: ReactNode }) {
   const [dataset, setDataset] = useState<Dataset | null>(null);
+  const [sugarMills, setSugarMills] = useState<SugarMillData | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [location, setLocation] = useState<LocationSel>({ mode: "district", districtId: "Haryana|Hisar" });
@@ -47,7 +46,6 @@ export function DataProvider({ children }: { children: ReactNode }) {
     competingUseFactor: 0.85,
     logisticsAccessFactor: 0.9,
   });
-  const [application, setApplication] = useState<ApplicationReq>(defaultApp);
   const [compareWeights, setCompareWeights] = useState<CompareWeights>({
     surplus: 25,
     accessible: 20,
@@ -78,11 +76,21 @@ export function DataProvider({ children }: { children: ReactNode }) {
       })
       .catch((e) => setError(String(e)))
       .finally(() => setLoading(false));
+
+    // Sugar mills are optional: the explorer still works if this file is missing.
+    fetch(`${import.meta.env.BASE_URL}data/sugar_mills.json`)
+      .then((r) => {
+        if (!r.ok) throw new Error(`sugar_mills.json ${r.status}`);
+        return r.json();
+      })
+      .then((d: SugarMillData) => setSugarMills(d))
+      .catch(() => setSugarMills(null));
   }, []);
 
   const value = useMemo<Ctx>(
     () => ({
       dataset,
+      sugarMills,
       loading,
       error,
       location,
@@ -95,8 +103,6 @@ export function DataProvider({ children }: { children: ReactNode }) {
       setFeedstockFilter,
       factors,
       setFactors,
-      application,
-      setApplication,
       compareWeights,
       setCompareWeights,
       savedSites,
@@ -118,6 +124,7 @@ export function DataProvider({ children }: { children: ReactNode }) {
     }),
     [
       dataset,
+      sugarMills,
       loading,
       error,
       location,
@@ -125,7 +132,6 @@ export function DataProvider({ children }: { children: ReactNode }) {
       roadFactor,
       feedstockFilter,
       factors,
-      application,
       compareWeights,
       savedSites,
     ]

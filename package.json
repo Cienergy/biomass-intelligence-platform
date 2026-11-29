@@ -4,7 +4,7 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "data": "node scripts/parse-excel.mjs",
+    "data": "node scripts/parse-excel.mjs && node scripts/build-sugar-mills.mjs",
     "dev": "vite",
     "build": "npm run data && tsc -b && vite build",
     "build:gh": "npm run data && tsc -b && VITE_BASE=/biomass-intelligence-platform/ vite build",

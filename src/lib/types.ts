@@ -59,12 +59,36 @@ export type AccessFactors = {
   logisticsAccessFactor: number;
 };
 
-export type ApplicationReq = {
-  requiredKtpa: number;
-  maxMoisturePct: number;
-  minGcvKcalPerKg: number;
-  maxAshPct: number;
-  preferredFeedstocks: FeedstockId[];
+export type SugarMill = {
+  id: string;
+  state: string;
+  factory: string;
+  shortName: string;
+  districtId: string;
+  district: string;
+  /** District text as printed in the source list (older spellings possible). */
+  sourceDistrict: string;
+  taluka: string;
+  /** District HQ point of the district the mill sits in. */
+  lat: number;
+  lon: number;
+  ratedTcd: number;
+  caneKtpa: number;
+  bagasseSurplusKtpa: number;
+  pressMudKtpa: number;
+  caneTrashSurplusKtpa: number;
+  /** "reported" crush from a state workbook, or "estimated" from rated TCD. */
+  basis: "reported" | "estimated";
+};
+
+export type SugarMillData = {
+  version: number;
+  generatedAt: string;
+  source: string;
+  notes: string[];
+  totals: { mills: number; placed: number; unplaced: number; inactive: number };
+  byState: Record<string, number>;
+  mills: SugarMill[];
 };
 
 export type CompareWeights = {

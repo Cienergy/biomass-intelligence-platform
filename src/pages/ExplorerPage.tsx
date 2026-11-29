@@ -15,12 +15,12 @@ import { useData } from "../lib/DataContext";
 import { buildCatchment } from "../lib/catchment";
 import { optimiseRadius } from "../lib/optimiser";
 import { supplySecurityScore } from "../lib/security";
-import { analyseBlend } from "../lib/blend";
-import type { FeedstockId } from "../lib/types";
+import { analyseSugarMills } from "../lib/sugarMills";
 
 export function ExplorerPage() {
   const {
     dataset,
+    sugarMills,
     loading,
     error,
     location,
@@ -29,8 +29,6 @@ export function ExplorerPage() {
     roadFactor,
     feedstockFilter,
     factors,
-    application,
-    setApplication,
   } = useData();
   const [focusDistrict, setFocusDistrict] = useState<string | null>(null);
   const filter = feedstockFilter.length ? feedstockFilter : null;
@@ -66,10 +64,10 @@ export function ExplorerPage() {
     return supplySecurityScore(catchment, dataset.feedstocks);
   }, [catchment, dataset]);
 
-  const blend = useMemo(() => {
-    if (!catchment || !dataset) return null;
-    return analyseBlend(catchment, dataset.feedstocks, application);
-  }, [catchment, dataset, application]);
+  const millSupply = useMemo(() => {
+    if (!catchment || !dataset || !sugarMills) return null;
+    return analyseSugarMills(catchment, sugarMills.mills, dataset.defaults.earthRadiusKm);
+  }, [catchment, dataset, sugarMills]);
 
   const focused = catchment?.districts.find((d) => d.id === focusDistrict) || null;
 
@@ -277,70 +275,46 @@ export function ExplorerPage() {
 
         <section className="panel">
           <header className="panel-head">
-            <h2>Application blend</h2>
-            <p>Quantity and quality gates</p>
+            <h2>Sugar mills</h2>
+            <p>Mill by-products inside the catchment</p>
           </header>
-          <div className="grid-2">
-            <label className="field">
-              <span>Required KTPA</span>
-              <input
-                type="number"
-                value={application.requiredKtpa}
-                onChange={(e) => setApplication({ ...application, requiredKtpa: Number(e.target.value) || 0 })}
-              />
-            </label>
-            <label className="field">
-              <span>Max moisture %</span>
-              <input
-                type="number"
-                value={application.maxMoisturePct}
-                onChange={(e) => setApplication({ ...application, maxMoisturePct: Number(e.target.value) || 0 })}
-              />
-            </label>
-            <label className="field">
-              <span>Min GCV</span>
-              <input
-                type="number"
-                value={application.minGcvKcalPerKg}
-                onChange={(e) => setApplication({ ...application, minGcvKcalPerKg: Number(e.target.value) || 0 })}
-              />
-            </label>
-            <label className="field">
-              <span>Max ash %</span>
-              <input
-                type="number"
-                value={application.maxAshPct}
-                onChange={(e) => setApplication({ ...application, maxAshPct: Number(e.target.value) || 0 })}
-              />
-            </label>
-          </div>
-          <div className="chips">
-            {dataset.feedstocks.map((f) => {
-              const on = application.preferredFeedstocks.includes(f.id);
-              return (
-                <button
-                  key={f.id}
-                  type="button"
-                  className={`chip ${on ? "active" : ""}`}
-                  onClick={() => {
-                    const next = on
-                      ? application.preferredFeedstocks.filter((x) => x !== f.id)
-                      : [...application.preferredFeedstocks, f.id as FeedstockId];
-                    setApplication({ ...application, preferredFeedstocks: next });
-                  }}
-                >
-                  {f.label.split(" /")[0]}
-                </button>
-              );
-            })}
-          </div>
-          {blend && (
+          {!sugarMills && <p className="muted">Sugar mill data could not be loaded.</p>}
+          {millSupply && (
             <>
-              <p className="blend-summary">
-                Blend {blend.totalKtpa} KTPA · moisture {blend.avgMoisture}% · GCV {blend.avgGcv} · ash {blend.avgAsh}%
-              </p>
+              <div className="mill-kpis">
+                <div>
+                  <span>Mills</span>
+                  <b>{millSupply.count}</b>
+                  <small>in {millSupply.districtCount} district{millSupply.districtCount === 1 ? "" : "s"}</small>
+                </div>
+                <div>
+                  <span>Crushing</span>
+                  <b>{millSupply.ratedTcd.toLocaleString("en-IN")}</b>
+                  <small>TCD</small>
+                </div>
+                <div>
+                  <span>Bagasse surplus</span>
+                  <b>{millSupply.bagasseSurplusKtpa}</b>
+                  <small>KTPA</small>
+                </div>
+                <div>
+                  <span>Press mud</span>
+                  <b>{millSupply.pressMudKtpa}</b>
+                  <small>KTPA</small>
+                </div>
+                <div>
+                  <span>Cane trash surplus</span>
+                  <b>{millSupply.caneTrashSurplusKtpa}</b>
+                  <small>KTPA</small>
+                </div>
+                <div>
+                  <span>Mill residue</span>
+                  <b>{millSupply.residueKtpa}</b>
+                  <small>KTPA</small>
+                </div>
+              </div>
               <ul className="rationale">
-                {blend.notes.map((n) => (
+                {millSupply.notes.map((n) => (
                   <li key={n}>{n}</li>
                 ))}
               </ul>
@@ -348,6 +322,55 @@ export function ExplorerPage() {
           )}
         </section>
       </div>
+
+      {millSupply && millSupply.count > 0 && (
+        <section className="panel">
+          <header className="panel-head">
+            <h2>Sugar mills in catchment</h2>
+            <p>Ranked by surplus residue · taluka as listed by the mill</p>
+          </header>
+          <div className="table-wrap tall">
+            <table>
+              <thead>
+                <tr>
+                  <th>Mill</th>
+                  <th>Taluka</th>
+                  <th>District</th>
+                  <th>State</th>
+                  <th>Distance</th>
+                  <th>Rated TCD</th>
+                  <th>Cane KTPA</th>
+                  <th>Bagasse</th>
+                  <th>Press mud</th>
+                  <th>Cane trash</th>
+                  <th>Total</th>
+                  <th>Crush</th>
+                </tr>
+              </thead>
+              <tbody>
+                {millSupply.mills.map((m) => (
+                  <tr key={m.id} className={m.districtId === focusDistrict ? "hi" : ""} onClick={() => setFocusDistrict(m.districtId)}>
+                    <td>{m.factory}</td>
+                    <td>{m.taluka || "—"}</td>
+                    <td>{m.district}</td>
+                    <td>{m.state}</td>
+                    <td>{m.distanceKm} km</td>
+                    <td>{m.ratedTcd.toLocaleString("en-IN")}</td>
+                    <td>{Number(m.caneKtpa.toFixed(1))}</td>
+                    <td>{Number(m.bagasseSurplusKtpa.toFixed(1))}</td>
+                    <td>{Number(m.pressMudKtpa.toFixed(1))}</td>
+                    <td>{Number(m.caneTrashSurplusKtpa.toFixed(1))}</td>
+                    <td>
+                      <b>{Number(m.residueKtpa.toFixed(1))}</b>
+                    </td>
+                    <td className="muted">{m.basis}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      )}
 
       <section className="panel">
         <header className="panel-head">

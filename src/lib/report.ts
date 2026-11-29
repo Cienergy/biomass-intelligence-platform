@@ -1,16 +1,16 @@
 import type { CatchmentResult } from "./catchment";
 import type { OptimiserResult } from "./optimiser";
 import type { SecurityResult } from "./security";
-import type { BlendOption } from "./blend";
+import type { SugarMillSupply } from "./sugarMills";
 
 export function buildReportHtml(opts: {
   catchment: CatchmentResult;
   security: SecurityResult;
   optimiser: OptimiserResult | null;
-  blend: BlendOption | null;
+  mills: SugarMillSupply | null;
   generatedAt: string;
 }) {
-  const { catchment: c, security: s, optimiser: o, blend: b, generatedAt } = opts;
+  const { catchment: c, security: s, optimiser: o, mills: m, generatedAt } = opts;
   const feedRows = c.feedstockTotals
     .map((f) => `<tr><td>${f.label}</td><td>${f.surplusKtpa}</td><td>${f.pct}%</td></tr>`)
     .join("");
@@ -21,6 +21,21 @@ export function buildReportHtml(opts: {
         `<tr><td>${d.district}</td><td>${d.state}</td><td>${d.distanceKm}</td><td>${d.selectedSurplusKtpa}</td><td>${d.pctOfCatchment}%</td></tr>`
     )
     .join("");
+  const millRows = (m?.mills || [])
+    .slice(0, 15)
+    .map(
+      (x) =>
+        `<tr><td>${x.factory}</td><td>${x.taluka || "—"}</td><td>${x.district}</td><td>${x.distanceKm}</td><td>${x.ratedTcd}</td><td>${x.residueKtpa}</td></tr>`
+    )
+    .join("");
+  const millSection = m
+    ? m.count > 0
+      ? `<p><b>${m.count}</b> sugar mills in <b>${m.districtCount}</b> districts, ${m.ratedTcd.toLocaleString("en-IN")} TCD rated crushing capacity.
+Surplus by-products: bagasse <b>${m.bagasseSurplusKtpa}</b> KTPA, press mud <b>${m.pressMudKtpa}</b> KTPA, cane trash <b>${m.caneTrashSurplusKtpa}</b> KTPA (total <b>${m.residueKtpa}</b> KTPA).</p>
+<table><thead><tr><th>Mill</th><th>Taluka</th><th>District</th><th>Distance km</th><th>Rated TCD</th><th>Residue KTPA</th></tr></thead><tbody>${millRows}</tbody></table>
+<p class="muted">${m.notes.join(" ")}</p>`
+      : `<p>No sugar mills have their district HQ inside this radius.</p>`
+    : `<p class="muted">Sugar mill data was not available when this report was generated.</p>`;
   const risks = s.risks.map((r) => `<li>${r}</li>`).join("");
   const rationale = (o?.rationale || []).map((r) => `<li>${r}</li>`).join("");
 
@@ -64,6 +79,9 @@ Realistically sourceable (× competing-use ${c.ladder.factors.competingUseFactor
 <h2>5. District contribution (top 25)</h2>
 <table><thead><tr><th>District</th><th>State</th><th>Distance km</th><th>Surplus KTPA</th><th>%</th></tr></thead><tbody>${distRows}</tbody></table>
 
+<h2>5b. Sugar mills in catchment</h2>
+${millSection}
+
 <h2>6. Optimal sourcing radius</h2>
 <p>Recommended: <b>${o?.recommendedKm ?? c.radiusKm} km</b></p>
 <ul>${rationale}</ul>
@@ -82,7 +100,7 @@ Realistically sourceable (× competing-use ${c.ladder.factors.competingUseFactor
 <li>Anchor offtake within the recommended ${o?.recommendedKm ?? c.radiusKm} km radius first.</li>
 <li>Prioritise top feedstocks while keeping single-feedstock share below ~50% where possible.</li>
 <li>Contract across multiple districts to reduce ${c.districts[0]?.district || "lead-district"} dependence.</li>
-${b ? `<li>Application blend covers ${b.totalKtpa} KTPA (${b.meetsQuantity && b.meetsSpecs ? "meets" : "partial"} specs).</li>` : ""}
+${m && m.count > 0 ? `<li>Engage the ${Math.min(m.count, 3)} largest sugar mills in the catchment first — together the catchment offers ${m.residueKtpa} KTPA of surplus bagasse, press mud and cane trash.</li>` : ""}
 </ul>
 <p class="muted">Screening model only — district HQ coordinates approximate; validate with field logistics and offtake surveys.</p>
 </body></html>`;

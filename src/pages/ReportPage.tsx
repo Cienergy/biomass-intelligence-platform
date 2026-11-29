@@ -3,11 +3,11 @@ import { useData } from "../lib/DataContext";
 import { buildCatchment } from "../lib/catchment";
 import { optimiseRadius } from "../lib/optimiser";
 import { supplySecurityScore } from "../lib/security";
-import { analyseBlend } from "../lib/blend";
+import { analyseSugarMills } from "../lib/sugarMills";
 import { buildReportHtml } from "../lib/report";
 
 export function ReportPage() {
-  const { dataset, location, radiusKm, roadFactor, feedstockFilter, factors, application } = useData();
+  const { dataset, sugarMills, location, radiusKm, roadFactor, feedstockFilter, factors } = useData();
   const filter = feedstockFilter.length ? feedstockFilter : null;
 
   const bundle = useMemo(() => {
@@ -32,9 +32,9 @@ export function ReportPage() {
       factors,
     });
     const security = supplySecurityScore(catchment, dataset.feedstocks);
-    const blend = analyseBlend(catchment, dataset.feedstocks, application);
-    return { catchment, optimiser, security, blend };
-  }, [dataset, location, radiusKm, roadFactor, filter, factors, application]);
+    const mills = sugarMills ? analyseSugarMills(catchment, sugarMills.mills, dataset.defaults.earthRadiusKm) : null;
+    return { catchment, optimiser, security, mills };
+  }, [dataset, sugarMills, location, radiusKm, roadFactor, filter, factors]);
 
   if (!dataset || !bundle) return <div className="state">Loading…</div>;
 

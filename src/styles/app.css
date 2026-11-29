@@ -217,7 +217,11 @@ tbody tr { cursor: pointer; }
 .sec-meta { display: flex; justify-content: space-between; font-size: 0.86rem; margin-bottom: 0.15rem; }
 .bar { height: 7px; background: #e6ede8; border-radius: 999px; overflow: hidden; }
 .bar i { display: block; height: 100%; background: var(--accent); border-radius: inherit; }
-.blend-summary { font-size: 0.9rem; color: var(--ink-dim); margin: 0.5rem 0; }
+.mill-kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.55rem; margin-bottom: 0.75rem; }
+.mill-kpis > div { background: #f6f8f7; border: 1px solid var(--line); border-radius: 10px; padding: 0.45rem 0.65rem; }
+.mill-kpis span { display: block; font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+.mill-kpis b { font-size: 1.15rem; letter-spacing: -0.02em; }
+.mill-kpis small { color: var(--muted); margin-left: 0.25rem; font-size: 0.78rem; }
 .state { padding: 2rem; color: var(--muted); }
 .state.error { color: #b42318; }
 .page { display: grid; gap: 0.85rem; }
