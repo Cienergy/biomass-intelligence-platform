@@ -8,6 +8,7 @@ import {
   LngLatBounds,
   setWorkerUrl,
   type GeoJSONSource,
+  type ImageSource,
   type MapMouseEvent,
   type MapGeoJSONFeature,
   type StyleSpecification,
@@ -85,6 +86,118 @@ function circlePolygon(lon: number, lat: number, radiusKm: number, steps = 72): 
   };
 }
 
+const BLANK_PNG =
+  "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg==";
+
+const HEAT_RAMP: [number, number, number, number, number][] = [
+  [0, 254, 243, 199, 0],
+  [0.12, 253, 224, 71, 0.5],
+  [0.4, 251, 146, 60, 0.72],
+  [0.7, 220, 38, 38, 0.82],
+  [1, 127, 29, 29, 0.92],
+];
+
+function rampColor(t: number): [number, number, number, number] {
+  for (let i = 1; i < HEAT_RAMP.length; i++) {
+    const [t1, r1, g1, b1, a1] = HEAT_RAMP[i];
+    if (t <= t1) {
+      const [t0, r0, g0, b0, a0] = HEAT_RAMP[i - 1];
+      const f = (t - t0) / (t1 - t0);
+      return [r0 + (r1 - r0) * f, g0 + (g1 - g0) * f, b0 + (b1 - b0) * f, a0 + (a1 - a0) * f];
+    }
+  }
+  const last = HEAT_RAMP[HEAT_RAMP.length - 1];
+  return [last[1], last[2], last[3], last[4]];
+}
+
+const mercY = (lat: number) => Math.log(Math.tan(Math.PI / 4 + (lat * Math.PI) / 360));
+const mercLat = (y: number) => (2 * Math.atan(Math.exp(y)) - Math.PI / 2) * (180 / Math.PI);
+
+/**
+ * Smooth surplus surface over the catchment, rendered to an image and clipped to the circle.
+ * Each area spreads a gaussian blob (wider than a taluka, so neighbours blend); pixels outside
+ * the circle stay fully transparent.
+ */
+function renderHeat(
+  origin: { lat: number; lon: number },
+  geoRadiusKm: number,
+  districts: CatchmentDistrict[],
+  max: number
+): { url: string; coordinates: [[number, number], [number, number], [number, number], [number, number]] } {
+  const N = 384;
+  const kmLat = 110.57;
+  const kmLon = 111.32 * Math.cos((origin.lat * Math.PI) / 180);
+  const dLat = geoRadiusKm / kmLat;
+  const dLon = geoRadiusKm / kmLon;
+  const west = origin.lon - dLon;
+  const east = origin.lon + dLon;
+  const north = origin.lat + dLat;
+  const south = origin.lat - dLat;
+  const yN = mercY(north);
+  const yS = mercY(south);
+
+  // Pixel -> km offsets from the facility (rows follow mercator, as MapLibre stretches the image).
+  const xKm = new Float32Array(N);
+  const yKm = new Float32Array(N);
+  for (let i = 0; i < N; i++) xKm[i] = (-1 + (2 * (i + 0.5)) / N) * geoRadiusKm;
+  for (let j = 0; j < N; j++) {
+    const lat = mercLat(yN + ((yS - yN) * (j + 0.5)) / N);
+    yKm[j] = (lat - origin.lat) * kmLat;
+  }
+
+  const sigma = Math.min(26, Math.max(7, geoRadiusKm * 0.14));
+  const reach = sigma * 3;
+  const field = new Float32Array(N * N);
+  for (const d of districts) {
+    if (!Number.isFinite(d.lat) || !Number.isFinite(d.lon)) continue;
+    const w = Math.min(1, d.selectedSurplusKtpa / max);
+    if (w <= 0) continue;
+    const ux = (d.lon - origin.lon) * kmLon;
+    const uy = (d.lat - origin.lat) * kmLat;
+    for (let j = 0; j < N; j++) {
+      const dy = yKm[j] - uy;
+      if (Math.abs(dy) > reach) continue;
+      for (let i = 0; i < N; i++) {
+        const dx = xKm[i] - ux;
+        if (Math.abs(dx) > reach) continue;
+        field[j * N + i] += w * Math.exp(-(dx * dx + dy * dy) / (2 * sigma * sigma));
+      }
+    }
+  }
+
+  const canvas = document.createElement("canvas");
+  canvas.width = N;
+  canvas.height = N;
+  const ctx = canvas.getContext("2d")!;
+  const img = ctx.createImageData(N, N);
+  const pxKm = (2 * geoRadiusKm) / N;
+  for (let j = 0; j < N; j++) {
+    for (let i = 0; i < N; i++) {
+      const dist = Math.hypot(xKm[i], yKm[j]);
+      const edge = Math.min(1, Math.max(0, (geoRadiusKm - dist) / (pxKm * 1.5)));
+      if (edge <= 0) continue;
+      const t = 1 - Math.exp(-1.1 * field[j * N + i]);
+      if (t < 0.02) continue;
+      const [r, g, b, a] = rampColor(t);
+      const k = (j * N + i) * 4;
+      img.data[k] = r;
+      img.data[k + 1] = g;
+      img.data[k + 2] = b;
+      img.data[k + 3] = Math.round(255 * a * edge);
+    }
+  }
+  ctx.putImageData(img, 0, 0);
+  return {
+    url: canvas.toDataURL("image/png"),
+    coordinates: [
+      [west, north],
+      [east, north],
+      [east, south],
+      [west, south],
+    ],
+  };
+}
+
 function emptyFc(): FeatureCollection {
   return { type: "FeatureCollection", features: [] };
 }
@@ -109,45 +222,24 @@ function ensureOverlayLayers(map: MapLibreMap) {
   });
 
   map.addSource("districts", { type: "geojson", data: emptyFc() });
-  map.addSource("catchment-mask", { type: "geojson", data: emptyFc() });
-  // Heat is built only from the areas inside the catchment.
+  // Heat surface: drawn to a canvas and clipped to the catchment circle, so the rest of the
+  // basemap stays fully visible (see renderHeat).
+  map.addSource("heat-image", {
+    type: "image",
+    url: BLANK_PNG,
+    coordinates: [
+      [0, 1],
+      [1, 1],
+      [1, 0],
+      [0, 0],
+    ],
+  });
   map.addLayer(
     {
       id: "district-heat",
-      type: "heatmap",
-      source: "districts",
-      paint: {
-        // intensity = area surplus / top of the catchment scale (0..1); a small floor keeps low-surplus areas visible
-        // square-root scale so a mid-sized area is not washed out by one very large neighbour
-        "heatmap-weight": ["interpolate", ["linear"], ["sqrt", ["get", "intensity"]], 0, 0.1, 1, 1],
-        // MapLibre's heat kernel scales values down (~0.4x), so this needs to be well above 1
-        "heatmap-intensity": 1.3,
-        // pixel radius doubles per zoom level, so a blob stays ~35 km wide: wider than a taluka,
-        // so neighbouring talukas blend into a surface instead of separate dots
-        "heatmap-radius": ["interpolate", ["exponential", 2], ["zoom"], 4, 8, 9, 260, 11, 1000],
-        "heatmap-opacity": 0.85,
-        "heatmap-color": [
-          "interpolate",
-          ["linear"],
-          ["heatmap-density"],
-          0, "rgba(254,243,199,0)",
-          0.15, "rgba(253,224,71,0.55)",
-          0.4, "rgba(251,146,60,0.75)",
-          0.7, "rgba(220,38,38,0.85)",
-          1, "rgba(127,29,29,0.95)",
-        ],
-      },
-    },
-    "catchment-line"
-  );
-  // A heat blob is wider than the area it represents and would spill past the ring, so
-  // everything outside the circle is veiled to keep the heat strictly inside it.
-  map.addLayer(
-    {
-      id: "catchment-mask",
-      type: "fill",
-      source: "catchment-mask",
-      paint: { "fill-color": "#f3f5f3", "fill-opacity": 0.9 },
+      type: "raster",
+      source: "heat-image",
+      paint: { "raster-opacity": 1, "raster-fade-duration": 0, "raster-resampling": "linear" },
     },
     "catchment-line"
   );
@@ -191,30 +283,6 @@ function paintOverlay(map: MapLibreMap, state: OverlayState) {
   const geoRadiusKm = Math.max(1, radiusKm / Math.max(roadFactor, 0.01));
   const ring = circlePolygon(origin.lon, origin.lat, geoRadiusKm);
 
-  // World rectangle with the catchment circle cut out of it.
-  (map.getSource("catchment-mask") as GeoJSONSource).setData({
-    type: "FeatureCollection",
-    features: [
-      {
-        type: "Feature",
-        properties: {},
-        geometry: {
-          type: "Polygon",
-          coordinates: [
-            [
-              [-180, -85],
-              [180, -85],
-              [180, 85],
-              [-180, 85],
-              [-180, -85],
-            ],
-            [...ring.geometry.coordinates[0]].reverse(),
-          ],
-        },
-      },
-    ],
-  });
-
   (map.getSource("catchment-ring") as GeoJSONSource).setData({
     type: "FeatureCollection",
     features: [ring],
@@ -252,6 +320,9 @@ function paintOverlay(map: MapLibreMap, state: OverlayState) {
         geometry: { type: "Point" as const, coordinates: [d.lon, d.lat] },
       })),
   });
+
+  const heat = renderHeat(origin, geoRadiusKm, districts, max);
+  (map.getSource("heat-image") as ImageSource).updateImage({ url: heat.url, coordinates: heat.coordinates });
 
   const b = new LngLatBounds();
   b.extend([origin.lon, origin.lat]);
