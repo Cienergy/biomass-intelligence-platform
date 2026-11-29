@@ -96,5 +96,4 @@ export type CompareWeights = {
   accessible: number;
   diversity: number;
   proximity: number;
-  security: number;
 };

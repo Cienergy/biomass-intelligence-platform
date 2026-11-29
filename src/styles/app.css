@@ -169,6 +169,10 @@ button { cursor: pointer; }
 }
 .map-legend .dot.facility { background: var(--gold); border: 1px solid #14201a; }
 .map-legend .dot.district { background: #3b82f6; }
+.map-legend .ramp { display: inline-block; width: 72px; height: 9px; border-radius: 5px; vertical-align: middle; margin: 0 0.3rem; background: linear-gradient(90deg, #fde047, #f97316, #dc2626, #7f1d1d); }
+.map-toggle { position: absolute; top: 10px; left: 10px; z-index: 3; display: flex; background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 2px; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+.map-toggle button { border: 0; background: transparent; padding: 0.3rem 0.8rem; border-radius: 999px; font: inherit; font-size: 0.8rem; font-weight: 600; color: var(--ink-dim); cursor: pointer; }
+.map-toggle button.active { background: #14532d; color: #fff; }
 .map-legend .ring {
   border: 2px solid var(--accent); background: rgba(31,107,74,0.15); border-radius: 50%;
 }
@@ -198,7 +202,7 @@ button { cursor: pointer; }
 
 .grid-2-lg { display: grid; grid-template-columns: 1fr 1fr; gap: 0.85rem; margin-bottom: 0.85rem; }
 .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.65rem; margin-bottom: 0.65rem; }
-.grid-5 { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.65rem; }
+.grid-5 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.65rem; }
 
 .table-wrap { overflow: auto; }
 .table-wrap.tall { max-height: 380px; }

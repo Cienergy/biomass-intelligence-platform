@@ -47,11 +47,10 @@ export function DataProvider({ children }: { children: ReactNode }) {
     logisticsAccessFactor: 0.9,
   });
   const [compareWeights, setCompareWeights] = useState<CompareWeights>({
-    surplus: 25,
-    accessible: 20,
-    diversity: 15,
-    proximity: 15,
-    security: 25,
+    surplus: 35,
+    accessible: 25,
+    diversity: 20,
+    proximity: 20,
   });
   const [savedSites, setSavedSites] = useState<Ctx["savedSites"]>([]);
 

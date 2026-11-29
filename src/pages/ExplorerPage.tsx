@@ -14,7 +14,6 @@ import { ErrorBoundary } from "../components/ErrorBoundary";
 import { useData } from "../lib/DataContext";
 import { buildCatchment } from "../lib/catchment";
 import { optimiseRadius } from "../lib/optimiser";
-import { supplySecurityScore } from "../lib/security";
 import { analyseSugarMills } from "../lib/sugarMills";
 
 export function ExplorerPage() {
@@ -59,11 +58,6 @@ export function ExplorerPage() {
     });
   }, [dataset, location, roadFactor, filter, factors]);
 
-  const security = useMemo(() => {
-    if (!catchment || !dataset) return null;
-    return supplySecurityScore(catchment, dataset.feedstocks);
-  }, [catchment, dataset]);
-
   const millSupply = useMemo(() => {
     if (!catchment || !dataset || !sugarMills) return null;
     return analyseSugarMills(catchment, sugarMills.mills, dataset.defaults.earthRadiusKm);
@@ -73,7 +67,7 @@ export function ExplorerPage() {
 
   if (loading) return <div className="state">Loading district biomass dataset…</div>;
   if (error) return <div className="state error">{error}</div>;
-  if (!dataset || !catchment || !security || !optimiser) {
+  if (!dataset || !catchment || !optimiser) {
     return <div className="state">No catchment for this location. Pick a district above.</div>;
   }
 
@@ -105,11 +99,6 @@ export function ExplorerPage() {
               <span>Realistic</span>
               <b>{catchment.ladder.realisticKtpa}</b>
               <small>KTPA</small>
-            </div>
-            <div>
-              <span>Security</span>
-              <b>{security.score}</b>
-              <small>{security.grade}</small>
             </div>
             <button type="button" className="btn" onClick={() => setRadiusKm(optimiser.recommendedKm)}>
               Optimal {optimiser.recommendedKm} km
@@ -247,32 +236,7 @@ export function ExplorerPage() {
         </section>
       </div>
 
-      <div className="grid-2-lg">
-        <section className="panel">
-          <header className="panel-head">
-            <h2>Supply security · {security.score}/100</h2>
-            <p>{security.grade}</p>
-          </header>
-          <div className="sec-bars">
-            {security.components.map((c) => (
-              <div key={c.key} className="sec-row">
-                <div className="sec-meta">
-                  <span>{c.label}</span>
-                  <b>{Math.round(c.score)}</b>
-                </div>
-                <div className="bar">
-                  <i style={{ width: `${c.score}%` }} />
-                </div>
-              </div>
-            ))}
-          </div>
-          <ul className="risks">
-            {security.risks.map((r) => (
-              <li key={r}>{r}</li>
-            ))}
-          </ul>
-        </section>
-
+      <div>
         <section className="panel">
           <header className="panel-head">
             <h2>Sugar mills</h2>

@@ -1,16 +1,14 @@
 import type { CatchmentResult } from "./catchment";
 import type { OptimiserResult } from "./optimiser";
-import type { SecurityResult } from "./security";
 import type { SugarMillSupply } from "./sugarMills";
 
 export function buildReportHtml(opts: {
   catchment: CatchmentResult;
-  security: SecurityResult;
   optimiser: OptimiserResult | null;
   mills: SugarMillSupply | null;
   generatedAt: string;
 }) {
-  const { catchment: c, security: s, optimiser: o, mills: m, generatedAt } = opts;
+  const { catchment: c, optimiser: o, mills: m, generatedAt } = opts;
   const feedRows = c.feedstockTotals
     .map((f) => `<tr><td>${f.label}</td><td>${f.surplusKtpa}</td><td>${f.pct}%</td></tr>`)
     .join("");
@@ -36,7 +34,6 @@ Surplus by-products: bagasse <b>${m.bagasseSurplusKtpa}</b> KTPA, press mud <b>$
 <p class="muted">${m.notes.join(" ")}</p>`
       : `<p>No sugar mills have their district HQ inside this radius.</p>`
     : `<p class="muted">Sugar mill data was not available when this report was generated.</p>`;
-  const risks = s.risks.map((r) => `<li>${r}</li>`).join("");
   const rationale = (o?.rationale || []).map((r) => `<li>${r}</li>`).join("");
 
   return `<!doctype html>
@@ -44,7 +41,7 @@ Surplus by-products: bagasse <b>${m.bagasseSurplusKtpa}</b> KTPA, press mud <b>$
 <style>
   body{font-family:Georgia,serif;color:#1c2434;max-width:860px;margin:40px auto;padding:0 24px;line-height:1.5}
   h1{font-size:1.8rem;margin:0 0 .25rem} h2{margin-top:2rem;border-bottom:1px solid #ddd;padding-bottom:.35rem}
-  .muted{color:#64748b} .kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:1rem 0}
+  .muted{color:#64748b} .kpi{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:1rem 0}
   .kpi div{background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;padding:12px}
   .kpi b{display:block;font-size:1.25rem} table{width:100%;border-collapse:collapse;font-size:.92rem}
   th,td{border-bottom:1px solid #e2e8f0;padding:8px;text-align:left} th{font-size:.8rem;text-transform:uppercase;color:#64748b}
@@ -62,7 +59,6 @@ Catchment includes <b>${c.districtCount}</b> districts and <b>${c.feedstockCount
   <div><span class="muted">Surplus</span><b>${c.ladder.surplusKtpa} KTPA</b></div>
   <div><span class="muted">Accessible</span><b>${c.ladder.accessibleKtpa} KTPA</b></div>
   <div><span class="muted">Realistic</span><b>${c.ladder.realisticKtpa} KTPA</b></div>
-  <div><span class="muted">Security</span><b>${s.score}/100 · ${s.grade}</b></div>
 </div>
 
 <h2>2. Catchment map</h2>
@@ -89,13 +85,10 @@ ${millSection}
 <h2>7. Accessible biomass</h2>
 <p>${c.ladder.accessibleKtpa} KTPA accessible; ${c.ladder.realisticKtpa} KTPA realistically sourceable after competing uses.</p>
 
-<h2>8. Supply security score</h2>
-<p><b>${s.score}/100</b> (${s.grade}). Avg distance ${c.avgDistanceKm} km · max ${c.maxDistanceKm} km · concentration HHI ${c.concentrationHhi}.</p>
+<h2>8. Haul distance and concentration</h2>
+<p>Avg distance ${c.avgDistanceKm} km · max ${c.maxDistanceKm} km · concentration HHI ${c.concentrationHhi}.</p>
 
-<h2>9. Key risks</h2>
-<ul>${risks}</ul>
-
-<h2>10. Recommended sourcing strategy</h2>
+<h2>9. Recommended sourcing strategy</h2>
 <ul>
 <li>Anchor offtake within the recommended ${o?.recommendedKm ?? c.radiusKm} km radius first.</li>
 <li>Prioritise top feedstocks while keeping single-feedstock share below ~50% where possible.</li>

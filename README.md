@@ -2,7 +2,7 @@
 
 Premium screening tool for biomass sourcing locations across India.
 
-> If I establish a biomass-consuming facility here, how much biomass can I realistically source, from where, at what distance, and with what supply security?
+> If I establish a biomass-consuming facility here, how much biomass can I realistically source, from where, at what distance, and with which sugar mills nearby?
 
 Technology-agnostic: pellets, briquettes, CBG, boilers, biochar, gasification, industrial heat.
 
@@ -13,7 +13,7 @@ Technology-agnostic: pellets, briquettes, CBG, boilers, biochar, gasification, i
 3. **Biomass ladder** — Theoretical/Surplus → Accessible → Realistically sourceable  
 4. **Feedstock intelligence** — 8 residues + moisture/GCV/ash/seasonality  
 5. **Catchment optimiser** — recommends radius with rationale  
-6. **Supply security score** — 0–100 with risk callouts  
+6. **Haul distance & concentration** — average/max haul and HHI in the report  
 7. **Site comparison** — weighted ranking  
 8. **Interactive map** — facility, radius, district intensity  
 9. **Sugar mills** — mills in the catchment with bagasse, press mud and cane trash surplus  
@@ -37,5 +37,5 @@ https://cienergy.github.io/biomass-intelligence-platform/
 
 ## Architecture notes
 
-- Modular TypeScript engines under `src/lib/` (catchment, optimiser, security, sugar mills, compare, report)
+- Modular TypeScript engines under `src/lib/` (catchment, optimiser, sugar mills, compare, report)
 - Designed to later plug in GIS boundaries, village biomass, road-network distances, seasonal layers, and proprietary overlays without rewriting the UI flow

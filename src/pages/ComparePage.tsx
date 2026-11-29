@@ -3,7 +3,6 @@ import { Link } from "react-router-dom";
 import { useData } from "../lib/DataContext";
 import { buildCatchment } from "../lib/catchment";
 import { optimiseRadius } from "../lib/optimiser";
-import { supplySecurityScore } from "../lib/security";
 import { rankSites, type SiteSnapshot } from "../lib/compare";
 
 export function ComparePage() {
@@ -46,12 +45,10 @@ export function ComparePage() {
           feedstockFilter: filter,
           factors,
         });
-        const security = supplySecurityScore(catchment, dataset.feedstocks);
         return {
           id: s.id,
           label: s.label,
           catchment,
-          security,
           optimalRadiusKm: opt?.recommendedKm ?? s.radiusKm,
         };
       })
@@ -88,7 +85,6 @@ export function ComparePage() {
                 ["accessible", "Accessible"],
                 ["diversity", "Diversity"],
                 ["proximity", "Proximity"],
-                ["security", "Security"],
               ] as const
             ).map(([key, label]) => (
               <label key={key}>
@@ -122,7 +118,6 @@ export function ComparePage() {
                   <th>Avg km</th>
                   <th>Max km</th>
                   <th>HHI</th>
-                  <th>Security</th>
                   <th>Optimal r</th>
                   <th>Score</th>
                   <th />
@@ -141,9 +136,6 @@ export function ComparePage() {
                     <td>{s.catchment.avgDistanceKm}</td>
                     <td>{s.catchment.maxDistanceKm}</td>
                     <td>{s.catchment.concentrationHhi}</td>
-                    <td>
-                      {s.security.score} · {s.security.grade}
-                    </td>
                     <td>{s.optimalRadiusKm} km</td>
                     <td>{s.composite}</td>
                     <td>

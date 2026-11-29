@@ -129,23 +129,64 @@ function ensureOverlayLayers(map: MapLibreMap) {
   });
 
   map.addSource("districts", { type: "geojson", data: emptyFc() });
+  // Heat layer sits under the ring/facility so the catchment edge stays readable.
+  map.addLayer(
+    {
+      id: "district-heat",
+      type: "heatmap",
+      source: "districts",
+      paint: {
+        // intensity = district surplus / catchment max (0..1); a small floor keeps low-surplus districts visible
+        "heatmap-weight": ["interpolate", ["linear"], ["get", "intensity"], 0, 0.08, 1, 1],
+        "heatmap-intensity": 2.4,
+        "heatmap-radius": ["interpolate", ["linear"], ["zoom"], 4, 35, 6, 70, 8, 130, 10, 200],
+        "heatmap-opacity": 0.85,
+        "heatmap-color": [
+          "interpolate",
+          ["linear"],
+          ["heatmap-density"],
+          0, "rgba(254,243,199,0)",
+          0.15, "rgba(253,224,71,0.55)",
+          0.4, "rgba(251,146,60,0.75)",
+          0.7, "rgba(220,38,38,0.85)",
+          1, "rgba(127,29,29,0.95)",
+        ],
+      },
+    },
+    "catchment-fill"
+  );
   map.addLayer({
     id: "district-points",
     type: "circle",
     source: "districts",
     paint: {
-      "circle-radius": ["interpolate", ["linear"], ["get", "surplus"], 0, 7, 25, 10, 100, 14, 300, 18, 800, 22],
+      "circle-radius": 5,
       "circle-color": [
         "case",
         ["==", ["get", "selected"], 1],
-        "#ea580c",
-        ["interpolate", ["linear"], ["get", "intensity"], 0, "#38bdf8", 1, "#1d4ed8"],
+        "#2563eb",
+        ["interpolate", ["linear"], ["get", "intensity"], 0, "#fde047", 0.5, "#f97316", 1, "#b91c1c"],
       ],
       "circle-opacity": 0.95,
       "circle-stroke-color": "#ffffff",
-      "circle-stroke-width": 2,
+      "circle-stroke-width": 1.5,
     },
   });
+}
+
+export type MapView = "heat" | "bubbles";
+
+function applyView(map: MapLibreMap, view: MapView) {
+  if (!map.getLayer("district-heat") || !map.getLayer("district-points")) return;
+  map.setLayoutProperty("district-heat", "visibility", view === "heat" ? "visible" : "none");
+  map.setPaintProperty(
+    "district-points",
+    "circle-radius",
+    view === "heat"
+      ? 5
+      : ["interpolate", ["linear"], ["get", "surplus"], 0, 7, 25, 10, 100, 14, 300, 18, 800, 22]
+  );
+  map.setPaintProperty("district-points", "circle-stroke-width", view === "heat" ? 1.5 : 2);
 }
 
 function paintOverlay(map: MapLibreMap, state: OverlayState) {
@@ -215,6 +256,9 @@ export function CatchmentMap({
   const onSelectRef = useRef(onSelectDistrict);
   onSelectRef.current = onSelectDistrict;
   const [mapError, setMapError] = useState<string | null>(null);
+  const [view, setView] = useState<MapView>("heat");
+  const viewRef = useRef<MapView>("heat");
+  viewRef.current = view;
 
   useEffect(() => {
     if (!containerRef.current || mapRef.current) return;
@@ -262,6 +306,7 @@ export function CatchmentMap({
         });
         readyRef.current = true;
         if (pendingRef.current) paintOverlay(map, pendingRef.current);
+        applyView(map, viewRef.current);
         requestAnimationFrame(() => map.resize());
       };
 
@@ -289,12 +334,23 @@ export function CatchmentMap({
     if (readyRef.current || map.isStyleLoaded()) {
       try {
         paintOverlay(map, state);
+        applyView(map, viewRef.current);
         readyRef.current = true;
       } catch (err) {
         console.warn("overlay paint deferred", err);
       }
     }
   }, [origin, radiusKm, roadFactor, districts, selectedDistrictId]);
+
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !readyRef.current) return;
+    try {
+      applyView(map, view);
+    } catch (err) {
+      console.warn("view switch failed", err);
+    }
+  }, [view]);
 
   return (
     <div className="map-shell" style={{ height }}>
@@ -303,12 +359,20 @@ export function CatchmentMap({
       ) : (
         <div ref={containerRef} className="map-canvas" />
       )}
+      <div className="map-toggle" role="group" aria-label="Map style">
+        <button type="button" className={view === "heat" ? "active" : ""} onClick={() => setView("heat")}>
+          Heat map
+        </button>
+        <button type="button" className={view === "bubbles" ? "active" : ""} onClick={() => setView("bubbles")}>
+          Bubbles
+        </button>
+      </div>
       <div className="map-legend">
         <span>
           <i className="dot facility" /> Facility
         </span>
-        <span>
-          <i className="dot district" /> District HQ (size = surplus)
+        <span className="scale">
+          Low <i className="ramp" /> High surplus{view === "bubbles" ? " (size + colour)" : ""}
         </span>
         <span>
           <i className="ring" /> Catchment (~{Math.round(radiusKm / Math.max(roadFactor, 0.01))} km geo)
