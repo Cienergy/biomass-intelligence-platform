@@ -1,24 +1,7 @@
 import { useEffect, useRef, useState } from "react";
-import {
-  Map as MapLibreMap,
-  NavigationControl,
-  ScaleControl,
-  Popup,
-  Marker,
-  LngLatBounds,
-  setWorkerUrl,
-  type GeoJSONSource,
-  type ImageSource,
-  type MapMouseEvent,
-  type MapGeoJSONFeature,
-  type StyleSpecification,
-} from "maplibre-gl";
-import "maplibre-gl/dist/maplibre-gl.css";
+import * as L from "leaflet";
+import "leaflet/dist/leaflet.css";
 import type { CatchmentDistrict } from "../lib/catchment";
-import type { Feature, FeatureCollection, Point, Polygon } from "geojson";
-
-// Worker + shared must be served as sibling files (see vite copy-maplibre-worker plugin).
-setWorkerUrl(`${import.meta.env.BASE_URL}maplibre/maplibre-gl-worker.mjs`);
 
 type Props = {
   origin: { lat: number; lon: number; label: string };
@@ -38,30 +21,94 @@ type OverlayState = {
   selectedDistrictId?: string | null;
 };
 
-function cartoStyle(): StyleSpecification {
-  const key = (import.meta.env.VITE_CARTO_API_KEY as string | undefined)?.trim();
-  const q = key ? `?key=${encodeURIComponent(key)}` : "";
-  const path = `rastertiles/voyager/{z}/{x}/{y}.png${q}`;
-  return {
-    version: 8,
-    sources: {
-      carto: {
-        type: "raster",
-        tiles: [
-          `https://a.basemaps.cartocdn.com/${path}`,
-          `https://b.basemaps.cartocdn.com/${path}`,
-          `https://c.basemaps.cartocdn.com/${path}`,
-        ],
-        tileSize: 256,
-        attribution:
-          '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>',
-      },
-    },
-    layers: [{ id: "carto", type: "raster", source: "carto" }],
-  };
+type Overlay = {
+  heat: L.ImageOverlay | null;
+  ring: L.Polygon | null;
+  points: L.LayerGroup;
+  facility: L.Marker;
+};
+
+export type MapView = "heat" | "bubbles";
+
+// t, r, g, b, a. Alpha stays low so place names under the shade stay readable.
+const HEAT_RAMP: [number, number, number, number, number][] = [
+  [0, 220, 252, 231, 0],
+  [0.12, 167, 243, 208, 0.2],
+  [0.4, 52, 211, 153, 0.3],
+  [0.7, 22, 163, 74, 0.38],
+  [1, 20, 83, 45, 0.46],
+];
+
+const MARKER_RAMP: [number, number, number, number][] = [
+  [0, 187, 247, 208],
+  [0.5, 34, 197, 94],
+  [1, 20, 83, 45],
+];
+
+const BUBBLE_STOPS: [number, number][] = [
+  [0, 7],
+  [25, 10],
+  [100, 14],
+  [300, 18],
+  [800, 22],
+];
+
+const facilityIcon = L.divIcon({
+  className: "facility-pin",
+  iconSize: [24, 24],
+  iconAnchor: [12, 12],
+});
+
+const surplusByMarker = new WeakMap<L.CircleMarker, number>();
+
+function rampSample<T extends number[]>(stops: T[], t: number): T {
+  for (let i = 1; i < stops.length; i++) {
+    if (t <= stops[i][0]) {
+      const a = stops[i - 1];
+      const b = stops[i];
+      const f = (t - a[0]) / (b[0] - a[0]);
+      const out = [t] as unknown as T;
+      for (let k = 1; k < a.length; k++) out[k] = a[k] + (b[k] - a[k]) * f;
+      return out;
+    }
+  }
+  return stops[stops.length - 1];
 }
 
-function circlePolygon(lon: number, lat: number, radiusKm: number, steps = 72): Feature<Polygon> {
+function rampColor(t: number): [number, number, number, number] {
+  const [, r, g, b, a] = rampSample(HEAT_RAMP, t);
+  return [r, g, b, a];
+}
+
+function markerGreen(t: number): string {
+  const [, r, g, b] = rampSample(MARKER_RAMP, t);
+  return `rgb(${Math.round(r)}, ${Math.round(g)}, ${Math.round(b)})`;
+}
+
+function bubbleRadius(surplus: number): number {
+  const [, radius] = rampSample(BUBBLE_STOPS, surplus);
+  return radius;
+}
+
+function esc(value: string): string {
+  return value.replace(/[&<>"']/g, (ch) => {
+    const map: Record<string, string> = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
+    return map[ch];
+  });
+}
+
+function cartoTiles(): L.TileLayer {
+  const key = (import.meta.env.VITE_CARTO_API_KEY as string | undefined)?.trim();
+  const q = key ? `?key=${encodeURIComponent(key)}` : "";
+  return L.tileLayer(`https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png${q}`, {
+    subdomains: "abc",
+    maxZoom: 20,
+    attribution:
+      'Leaflet · &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>',
+  });
+}
+
+function circleRing(lon: number, lat: number, radiusKm: number, steps = 72): [number, number][] {
   const coords: [number, number][] = [];
   const earth = 6371;
   for (let i = 0; i <= steps; i++) {
@@ -73,57 +120,26 @@ function circlePolygon(lon: number, lat: number, radiusKm: number, steps = 72): 
     const lat2 = Math.asin(Math.sin(lat1) * Math.cos(ang) + Math.cos(lat1) * Math.sin(ang) * Math.cos(br));
     const lon2 =
       lon1 +
-      Math.atan2(
-        Math.sin(br) * Math.sin(ang) * Math.cos(lat1),
-        Math.cos(ang) - Math.sin(lat1) * Math.sin(lat2)
-      );
-    coords.push([(lon2 * 180) / Math.PI, (lat2 * 180) / Math.PI]);
+      Math.atan2(Math.sin(br) * Math.sin(ang) * Math.cos(lat1), Math.cos(ang) - Math.sin(lat1) * Math.sin(lat2));
+    coords.push([(lat2 * 180) / Math.PI, (lon2 * 180) / Math.PI]);
   }
-  return {
-    type: "Feature",
-    properties: {},
-    geometry: { type: "Polygon", coordinates: [coords] },
-  };
-}
-
-const BLANK_PNG =
-  "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg==";
-
-const HEAT_RAMP: [number, number, number, number, number][] = [
-  [0, 254, 243, 199, 0],
-  [0.12, 253, 224, 71, 0.5],
-  [0.4, 251, 146, 60, 0.72],
-  [0.7, 220, 38, 38, 0.82],
-  [1, 127, 29, 29, 0.92],
-];
-
-function rampColor(t: number): [number, number, number, number] {
-  for (let i = 1; i < HEAT_RAMP.length; i++) {
-    const [t1, r1, g1, b1, a1] = HEAT_RAMP[i];
-    if (t <= t1) {
-      const [t0, r0, g0, b0, a0] = HEAT_RAMP[i - 1];
-      const f = (t - t0) / (t1 - t0);
-      return [r0 + (r1 - r0) * f, g0 + (g1 - g0) * f, b0 + (b1 - b0) * f, a0 + (a1 - a0) * f];
-    }
-  }
-  const last = HEAT_RAMP[HEAT_RAMP.length - 1];
-  return [last[1], last[2], last[3], last[4]];
+  return coords;
 }
 
 const mercY = (lat: number) => Math.log(Math.tan(Math.PI / 4 + (lat * Math.PI) / 360));
 const mercLat = (y: number) => (2 * Math.atan(Math.exp(y)) - Math.PI / 2) * (180 / Math.PI);
 
 /**
- * Smooth surplus surface over the catchment, rendered to an image and clipped to the circle.
- * Each area spreads a gaussian blob (wider than a taluka, so neighbours blend); pixels outside
- * the circle stay fully transparent.
+ * Smooth surplus surface over the catchment, drawn to an image and clipped to the circle.
+ * Rows follow web mercator, which is how Leaflet stretches the image between the bounds.
+ * Pixels outside the circle stay fully transparent.
  */
 function renderHeat(
   origin: { lat: number; lon: number },
   geoRadiusKm: number,
   districts: CatchmentDistrict[],
   max: number
-): { url: string; coordinates: [[number, number], [number, number], [number, number], [number, number]] } {
+): { url: string; south: number; west: number; north: number; east: number } {
   const N = 384;
   const kmLat = 110.57;
   const kmLon = 111.32 * Math.cos((origin.lat * Math.PI) / 180);
@@ -136,7 +152,6 @@ function renderHeat(
   const yN = mercY(north);
   const yS = mercY(south);
 
-  // Pixel -> km offsets from the facility (rows follow mercator, as MapLibre stretches the image).
   const xKm = new Float32Array(N);
   const yKm = new Float32Array(N);
   for (let i = 0; i < N; i++) xKm[i] = (-1 + (2 * (i + 0.5)) / N) * geoRadiusKm;
@@ -168,7 +183,8 @@ function renderHeat(
   const canvas = document.createElement("canvas");
   canvas.width = N;
   canvas.height = N;
-  const ctx = canvas.getContext("2d")!;
+  const ctx = canvas.getContext("2d");
+  if (!ctx) return { url: "", south, west, north, east };
   const img = ctx.createImageData(N, N);
   const pxKm = (2 * geoRadiusKm) / N;
   for (let j = 0; j < N; j++) {
@@ -187,148 +203,116 @@ function renderHeat(
     }
   }
   ctx.putImageData(img, 0, 0);
-  return {
-    url: canvas.toDataURL("image/png"),
-    coordinates: [
-      [west, north],
-      [east, north],
-      [east, south],
-      [west, south],
-    ],
-  };
+  return { url: canvas.toDataURL("image/png"), south, west, north, east };
 }
 
-function emptyFc(): FeatureCollection {
-  return { type: "FeatureCollection", features: [] };
+function fitCatchment(map: L.Map, origin: Props["origin"], ring: [number, number][]) {
+  const container = map.getContainer();
+  if (!container.isConnected || container.offsetWidth === 0 || container.offsetHeight === 0) return;
+  const bounds = L.latLngBounds([origin.lat, origin.lon], [origin.lat, origin.lon]);
+  for (const latlng of ring) bounds.extend(latlng);
+  map.invalidateSize();
+  map.fitBounds(bounds, { padding: [48, 48], maxZoom: 9 });
 }
 
-const facilityMarkers = new WeakMap<MapLibreMap, Marker>();
-
-function ensureOverlayLayers(map: MapLibreMap) {
-  if (map.getSource("catchment-ring")) return;
-
-  map.addSource("catchment-ring", { type: "geojson", data: emptyFc() });
-  map.addLayer({
-    id: "catchment-fill",
-    type: "fill",
-    source: "catchment-ring",
-    paint: { "fill-color": "#15803d", "fill-opacity": 0.06 },
-  });
-  map.addLayer({
-    id: "catchment-line",
-    type: "line",
-    source: "catchment-ring",
-    paint: { "line-color": "#14532d", "line-width": 3, "line-opacity": 1 },
-  });
-
-  map.addSource("districts", { type: "geojson", data: emptyFc() });
-  // Heat surface: drawn to a canvas and clipped to the catchment circle, so the rest of the
-  // basemap stays fully visible (see renderHeat).
-  map.addSource("heat-image", {
-    type: "image",
-    url: BLANK_PNG,
-    coordinates: [
-      [0, 1],
-      [1, 1],
-      [1, 0],
-      [0, 0],
-    ],
-  });
-  map.addLayer(
-    {
-      id: "district-heat",
-      type: "raster",
-      source: "heat-image",
-      paint: { "raster-opacity": 1, "raster-fade-duration": 0, "raster-resampling": "linear" },
-    },
-    "catchment-line"
-  );
-  map.addLayer({
-    id: "district-points",
-    type: "circle",
-    source: "districts",
-    paint: {
-      "circle-radius": 5,
-      "circle-color": [
-        "case",
-        ["==", ["get", "selected"], 1],
-        "#2563eb",
-        ["interpolate", ["linear"], ["get", "intensity"], 0, "#fde047", 0.5, "#f97316", 1, "#b91c1c"],
-      ],
-      "circle-opacity": 0.95,
-      "circle-stroke-color": "#ffffff",
-      "circle-stroke-width": 1.5,
-    },
+function applyView(map: L.Map, overlay: Overlay, view: MapView) {
+  if (overlay.heat) {
+    if (view === "heat") {
+      if (!map.hasLayer(overlay.heat)) overlay.heat.addTo(map);
+    } else if (map.hasLayer(overlay.heat)) {
+      map.removeLayer(overlay.heat);
+    }
+  }
+  overlay.points.eachLayer((layer) => {
+    const marker = layer as L.CircleMarker;
+    const surplus = surplusByMarker.get(marker) ?? 0;
+    marker.setRadius(view === "heat" ? 5 : bubbleRadius(surplus));
+    marker.setStyle({ weight: view === "heat" ? 1.5 : 2 });
   });
 }
 
-export type MapView = "heat" | "bubbles";
-
-function applyView(map: MapLibreMap, view: MapView) {
-  if (!map.getLayer("district-heat") || !map.getLayer("district-points")) return;
-  map.setLayoutProperty("district-heat", "visibility", view === "heat" ? "visible" : "none");
-  map.setPaintProperty(
-    "district-points",
-    "circle-radius",
-    view === "heat"
-      ? 5
-      : ["interpolate", ["linear"], ["get", "surplus"], 0, 7, 25, 10, 100, 14, 300, 18, 800, 22]
-  );
-  map.setPaintProperty("district-points", "circle-stroke-width", view === "heat" ? 1.5 : 2);
-}
-
-function paintOverlay(map: MapLibreMap, state: OverlayState) {
-  ensureOverlayLayers(map);
+function paintOverlay(
+  map: L.Map,
+  overlay: Overlay,
+  state: OverlayState,
+  view: MapView,
+  onSelect: (id: string) => void,
+  popupForRef: { current: string | null },
+  suppressCloseRef: { current: boolean }
+) {
   const { origin, radiusKm, roadFactor, districts, selectedDistrictId } = state;
   const geoRadiusKm = Math.max(1, radiusKm / Math.max(roadFactor, 0.01));
-  const ring = circlePolygon(origin.lon, origin.lat, geoRadiusKm);
+  const ring = circleRing(origin.lon, origin.lat, geoRadiusKm);
 
-  (map.getSource("catchment-ring") as GeoJSONSource).setData({
-    type: "FeatureCollection",
-    features: [ring],
-  });
-  // Facility pin is a DOM marker: stacked circle layers above the heat layer made the heat disappear.
-  let marker = facilityMarkers.get(map);
-  if (!marker) {
-    const el = document.createElement("div");
-    el.className = "facility-pin";
-    marker = new Marker({ element: el }).setLngLat([origin.lon, origin.lat]).addTo(map);
-    facilityMarkers.set(map, marker);
+  if (!overlay.ring) {
+    overlay.ring = L.polygon(ring, {
+      color: "#14532d",
+      weight: 3,
+      opacity: 1,
+      fillColor: "#15803d",
+      fillOpacity: 0.06,
+      interactive: false,
+    }).addTo(map);
+  } else {
+    overlay.ring.setLatLngs(ring);
   }
-  marker.setLngLat([origin.lon, origin.lat]);
+  overlay.facility.setLatLng([origin.lat, origin.lon]);
 
   // One scale for heat and dots. The 95th percentile (not the single largest area) is the top,
   // so one huge whole-district row does not wash out the talukas around it.
   const values = districts.map((d) => d.selectedSurplusKtpa).sort((a, b) => a - b);
   const max = Math.max(1, values[Math.floor(0.95 * Math.max(values.length - 1, 0))] ?? 1);
-  (map.getSource("districts") as GeoJSONSource).setData({
-    type: "FeatureCollection",
-    features: districts
-      .filter((d) => Number.isFinite(d.lat) && Number.isFinite(d.lon))
-      .map((d) => ({
-        type: "Feature" as const,
-        properties: {
-          id: d.id,
-          name: d.taluka ? `${d.taluka} (${d.district})` : d.district,
-          state: d.state,
-          surplus: d.selectedSurplusKtpa,
-          distance: d.distanceKm,
-          pct: d.pctOfCatchment,
-          intensity: d.selectedSurplusKtpa / max,
-          selected: d.id === selectedDistrictId ? 1 : 0,
-        },
-        geometry: { type: "Point" as const, coordinates: [d.lon, d.lat] },
-      })),
-  });
+
+  overlay.points.clearLayers();
+  let reopen: L.CircleMarker | null = null;
+  for (const d of districts) {
+    if (!Number.isFinite(d.lat) || !Number.isFinite(d.lon)) continue;
+    const selected = d.id === selectedDistrictId;
+    const intensity = d.selectedSurplusKtpa / max;
+    const marker = L.circleMarker([d.lat, d.lon], {
+      radius: view === "heat" ? 5 : bubbleRadius(d.selectedSurplusKtpa),
+      color: "#ffffff",
+      weight: view === "heat" ? 1.5 : 2,
+      fillColor: selected ? "#2563eb" : markerGreen(intensity),
+      fillOpacity: 0.95,
+    });
+    surplusByMarker.set(marker, d.selectedSurplusKtpa);
+    const name = d.taluka ? `${d.taluka} (${d.district})` : d.district;
+    marker.bindPopup(
+      `<strong>${esc(name)}, ${esc(d.state)}</strong><br/>${d.selectedSurplusKtpa} KTPA · ${d.distanceKm} km · ${d.pctOfCatchment}%`,
+      { maxWidth: 260, closeButton: true }
+    );
+    marker.on("click", () => {
+      popupForRef.current = d.id;
+      onSelect(d.id);
+    });
+    marker.on("popupclose", () => {
+      if (!suppressCloseRef.current && popupForRef.current === d.id) popupForRef.current = null;
+    });
+    if (d.id === popupForRef.current) reopen = marker;
+    marker.on("mouseover", () => {
+      map.getContainer().style.cursor = "pointer";
+    });
+    marker.on("mouseout", () => {
+      map.getContainer().style.cursor = "";
+    });
+    marker.addTo(overlay.points);
+  }
+  reopen?.openPopup();
 
   const heat = renderHeat(origin, geoRadiusKm, districts, max);
-  (map.getSource("heat-image") as ImageSource).updateImage({ url: heat.url, coordinates: heat.coordinates });
+  if (heat.url) {
+    const bounds = L.latLngBounds([heat.south, heat.west], [heat.north, heat.east]);
+    if (!overlay.heat) {
+      overlay.heat = L.imageOverlay(heat.url, bounds, { opacity: 1, interactive: false, pane: "heat" });
+      if (view === "heat") overlay.heat.addTo(map);
+    } else {
+      overlay.heat.setUrl(heat.url);
+      overlay.heat.setBounds(bounds);
+    }
+  }
 
-  const b = new LngLatBounds();
-  b.extend([origin.lon, origin.lat]);
-  for (const c of ring.geometry.coordinates[0]) b.extend(c as [number, number]);
-  map.fitBounds(b, { padding: 48, maxZoom: 9, duration: 500 });
-  map.resize();
+  fitCatchment(map, origin, ring);
 }
 
 export function CatchmentMap({
@@ -341,12 +325,13 @@ export function CatchmentMap({
   height = 520,
 }: Props) {
   const containerRef = useRef<HTMLDivElement>(null);
-  const mapRef = useRef<MapLibreMap | null>(null);
-  const popupRef = useRef<Popup | null>(null);
-  const readyRef = useRef(false);
-  const pendingRef = useRef<OverlayState | null>(null);
+  const mapRef = useRef<L.Map | null>(null);
+  const overlayRef = useRef<Overlay | null>(null);
   const onSelectRef = useRef(onSelectDistrict);
   onSelectRef.current = onSelectDistrict;
+  const pendingRef = useRef<OverlayState | null>(null);
+  const popupForRef = useRef<string | null>(null);
+  const suppressCloseRef = useRef(false);
   const [mapError, setMapError] = useState<string | null>(null);
   const [view, setView] = useState<MapView>("heat");
   const viewRef = useRef<MapView>("heat");
@@ -354,66 +339,74 @@ export function CatchmentMap({
 
   useEffect(() => {
     if (!containerRef.current || mapRef.current) return;
-    let cancelled = false;
 
     try {
-      const map = new MapLibreMap({
-        container: containerRef.current,
-        style: cartoStyle(),
-        center: [origin.lon, origin.lat],
+      const map = L.map(containerRef.current, {
+        center: [origin.lat, origin.lon],
         zoom: 7,
-        attributionControl: { compact: true },
+        zoomControl: false,
+        attributionControl: true,
       });
-      map.addControl(new NavigationControl({ visualizePitch: false }), "top-right");
-      map.addControl(new ScaleControl({ unit: "metric" }), "bottom-left");
-      popupRef.current = new Popup({ closeButton: true, maxWidth: "260px" });
-      mapRef.current = map;
-      map.on("error", (e) => {
-        console.warn("map error", e.error);
-      });
+      L.control.zoom({ position: "topright" }).addTo(map);
+      L.control.scale({ imperial: false, position: "bottomleft" }).addTo(map);
+      cartoTiles().addTo(map);
+      map.createPane("heat");
+      const heatPane = map.getPane("heat");
+      if (heatPane) {
+        heatPane.style.zIndex = "350";
+        heatPane.style.pointerEvents = "none";
+      }
 
-      let wired = false;
-      const onReady = () => {
-        if (cancelled || wired) return;
-        wired = true;
-        ensureOverlayLayers(map);
-        map.on("mouseenter", "district-points", () => {
-          map.getCanvas().style.cursor = "pointer";
-        });
-        map.on("mouseleave", "district-points", () => {
-          map.getCanvas().style.cursor = "";
-        });
-        map.on("click", "district-points", (e: MapMouseEvent & { features?: MapGeoJSONFeature[] }) => {
-          const f = e.features?.[0];
-          if (!f?.properties || f.geometry.type !== "Point") return;
-          onSelectRef.current?.(String(f.properties.id));
-          const coords = (f.geometry as Point).coordinates as [number, number];
-          popupRef.current
-            ?.setLngLat(coords)
-            .setHTML(
-              `<strong>${f.properties.name}, ${f.properties.state}</strong><br/>${f.properties.surplus} KTPA · ${f.properties.distance} km · ${f.properties.pct}%`
-            )
-            .addTo(map);
-        });
-        readyRef.current = true;
-        if (pendingRef.current) paintOverlay(map, pendingRef.current);
-        applyView(map, viewRef.current);
-        requestAnimationFrame(() => map.resize());
+      const overlay: Overlay = {
+        heat: null,
+        ring: null,
+        points: L.layerGroup().addTo(map),
+        facility: L.marker([origin.lat, origin.lon], {
+          icon: facilityIcon,
+          interactive: false,
+          keyboard: false,
+        }).addTo(map),
       };
+      mapRef.current = map;
+      overlayRef.current = overlay;
 
-      map.on("load", onReady);
-      // Inline styles can be ready before 'load' listeners attach
-      if (map.isStyleLoaded()) onReady();
+      if (pendingRef.current) {
+        paintOverlay(
+          map,
+          overlay,
+          pendingRef.current,
+          viewRef.current,
+          (id) => onSelectRef.current?.(id),
+          popupForRef,
+          suppressCloseRef
+        );
+      }
+      requestAnimationFrame(() => {
+        if (mapRef.current !== map || !pendingRef.current) return;
+        try {
+          const geoRadiusKm = Math.max(
+            1,
+            pendingRef.current.radiusKm / Math.max(pendingRef.current.roadFactor, 0.01)
+          );
+          fitCatchment(
+            map,
+            pendingRef.current.origin,
+            circleRing(pendingRef.current.origin.lon, pendingRef.current.origin.lat, geoRadiusKm)
+          );
+        } catch (err) {
+          console.warn("map fit skipped", err);
+        }
+      });
     } catch (err) {
       setMapError(String(err));
     }
 
     return () => {
-      cancelled = true;
-      readyRef.current = false;
       mapRef.current?.remove();
       mapRef.current = null;
+      overlayRef.current = null;
     };
+    // The map is created once; later origin changes go through paintOverlay.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
@@ -421,26 +414,33 @@ export function CatchmentMap({
     const state: OverlayState = { origin, radiusKm, roadFactor, districts, selectedDistrictId };
     pendingRef.current = state;
     const map = mapRef.current;
-    if (!map) return;
-    if (readyRef.current || map.isStyleLoaded()) {
+    const overlay = overlayRef.current;
+    if (!map || !overlay) return;
+    try {
+      suppressCloseRef.current = true;
       try {
-        paintOverlay(map, state);
-        applyView(map, viewRef.current);
-        readyRef.current = true;
-      } catch (err) {
-        console.warn("overlay paint deferred", err);
+        paintOverlay(
+          map,
+          overlay,
+          state,
+          viewRef.current,
+          (id) => onSelectRef.current?.(id),
+          popupForRef,
+          suppressCloseRef
+        );
+      } finally {
+        suppressCloseRef.current = false;
       }
+    } catch (err) {
+      console.warn("overlay paint failed", err);
     }
   }, [origin, radiusKm, roadFactor, districts, selectedDistrictId]);
 
   useEffect(() => {
     const map = mapRef.current;
-    if (!map || !readyRef.current) return;
-    try {
-      applyView(map, view);
-    } catch (err) {
-      console.warn("view switch failed", err);
-    }
+    const overlay = overlayRef.current;
+    if (!map || !overlay) return;
+    applyView(map, overlay, view);
   }, [view]);
 
   return (
@@ -469,7 +469,6 @@ export function CatchmentMap({
           <i className="ring" /> Catchment (~{Math.round(radiusKm / Math.max(roadFactor, 0.01))} km geo)
         </span>
       </div>
-      <div className="map-credit">MapLibre · CARTO Voyager · OSM</div>
     </div>
   );
 }

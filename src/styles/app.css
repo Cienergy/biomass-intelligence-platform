@@ -157,9 +157,9 @@ button { cursor: pointer; }
 .kpi-inline small { color: var(--muted); margin-left: 0.2rem; font-size: 0.78rem; }
 
 .map-shell { position: relative; background: #e8eee9; }
-.map-canvas { width: 100%; height: 100%; }
+.map-canvas { position: relative; z-index: 0; width: 100%; height: 100%; }
 .map-legend {
-  position: absolute; left: 10px; top: 10px; z-index: 2;
+  position: absolute; left: 10px; top: 52px; z-index: 2;
   display: flex; flex-wrap: wrap; gap: 0.55rem;
   background: rgba(255,255,255,0.92); border: 1px solid var(--line);
   border-radius: 10px; padding: 0.4rem 0.65rem; font-size: 0.78rem; color: var(--ink-dim);
@@ -169,18 +169,16 @@ button { cursor: pointer; }
 }
 .map-legend .dot.facility { background: var(--gold); border: 1px solid #14201a; }
 .map-legend .dot.district { background: #3b82f6; }
-.map-legend .ramp { display: inline-block; width: 72px; height: 9px; border-radius: 5px; vertical-align: middle; margin: 0 0.3rem; background: linear-gradient(90deg, #fde047, #f97316, #dc2626, #7f1d1d); }
-.facility-pin { width: 18px; height: 18px; border-radius: 50%; background: #d4a017; border: 3px solid #111827; box-shadow: 0 0 0 5px rgba(196, 163, 90, 0.35); pointer-events: none; }
+.map-legend .ramp { display: inline-block; width: 72px; height: 9px; border-radius: 5px; vertical-align: middle; margin: 0 0.3rem; background: linear-gradient(90deg, rgba(167, 243, 208, 0.55), rgba(52, 211, 153, 0.7), rgba(22, 163, 74, 0.8), rgba(20, 83, 45, 0.85)); }
+.leaflet-div-icon.facility-pin {
+  background: #d4a017; border: 3px solid #111827; border-radius: 50%;
+  box-shadow: 0 0 0 5px rgba(196, 163, 90, 0.35); box-sizing: border-box; pointer-events: none;
+}
 .map-toggle { position: absolute; top: 10px; left: 10px; z-index: 3; display: flex; background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 2px; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
 .map-toggle button { border: 0; background: transparent; padding: 0.3rem 0.8rem; border-radius: 999px; font: inherit; font-size: 0.8rem; font-weight: 600; color: var(--ink-dim); cursor: pointer; }
 .map-toggle button.active { background: #14532d; color: #fff; }
 .map-legend .ring {
   border: 2px solid var(--accent); background: rgba(31,107,74,0.15); border-radius: 50%;
-}
-.map-credit {
-  position: absolute; right: 10px; bottom: 8px; z-index: 2;
-  font-size: 0.7rem; color: var(--muted);
-  background: rgba(255,255,255,0.85); padding: 0.15rem 0.4rem; border-radius: 6px;
 }
 .focus-bar {
   display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; align-items: center;
