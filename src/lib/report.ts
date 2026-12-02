@@ -1,14 +1,12 @@
 import type { CatchmentResult } from "./catchment";
-import type { OptimiserResult } from "./optimiser";
 import type { SugarMillSupply } from "./sugarMills";
 
 export function buildReportHtml(opts: {
   catchment: CatchmentResult;
-  optimiser: OptimiserResult | null;
   mills: SugarMillSupply | null;
   generatedAt: string;
 }) {
-  const { catchment: c, optimiser: o, mills: m, generatedAt } = opts;
+  const { catchment: c, mills: m, generatedAt } = opts;
   const feedRows = c.feedstockTotals
     .map((f) => `<tr><td>${f.label}</td><td>${f.surplusKtpa}</td><td>${f.pct}%</td></tr>`)
     .join("");
@@ -34,7 +32,6 @@ Surplus by-products: bagasse <b>${m.bagasseSurplusKtpa}</b> KTPA, press mud <b>$
 <p class="muted">${m.notes.join(" ")}</p>`
       : `<p>No sugar mills sit inside this radius.</p>`
     : `<p class="muted">Sugar mill data was not available when this report was generated.</p>`;
-  const rationale = (o?.rationale || []).map((r) => `<li>${r}</li>`).join("");
 
   return `<!doctype html>
 <html><head><meta charset="utf-8"/><title>Biomass Opportunity Report — ${c.origin.label}</title>
@@ -78,19 +75,15 @@ Realistically sourceable (× competing-use ${c.ladder.factors.competingUseFactor
 <h2>5b. Sugar mills in catchment</h2>
 ${millSection}
 
-<h2>6. Optimal sourcing radius</h2>
-<p>Recommended: <b>${o?.recommendedKm ?? c.radiusKm} km</b></p>
-<ul>${rationale}</ul>
-
-<h2>7. Accessible biomass</h2>
+<h2>6. Accessible biomass</h2>
 <p>${c.ladder.accessibleKtpa} KTPA accessible; ${c.ladder.realisticKtpa} KTPA realistically sourceable after competing uses.</p>
 
-<h2>8. Haul distance and concentration</h2>
+<h2>7. Haul distance and concentration</h2>
 <p>Avg distance ${c.avgDistanceKm} km · max ${c.maxDistanceKm} km · concentration HHI ${c.concentrationHhi}.</p>
 
-<h2>9. Recommended sourcing strategy</h2>
+<h2>8. Recommended sourcing strategy</h2>
 <ul>
-<li>Anchor offtake within the recommended ${o?.recommendedKm ?? c.radiusKm} km radius first.</li>
+<li>Anchor offtake within the selected ${c.radiusKm} km radius first.</li>
 <li>Prioritise top feedstocks while keeping single-feedstock share below ~50% where possible.</li>
 <li>Contract across multiple districts to reduce ${c.districts[0]?.taluka || c.districts[0]?.district || "lead-area"} dependence.</li>
 ${m && m.count > 0 ? `<li>Engage the ${Math.min(m.count, 3)} largest sugar mills in the catchment first — together the catchment offers ${m.residueKtpa} KTPA of surplus bagasse, press mud and cane trash.</li>` : ""}

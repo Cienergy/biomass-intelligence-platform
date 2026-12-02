@@ -5,7 +5,6 @@ export type SiteSnapshot = {
   id: string;
   label: string;
   catchment: CatchmentResult;
-  optimalRadiusKm: number;
 };
 
 export type RankedSite = SiteSnapshot & {

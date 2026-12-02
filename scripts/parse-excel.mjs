@@ -127,6 +127,49 @@ function main() {
     });
   }
 
+  // The CBG sheet left Dadra and Nagar Haveli blank. Silvassa is that
+  // district's headquarters. Fill it from published 2022-23 production
+  // using the surplus ratio this workbook implies against DES state totals:
+  // 0.180 t of straw or cane trash per tonne of crop, and 0.021 t of press
+  // mud per tonne of cane (Gujarat cane matches both exactly).
+  const silvassa = districts.find(
+    (d) => d.id === "The Dadra And Nagar Haveli And Daman And Diu|Dadra And Nagar Haveli"
+  );
+  if (silvassa) {
+    const ktpa = (tonnes, perTonne) => Math.round(tonnes * perTonne * 10) / 10000;
+    const riceT = 33038; // DES / UPAg, district kharif rice, 2022-23
+    const caneT = 30500; // PIB / DA&FW, Dadra and Nagar Haveli sugarcane, 2022-23 (30.50 thousand tonnes)
+    silvassa.district = "Dadra And Nagar Haveli (Silvassa)";
+    silvassa.feedstocks.paddy_straw = ktpa(riceT, 0.18);
+    silvassa.feedstocks.cane_trash = ktpa(caneT, 0.18);
+    silvassa.feedstocks.press_mud = ktpa(caneT, 0.021);
+    const total = Object.values(silvassa.feedstocks).reduce((s, v) => s + v, 0);
+    silvassa.totalSurplusKtpa = Math.round(total * 10000) / 10000;
+    const grid = XLSX.utils.sheet_to_json(dataSheet, { header: 1, defval: null, range: 2 });
+    const header = grid[0] || [];
+    const col = (name) => header.findIndex((h) => String(h || "").trim() === name);
+    for (let i = 1; i < grid.length; i++) {
+      if (grid[i][2] !== "Dadra And Nagar Haveli") continue;
+      const set = (name, value) => {
+        const c = col(name);
+        if (c < 0) return;
+        dataSheet[XLSX.utils.encode_cell({ r: 2 + i, c })] = { t: "n", v: value };
+      };
+      set("Paddy Straw (KTPA)", silvassa.feedstocks.paddy_straw);
+      set("Cane Trash (KTPA)", silvassa.feedstocks.cane_trash);
+      set("Press Mud (KTPA)", silvassa.feedstocks.press_mud);
+      const totalCol = header.findIndex((h) => String(h || "").toLowerCase().includes("total surplus"));
+      if (totalCol >= 0) {
+        dataSheet[XLSX.utils.encode_cell({ r: 2 + i, c: totalCol })] = {
+          t: "n",
+          v: silvassa.totalSurplusKtpa,
+        };
+      }
+      break;
+    }
+    XLSX.writeFile(wb, localXlsx);
+  }
+
   const assumptionsSheet = wb.Sheets.Assumptions;
   const arows = XLSX.utils.sheet_to_json(assumptionsSheet, { header: 1, defval: null });
   const cbgYield = {};
@@ -162,6 +205,7 @@ function main() {
     source: "Biomass_Radius_Finder_30_09_2026.xlsx",
     notes: [
       "Surplus KTPA by feedstock from DES APY 2022-23 basis (CBG Analysis workbook).",
+      "Dadra and Nagar Haveli (Silvassa) was blank in that sheet. Rice 33,038 t (DES district, 2022-23) and sugarcane 30,500 t (PIB, 2022-23) are converted at 0.180 t surplus straw or cane trash per tonne of crop and 0.021 t press mud per tonne of cane, the ratio this workbook implies against DES 2022-23 state totals.",
       "Coordinates are approximate district-HQ points (±10–20 km) — for screening, not final site selection.",
       "A district is included if its HQ falls inside the radius; FULL district surplus is counted.",
       "Distance = haversine × road factor (typical India road factor 1.2–1.4).",

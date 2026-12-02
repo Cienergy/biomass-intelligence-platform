@@ -2,7 +2,6 @@ import { useMemo } from "react";
 import { Link } from "react-router-dom";
 import { useData } from "../lib/DataContext";
 import { buildCatchment } from "../lib/catchment";
-import { optimiseRadius } from "../lib/optimiser";
 import { rankSites, type SiteSnapshot } from "../lib/compare";
 
 export function ComparePage() {
@@ -38,21 +37,10 @@ export function ComparePage() {
           factors,
         });
         if (!catchment) return null;
-        const opt = optimiseRadius({
-          sel: s.location,
-          districts: units,
-          originDistricts: dataset.districts,
-          feedstocks: dataset.feedstocks,
-          radiiKm: dataset.defaults.radiiKm,
-          roadFactor,
-          feedstockFilter: filter,
-          factors,
-        });
         return {
           id: s.id,
           label: s.label,
           catchment,
-          optimalRadiusKm: opt?.recommendedKm ?? s.radiusKm,
         };
       })
       .filter(Boolean) as SiteSnapshot[];
@@ -121,7 +109,6 @@ export function ComparePage() {
                   <th>Avg km</th>
                   <th>Max km</th>
                   <th>HHI</th>
-                  <th>Optimal r</th>
                   <th>Score</th>
                   <th />
                 </tr>
@@ -139,7 +126,6 @@ export function ComparePage() {
                     <td>{s.catchment.avgDistanceKm}</td>
                     <td>{s.catchment.maxDistanceKm}</td>
                     <td>{s.catchment.concentrationHhi}</td>
-                    <td>{s.optimalRadiusKm} km</td>
                     <td>{s.composite}</td>
                     <td>
                       <button type="button" className="linkish" onClick={() => removeSite(s.id)}>

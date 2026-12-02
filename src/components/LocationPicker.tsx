@@ -60,10 +60,10 @@ export function LocationPicker() {
   const suggestions = useMemo(() => {
     if (!dataset) return [];
     const q = districtQuery.trim().toLowerCase();
-    const pool = dataset.districts.filter((d) => d.state === stateName);
-    const list = q
-      ? pool.filter((d) => d.district.toLowerCase().includes(q))
-      : pool;
+    const inState = dataset.districts.filter((d) => d.state === stateName);
+    const matches = (d: { district: string }) => d.district.toLowerCase().includes(q);
+    const local = q ? inState.filter(matches) : inState;
+    const list = q && local.length === 0 ? dataset.districts.filter(matches) : local;
     return [...list].sort((a, b) => a.district.localeCompare(b.district)).slice(0, 30);
   }, [dataset, stateName, districtQuery]);
 
@@ -168,7 +168,10 @@ export function LocationPicker() {
                         onClick={() => pickDistrict(d.id)}
                       >
                         <strong>{d.district}</strong>
-                        <em>{d.totalSurplusKtpa} KTPA</em>
+                        <em>
+                          {d.totalSurplusKtpa} KTPA
+                          {d.state !== stateName ? ` · ${d.state}` : ""}
+                        </em>
                       </button>
                     </li>
                   ))}

@@ -1,7 +1,6 @@
 import { useMemo } from "react";
 import { useData } from "../lib/DataContext";
 import { buildCatchment } from "../lib/catchment";
-import { optimiseRadius } from "../lib/optimiser";
 import { analyseSugarMills } from "../lib/sugarMills";
 import { buildReportHtml } from "../lib/report";
 
@@ -22,18 +21,8 @@ export function ReportPage() {
       factors,
     });
     if (!catchment) return null;
-    const optimiser = optimiseRadius({
-      sel: location,
-      districts: units,
-      originDistricts: dataset.districts,
-      feedstocks: dataset.feedstocks,
-      radiiKm: dataset.defaults.radiiKm,
-      roadFactor,
-      feedstockFilter: filter,
-      factors,
-    });
     const mills = sugarMills ? analyseSugarMills(catchment, sugarMills.mills, dataset.defaults.earthRadiusKm) : null;
-    return { catchment, optimiser, mills };
+    return { catchment, mills };
   }, [dataset, units, sugarMills, location, radiusKm, roadFactor, filter, factors]);
 
   if (!dataset || !bundle) return <div className="state">Loading…</div>;
@@ -49,7 +38,7 @@ export function ReportPage() {
     w.document.close();
   };
 
-  const { catchment: c, optimiser: o } = bundle;
+  const { catchment: c } = bundle;
 
   return (
     <div className="page">
@@ -74,8 +63,8 @@ export function ReportPage() {
           </div>
         </div>
         <p>
-          Optimal radius recommendation: <b>{o?.recommendedKm} km</b>. Report includes location summary, availability
-          ladder, feedstock & district tables, sugar mills, optimiser rationale and sourcing strategy.
+          Report includes the location summary, availability ladder, feedstock and district tables, sugar mills, and
+          sourcing strategy for the selected {c.radiusKm} km radius.
         </p>
         <button type="button" className="btn" onClick={openReport}>
           Open printable report

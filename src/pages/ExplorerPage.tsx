@@ -13,7 +13,6 @@ import { CatchmentMap } from "../components/CatchmentMap";
 import { ErrorBoundary } from "../components/ErrorBoundary";
 import { useData } from "../lib/DataContext";
 import { buildCatchment } from "../lib/catchment";
-import { optimiseRadius } from "../lib/optimiser";
 import { analyseSugarMills } from "../lib/sugarMills";
 import { areaLabel } from "../lib/talukas";
 
@@ -26,7 +25,6 @@ export function ExplorerPage() {
     error,
     location,
     radiusKm,
-    setRadiusKm,
     roadFactor,
     feedstockFilter,
     factors,
@@ -48,20 +46,6 @@ export function ExplorerPage() {
     });
   }, [dataset, units, location, radiusKm, roadFactor, filter, factors]);
 
-  const optimiser = useMemo(() => {
-    if (!dataset) return null;
-    return optimiseRadius({
-      sel: location,
-      districts: units,
-      originDistricts: dataset.districts,
-      feedstocks: dataset.feedstocks,
-      radiiKm: dataset.defaults.radiiKm,
-      roadFactor,
-      feedstockFilter: filter,
-      factors,
-    });
-  }, [dataset, units, location, roadFactor, filter, factors]);
-
   const millSupply = useMemo(() => {
     if (!catchment || !dataset || !sugarMills) return null;
     return analyseSugarMills(catchment, sugarMills.mills, dataset.defaults.earthRadiusKm);
@@ -78,7 +62,7 @@ export function ExplorerPage() {
 
   if (loading) return <div className="state">Loading district biomass dataset…</div>;
   if (error) return <div className="state error">{error}</div>;
-  if (!dataset || !catchment || !optimiser) {
+  if (!dataset || !catchment) {
     return <div className="state">No catchment for this location. Pick a district above.</div>;
   }
 
@@ -112,9 +96,6 @@ export function ExplorerPage() {
               <b>{catchment.ladder.realisticKtpa}</b>
               <small>KTPA</small>
             </div>
-            <button type="button" className="btn" onClick={() => setRadiusKm(optimiser.recommendedKm)}>
-              Optimal {optimiser.recommendedKm} km
-            </button>
           </div>
         </div>
 
@@ -151,8 +132,7 @@ export function ExplorerPage() {
         )}
       </section>
 
-      <div className="grid-2-lg">
-        <section className="panel">
+      <section className="panel">
           <header className="panel-head">
             <h2>Feedstocks</h2>
             <p>Surplus in catchment</p>
@@ -199,54 +179,7 @@ export function ExplorerPage() {
               </tbody>
             </table>
           </div>
-        </section>
-
-        <section className="panel">
-          <header className="panel-head">
-            <h2>Radius optimiser</h2>
-            <p>Recommended {optimiser.recommendedKm} km</p>
-          </header>
-          <ul className="rationale">
-            {optimiser.rationale.map((r) => (
-              <li key={r}>{r}</li>
-            ))}
-          </ul>
-          <div className="table-wrap">
-            <table>
-              <thead>
-                <tr>
-                  <th>Radius</th>
-                  <th>Surplus</th>
-                  <th>Realistic</th>
-                  <th>Δ KTPA</th>
-                  <th>Δ/km</th>
-                  <th>Feeds</th>
-                  <th>Avg km</th>
-                  <th>Score</th>
-                </tr>
-              </thead>
-              <tbody>
-                {optimiser.options.map((o) => (
-                  <tr key={o.radiusKm} className={o.radiusKm === optimiser.recommendedKm ? "hi" : ""}>
-                    <td>
-                      <button type="button" className="linkish" onClick={() => setRadiusKm(o.radiusKm)}>
-                        {o.radiusKm} km
-                      </button>
-                    </td>
-                    <td>{o.catchment.ladder.surplusKtpa}</td>
-                    <td>{o.catchment.ladder.realisticKtpa}</td>
-                    <td>{o.incrementalKtpa}</td>
-                    <td>{o.incrementalPerKm}</td>
-                    <td>{o.diversity}</td>
-                    <td>{o.catchment.avgDistanceKm}</td>
-                    <td>{o.score}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </section>
-      </div>
+      </section>
 
       <div>
         <section className="panel">
